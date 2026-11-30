@@ -1,0 +1,195 @@
+|Register_16bit
+Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Q[4] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Q[5] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Q[6] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[7] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Q[8] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Q[9] <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+Q[10] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Q[11] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+Q[12] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+Q[13] <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+Q[14] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+Q[15] <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+CLK => inst4.CLK
+CLK => inst5.CLK
+CLK => inst6.CLK
+CLK => inst7.CLK
+CLK => inst8.CLK
+CLK => inst9.CLK
+CLK => inst10.CLK
+CLK => inst11.CLK
+CLK => inst12.CLK
+CLK => inst13.CLK
+CLK => inst14.CLK
+CLK => inst15.CLK
+CLK => inst16.CLK
+Load_EN => Mux21:inst.Sel
+Load_EN => Mux21:inst18.Sel
+Load_EN => Mux21:inst19.Sel
+Load_EN => Mux21:inst20.Sel
+Load_EN => Mux21:inst21.Sel
+Load_EN => Mux21:inst22.Sel
+Load_EN => Mux21:inst23.Sel
+Load_EN => Mux21:inst24.Sel
+Load_EN => Mux21:inst25.Sel
+Load_EN => Mux21:inst26.Sel
+Load_EN => Mux21:inst27.Sel
+Load_EN => Mux21:inst28.Sel
+Load_EN => Mux21:inst29.Sel
+Load_EN => Mux21:inst30.Sel
+Load_EN => Mux21:inst31.Sel
+Load_EN => Mux21:inst32.Sel
+D[0] => Mux21:inst.I1
+D[1] => Mux21:inst18.I1
+D[2] => Mux21:inst19.I1
+D[3] => Mux21:inst20.I1
+D[4] => Mux21:inst21.I1
+D[5] => Mux21:inst22.I1
+D[6] => Mux21:inst23.I1
+D[7] => Mux21:inst24.I1
+D[8] => Mux21:inst25.I1
+D[9] => Mux21:inst26.I1
+D[10] => Mux21:inst27.I1
+D[11] => Mux21:inst28.I1
+D[12] => Mux21:inst29.I1
+D[13] => Mux21:inst30.I1
+D[14] => Mux21:inst31.I1
+D[15] => Mux21:inst32.I1
+
+
+|Register_16bit|Mux21:inst
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst18
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst19
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst20
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst21
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst22
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst23
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst24
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst25
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst26
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst27
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst28
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst29
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst30
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst31
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|Register_16bit|Mux21:inst32
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
