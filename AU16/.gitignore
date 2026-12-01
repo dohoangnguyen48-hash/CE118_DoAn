@@ -1,0 +1,7 @@
+# Thu muc Quartus tu sinh - khong can dua len repo
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/
+quartus/simulation/
+*.qws
+*.qph
