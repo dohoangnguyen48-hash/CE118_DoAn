@@ -7,7 +7,7 @@
 | Thư mục | Nội dung | Người làm |
 |---|---|---|
 | `HoN/MemBlock_Kconst/` | Khối nhớ, hằng số K | HoN |
-| `AU16/` | **AU cộng/trừ 16 bit + bộ dịch phải** | Đỗ Hoàng Nguyên |
+| `AU16/` | **AU cộng/trừ 16 bit + bộ dịch phải** | donien |
 
 ## AU16 — AU cộng/trừ 16 bit và bộ dịch phải
 

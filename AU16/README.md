@@ -1,6 +1,6 @@
 # Phần việc 1 — AU cộng/trừ 16 bit và bộ dịch phải
 
-**Người làm:** Đỗ Hoàng Nguyên · **Ngày:** 2026-11-30
+**Người làm:** donien · **Ngày:** 2026-11-30
 **Mã đầu việc:** RTL-01 (theo kế hoạch nhóm)
 
 Mạch cộng/trừ 16 bit và bộ dịch phải số học 16 bit, vẽ bằng sơ đồ khối Quartus (`.bdf`),
