@@ -14,11 +14,10 @@
 
 // PROGRAM		"Quartus II 64-Bit"
 // VERSION		"Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition"
-// CREATED		"Mon Nov 30 22:21:44 2026"
+// CREATED		"Tue Dec 08 09:29:59 2026"
 
 module au16(
 	Sub,
-	Cin,
 	A,
 	B,
 	SH,
@@ -29,7 +28,6 @@ module au16(
 
 
 input wire	Sub;
-input wire	Cin;
 input wire	[15:0] A;
 input wire	[15:0] B;
 input wire	[3:0] SH;
@@ -44,7 +42,6 @@ output wire	[15:0] Y;
 
 addsub16	b2v_u_au(
 	.Sub(Sub),
-	.Cin(Cin),
 	.A(A),
 	.B(B),
 	.Cout(Cout),

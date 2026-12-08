@@ -14,11 +14,10 @@
 
 // PROGRAM		"Quartus II 64-Bit"
 // VERSION		"Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition"
-// CREATED		"Mon Nov 30 22:21:43 2026"
+// CREATED		"Tue Dec 08 09:29:58 2026"
 
 module addsub16(
 	Sub,
-	Cin,
 	A,
 	B,
 	Cout,
@@ -27,14 +26,42 @@ module addsub16(
 
 
 input wire	Sub;
-input wire	Cin;
 input wire	[15:0] A;
 input wire	[15:0] B;
 output wire	Cout;
 output wire	[15:0] Y;
 
-wire	[15:0] BX;
-wire	[15:1] C;
+wire	BX0;
+wire	BX1;
+wire	BX10;
+wire	BX11;
+wire	BX12;
+wire	BX13;
+wire	BX14;
+wire	BX15;
+wire	BX2;
+wire	BX3;
+wire	BX4;
+wire	BX5;
+wire	BX6;
+wire	BX7;
+wire	BX8;
+wire	BX9;
+wire	C1;
+wire	C10;
+wire	C11;
+wire	C12;
+wire	C13;
+wire	C14;
+wire	C15;
+wire	C2;
+wire	C3;
+wire	C4;
+wire	C5;
+wire	C6;
+wire	C7;
+wire	C8;
+wire	C9;
 wire	[15:0] Y_ALTERA_SYNTHESIZED;
 
 
@@ -43,162 +70,162 @@ wire	[15:0] Y_ALTERA_SYNTHESIZED;
 
 fa1	b2v_u_fa0(
 	.A(A[0]),
-	.B(BX[0]),
-	.Cin(Cin),
+	.B(BX0),
+	.Cin(Sub),
 	.S(Y_ALTERA_SYNTHESIZED[0]),
-	.Cout(C[1]));
+	.Cout(C1));
 
 
 fa1	b2v_u_fa1(
 	.A(A[1]),
-	.B(BX[1]),
-	.Cin(C[1]),
+	.B(BX1),
+	.Cin(C1),
 	.S(Y_ALTERA_SYNTHESIZED[1]),
-	.Cout(C[2]));
+	.Cout(C2));
 
 
 fa1	b2v_u_fa10(
 	.A(A[10]),
-	.B(BX[10]),
-	.Cin(C[10]),
+	.B(BX10),
+	.Cin(C10),
 	.S(Y_ALTERA_SYNTHESIZED[10]),
-	.Cout(C[11]));
+	.Cout(C11));
 
 
 fa1	b2v_u_fa11(
 	.A(A[11]),
-	.B(BX[11]),
-	.Cin(C[11]),
+	.B(BX11),
+	.Cin(C11),
 	.S(Y_ALTERA_SYNTHESIZED[11]),
-	.Cout(C[12]));
+	.Cout(C12));
 
 
 fa1	b2v_u_fa12(
 	.A(A[12]),
-	.B(BX[12]),
-	.Cin(C[12]),
+	.B(BX12),
+	.Cin(C12),
 	.S(Y_ALTERA_SYNTHESIZED[12]),
-	.Cout(C[13]));
+	.Cout(C13));
 
 
 fa1	b2v_u_fa13(
 	.A(A[13]),
-	.B(BX[13]),
-	.Cin(C[13]),
+	.B(BX13),
+	.Cin(C13),
 	.S(Y_ALTERA_SYNTHESIZED[13]),
-	.Cout(C[14]));
+	.Cout(C14));
 
 
 fa1	b2v_u_fa14(
 	.A(A[14]),
-	.B(BX[14]),
-	.Cin(C[14]),
+	.B(BX14),
+	.Cin(C14),
 	.S(Y_ALTERA_SYNTHESIZED[14]),
-	.Cout(C[15]));
+	.Cout(C15));
 
 
 fa1	b2v_u_fa15(
 	.A(A[15]),
-	.B(BX[15]),
-	.Cin(C[15]),
+	.B(BX15),
+	.Cin(C15),
 	.S(Y_ALTERA_SYNTHESIZED[15]),
 	.Cout(Cout));
 
 
 fa1	b2v_u_fa2(
 	.A(A[2]),
-	.B(BX[2]),
-	.Cin(C[2]),
+	.B(BX2),
+	.Cin(C2),
 	.S(Y_ALTERA_SYNTHESIZED[2]),
-	.Cout(C[3]));
+	.Cout(C3));
 
 
 fa1	b2v_u_fa3(
 	.A(A[3]),
-	.B(BX[3]),
-	.Cin(C[3]),
+	.B(BX3),
+	.Cin(C3),
 	.S(Y_ALTERA_SYNTHESIZED[3]),
-	.Cout(C[4]));
+	.Cout(C4));
 
 
 fa1	b2v_u_fa4(
 	.A(A[4]),
-	.B(BX[4]),
-	.Cin(C[4]),
+	.B(BX4),
+	.Cin(C4),
 	.S(Y_ALTERA_SYNTHESIZED[4]),
-	.Cout(C[5]));
+	.Cout(C5));
 
 
 fa1	b2v_u_fa5(
 	.A(A[5]),
-	.B(BX[5]),
-	.Cin(C[5]),
+	.B(BX5),
+	.Cin(C5),
 	.S(Y_ALTERA_SYNTHESIZED[5]),
-	.Cout(C[6]));
+	.Cout(C6));
 
 
 fa1	b2v_u_fa6(
 	.A(A[6]),
-	.B(BX[6]),
-	.Cin(C[6]),
+	.B(BX6),
+	.Cin(C6),
 	.S(Y_ALTERA_SYNTHESIZED[6]),
-	.Cout(C[7]));
+	.Cout(C7));
 
 
 fa1	b2v_u_fa7(
 	.A(A[7]),
-	.B(BX[7]),
-	.Cin(C[7]),
+	.B(BX7),
+	.Cin(C7),
 	.S(Y_ALTERA_SYNTHESIZED[7]),
-	.Cout(C[8]));
+	.Cout(C8));
 
 
 fa1	b2v_u_fa8(
 	.A(A[8]),
-	.B(BX[8]),
-	.Cin(C[8]),
+	.B(BX8),
+	.Cin(C8),
 	.S(Y_ALTERA_SYNTHESIZED[8]),
-	.Cout(C[9]));
+	.Cout(C9));
 
 
 fa1	b2v_u_fa9(
 	.A(A[9]),
-	.B(BX[9]),
-	.Cin(C[9]),
+	.B(BX9),
+	.Cin(C9),
 	.S(Y_ALTERA_SYNTHESIZED[9]),
-	.Cout(C[10]));
+	.Cout(C10));
 
-assign	BX[0] = B[0] ^ Sub;
+assign	BX0 = B[0] ^ Sub;
 
-assign	BX[1] = B[1] ^ Sub;
+assign	BX1 = B[1] ^ Sub;
 
-assign	BX[10] = B[10] ^ Sub;
+assign	BX10 = B[10] ^ Sub;
 
-assign	BX[11] = B[11] ^ Sub;
+assign	BX11 = B[11] ^ Sub;
 
-assign	BX[12] = B[12] ^ Sub;
+assign	BX12 = B[12] ^ Sub;
 
-assign	BX[13] = B[13] ^ Sub;
+assign	BX13 = B[13] ^ Sub;
 
-assign	BX[14] = B[14] ^ Sub;
+assign	BX14 = B[14] ^ Sub;
 
-assign	BX[15] = B[15] ^ Sub;
+assign	BX15 = B[15] ^ Sub;
 
-assign	BX[2] = B[2] ^ Sub;
+assign	BX2 = B[2] ^ Sub;
 
-assign	BX[3] = B[3] ^ Sub;
+assign	BX3 = B[3] ^ Sub;
 
-assign	BX[4] = B[4] ^ Sub;
+assign	BX4 = B[4] ^ Sub;
 
-assign	BX[5] = B[5] ^ Sub;
+assign	BX5 = B[5] ^ Sub;
 
-assign	BX[6] = B[6] ^ Sub;
+assign	BX6 = B[6] ^ Sub;
 
-assign	BX[7] = B[7] ^ Sub;
+assign	BX7 = B[7] ^ Sub;
 
-assign	BX[8] = B[8] ^ Sub;
+assign	BX8 = B[8] ^ Sub;
 
-assign	BX[9] = B[9] ^ Sub;
+assign	BX9 = B[9] ^ Sub;
 
 assign	Y = Y_ALTERA_SYNTHESIZED;
 
