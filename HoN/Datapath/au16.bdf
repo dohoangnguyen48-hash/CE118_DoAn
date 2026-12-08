@@ -1,0 +1,324 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "graphic" (version "1.4"))
+(pin
+	(input)
+	(rect 64 64 232 80)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "A[15..0]" (rect 5 0 49 14)(font "Arial" (font_size 8)))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 64 112 232 128)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "B[15..0]" (rect 5 0 48 14)(font "Arial" (font_size 8)))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 64 160 232 176)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "Sub" (rect 5 0 27 14)(font "Arial" (font_size 8)))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 72 200 240 216)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "Cin" (rect 5 0 22 14)(font "Arial" (font_size 8)))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 56 256 224 272)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "SH[3..0]" (rect 5 0 49 14)(font "Arial" (font_size 8)))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(output)
+	(rect 744 48 912 64)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "Y[15..0]" (rect 5 0 49 14)(font "Arial" (font_size 8)))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(pin
+	(output)
+	(rect 744 96 912 112)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "Cout" (rect 5 0 30 14)(font "Arial" (font_size 8)))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(pin
+	(output)
+	(rect 744 144 912 160)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "Q[15..0]" (rect 5 0 49 14)(font "Arial" (font_size 8)))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(symbol
+	(rect 384 32 608 192)
+	(text "addsub16" (rect 1 0 38 10)(font "Arial" (font_size 6)))
+	(text "u_au" (rect 3 148 26 160)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "A[15..0]" (rect 18 25 62 39)(font "Arial" (font_size 8)))
+		(text "A[15..0]" (rect 18 25 62 39)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 18 32))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "B[15..0]" (rect 18 57 61 71)(font "Arial" (font_size 8)))
+		(text "B[15..0]" (rect 18 57 61 71)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 18 64))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "Sub" (rect 18 89 40 103)(font "Arial" (font_size 8)))
+		(text "Sub" (rect 18 89 40 103)(font "Arial" (font_size 8)))
+		(line (pt 0 96)(pt 18 96))
+	)
+	(port
+		(pt 0 128)
+		(input)
+		(text "Cin" (rect 18 121 35 135)(font "Arial" (font_size 8)))
+		(text "Cin" (rect 18 121 35 135)(font "Arial" (font_size 8)))
+		(line (pt 0 128)(pt 18 128))
+	)
+	(port
+		(pt 224 32)
+		(output)
+		(text "Y[15..0]" (rect 142 25 186 39)(font "Arial" (font_size 8)))
+		(text "Y[15..0]" (rect 142 25 186 39)(font "Arial" (font_size 8)))
+		(line (pt 224 32)(pt 206 32))
+	)
+	(port
+		(pt 224 64)
+		(output)
+		(text "Cout" (rect 174 57 199 71)(font "Arial" (font_size 8)))
+		(text "Cout" (rect 174 57 199 71)(font "Arial" (font_size 8)))
+		(line (pt 224 64)(pt 206 64))
+	)
+	(drawing
+		(rectangle (rect 18 24 206 152))
+	)
+)
+(symbol
+	(rect 384 200 608 296)
+	(text "shifter16" (rect 1 0 35 10)(font "Arial" (font_size 6)))
+	(text "u_shf" (rect 3 84 31 96)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "D[15..0]" (rect 18 25 61 39)(font "Arial" (font_size 8)))
+		(text "D[15..0]" (rect 18 25 61 39)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 18 32))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "SH[3..0]" (rect 18 57 62 71)(font "Arial" (font_size 8)))
+		(text "SH[3..0]" (rect 18 57 62 71)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 18 64))
+	)
+	(port
+		(pt 224 32)
+		(output)
+		(text "Q[15..0]" (rect 142 25 186 39)(font "Arial" (font_size 8)))
+		(text "Q[15..0]" (rect 142 25 186 39)(font "Arial" (font_size 8)))
+		(line (pt 224 32)(pt 206 32))
+	)
+	(drawing
+		(rectangle (rect 18 24 206 88))
+	)
+)
+(connector
+	(text "A[15..0]" (rect 336 50 380 64)(font "Arial" (font_size 8)))
+	(pt 336 64)
+	(pt 384 64)
+	(bus)
+)
+(connector
+	(text "B[15..0]" (rect 336 82 379 96)(font "Arial" (font_size 8)))
+	(pt 336 96)
+	(pt 384 96)
+	(bus)
+)
+(connector
+	(text "Sub" (rect 336 114 358 128)(font "Arial" (font_size 8)))
+	(pt 336 128)
+	(pt 384 128)
+)
+(connector
+	(text "Cin" (rect 336 146 353 160)(font "Arial" (font_size 8)))
+	(pt 336 160)
+	(pt 384 160)
+)
+(connector
+	(text "Y[15..0]" (rect 608 50 652 64)(font "Arial" (font_size 8)))
+	(pt 608 64)
+	(pt 656 64)
+	(bus)
+)
+(connector
+	(text "Cout" (rect 608 82 633 96)(font "Arial" (font_size 8)))
+	(pt 608 96)
+	(pt 656 96)
+)
+(connector
+	(text "A[15..0]" (rect 192 42 236 56)(font "Arial" (font_size 8)))
+	(pt 256 72)
+	(pt 232 72)
+	(bus)
+)
+(connector
+	(text "B[15..0]" (rect 192 98 235 112)(font "Arial" (font_size 8)))
+	(pt 256 120)
+	(pt 232 120)
+	(bus)
+)
+(connector
+	(text "Sub" (rect 192 138 214 152)(font "Arial" (font_size 8)))
+	(pt 256 168)
+	(pt 232 168)
+)
+(connector
+	(text "Cin" (rect 200 186 217 200)(font "Arial" (font_size 8)))
+	(pt 264 208)
+	(pt 240 208)
+)
+(connector
+	(text "SH[3..0]" (rect 192 234 236 248)(font "Arial" (font_size 8)))
+	(pt 248 264)
+	(pt 224 264)
+	(bus)
+)
+(connector
+	(text "Y[15..0]" (rect 744 26 788 40)(font "Arial" (font_size 8)))
+	(pt 720 56)
+	(pt 744 56)
+	(bus)
+)
+(connector
+	(text "Cout" (rect 752 82 777 96)(font "Arial" (font_size 8)))
+	(pt 720 104)
+	(pt 744 104)
+)
+(connector
+	(text "Q[15..0]" (rect 744 130 788 144)(font "Arial" (font_size 8)))
+	(pt 720 152)
+	(pt 744 152)
+	(bus)
+)
+(connector
+	(text "A[15..0]" (rect 336 218 380 232)(font "Arial" (font_size 8)))
+	(pt 336 232)
+	(pt 384 232)
+	(bus)
+)
+(connector
+	(text "SH[3..0]" (rect 336 250 380 264)(font "Arial" (font_size 8)))
+	(pt 336 264)
+	(pt 384 264)
+	(bus)
+)
+(connector
+	(text "Q[15..0]" (rect 608 218 652 232)(font "Arial" (font_size 8)))
+	(pt 608 232)
+	(pt 656 232)
+	(bus)
+)
