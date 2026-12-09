@@ -1,0 +1,218 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 168 432)
+	(text "Controller_v1" (rect 5 0 82 14)(font "Times New Roman" (font_size 8)))
+	(text "inst" (rect 8 400 25 412)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "Start" (rect 0 0 27 14)(font "Arial" (font_size 8)))
+		(text "Start" (rect 21 27 48 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "z_MSB" (rect 0 0 40 14)(font "Arial" (font_size 8)))
+		(text "z_MSB" (rect 21 43 61 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "Eq14" (rect 0 0 28 14)(font "Arial" (font_size 8)))
+		(text "Eq14" (rect 21 59 49 73)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "CLK" (rect 0 0 23 14)(font "Arial" (font_size 8)))
+		(text "CLK" (rect 21 75 44 89)(font "Arial" (font_size 8)))
+		(line (pt 0 80)(pt 16 80))
+	)
+	(port
+		(pt 152 32)
+		(output)
+		(text "LoadR1" (rect 0 0 43 14)(font "Arial" (font_size 8)))
+		(text "LoadR1" (rect 88 27 131 41)(font "Arial" (font_size 8)))
+		(line (pt 152 32)(pt 136 32))
+	)
+	(port
+		(pt 152 48)
+		(output)
+		(text "TriR1" (rect 0 0 29 14)(font "Arial" (font_size 8)))
+		(text "TriR1" (rect 102 43 131 57)(font "Arial" (font_size 8)))
+		(line (pt 152 48)(pt 136 48))
+	)
+	(port
+		(pt 152 64)
+		(output)
+		(text "LoadR2" (rect 0 0 43 14)(font "Arial" (font_size 8)))
+		(text "LoadR2" (rect 88 59 131 73)(font "Arial" (font_size 8)))
+		(line (pt 152 64)(pt 136 64))
+	)
+	(port
+		(pt 152 80)
+		(output)
+		(text "TriR2" (rect 0 0 29 14)(font "Arial" (font_size 8)))
+		(text "TriR2" (rect 102 75 131 89)(font "Arial" (font_size 8)))
+		(line (pt 152 80)(pt 136 80))
+	)
+	(port
+		(pt 152 96)
+		(output)
+		(text "LoadR3" (rect 0 0 43 14)(font "Arial" (font_size 8)))
+		(text "LoadR3" (rect 88 91 131 105)(font "Arial" (font_size 8)))
+		(line (pt 152 96)(pt 136 96))
+	)
+	(port
+		(pt 152 112)
+		(output)
+		(text "TriR3" (rect 0 0 29 14)(font "Arial" (font_size 8)))
+		(text "TriR3" (rect 102 107 131 121)(font "Arial" (font_size 8)))
+		(line (pt 152 112)(pt 136 112))
+	)
+	(port
+		(pt 152 128)
+		(output)
+		(text "LoadR4" (rect 0 0 43 14)(font "Arial" (font_size 8)))
+		(text "LoadR4" (rect 88 123 131 137)(font "Arial" (font_size 8)))
+		(line (pt 152 128)(pt 136 128))
+	)
+	(port
+		(pt 152 144)
+		(output)
+		(text "TriR4" (rect 0 0 29 14)(font "Arial" (font_size 8)))
+		(text "TriR4" (rect 102 139 131 153)(font "Arial" (font_size 8)))
+		(line (pt 152 144)(pt 136 144))
+	)
+	(port
+		(pt 152 160)
+		(output)
+		(text "LoadR5" (rect 0 0 43 14)(font "Arial" (font_size 8)))
+		(text "LoadR5" (rect 88 155 131 169)(font "Arial" (font_size 8)))
+		(line (pt 152 160)(pt 136 160))
+	)
+	(port
+		(pt 152 176)
+		(output)
+		(text "TriR5" (rect 0 0 29 14)(font "Arial" (font_size 8)))
+		(text "TriR5" (rect 102 171 131 185)(font "Arial" (font_size 8)))
+		(line (pt 152 176)(pt 136 176))
+	)
+	(port
+		(pt 152 192)
+		(output)
+		(text "Sel_AU" (rect 0 0 42 14)(font "Arial" (font_size 8)))
+		(text "Sel_AU" (rect 89 187 131 201)(font "Arial" (font_size 8)))
+		(line (pt 152 192)(pt 136 192))
+	)
+	(port
+		(pt 152 208)
+		(output)
+		(text "TriAU" (rect 0 0 31 14)(font "Arial" (font_size 8)))
+		(text "TriAU" (rect 100 203 131 217)(font "Arial" (font_size 8)))
+		(line (pt 152 208)(pt 136 208))
+	)
+	(port
+		(pt 152 224)
+		(output)
+		(text "TriROM" (rect 0 0 41 14)(font "Arial" (font_size 8)))
+		(text "TriROM" (rect 90 219 131 233)(font "Arial" (font_size 8)))
+		(line (pt 152 224)(pt 136 224))
+	)
+	(port
+		(pt 152 240)
+		(output)
+		(text "TriShift" (rect 0 0 40 14)(font "Arial" (font_size 8)))
+		(text "TriShift" (rect 91 235 131 249)(font "Arial" (font_size 8)))
+		(line (pt 152 240)(pt 136 240))
+	)
+	(port
+		(pt 152 256)
+		(output)
+		(text "En_Cnt" (rect 0 0 40 14)(font "Arial" (font_size 8)))
+		(text "En_Cnt" (rect 91 251 131 265)(font "Arial" (font_size 8)))
+		(line (pt 152 256)(pt 136 256))
+	)
+	(port
+		(pt 152 272)
+		(output)
+		(text "Set_Cnt" (rect 0 0 44 14)(font "Arial" (font_size 8)))
+		(text "Set_Cnt" (rect 87 267 131 281)(font "Arial" (font_size 8)))
+		(line (pt 152 272)(pt 136 272))
+	)
+	(port
+		(pt 152 288)
+		(output)
+		(text "RST_Cnt" (rect 0 0 49 14)(font "Arial" (font_size 8)))
+		(text "RST_Cnt" (rect 82 283 131 297)(font "Arial" (font_size 8)))
+		(line (pt 152 288)(pt 136 288))
+	)
+	(port
+		(pt 152 304)
+		(output)
+		(text "TriR2_Out" (rect 0 0 56 14)(font "Arial" (font_size 8)))
+		(text "TriR2_Out" (rect 75 299 131 313)(font "Arial" (font_size 8)))
+		(line (pt 152 304)(pt 136 304))
+	)
+	(port
+		(pt 152 320)
+		(output)
+		(text "TriInZ" (rect 0 0 31 14)(font "Arial" (font_size 8)))
+		(text "TriInZ" (rect 100 315 131 329)(font "Arial" (font_size 8)))
+		(line (pt 152 320)(pt 136 320))
+	)
+	(port
+		(pt 152 336)
+		(output)
+		(text "TriZero" (rect 0 0 41 14)(font "Arial" (font_size 8)))
+		(text "TriZero" (rect 90 331 131 345)(font "Arial" (font_size 8)))
+		(line (pt 152 336)(pt 136 336))
+	)
+	(port
+		(pt 152 352)
+		(output)
+		(text "TriKconst" (rect 0 0 54 14)(font "Arial" (font_size 8)))
+		(text "TriKconst" (rect 77 347 131 361)(font "Arial" (font_size 8)))
+		(line (pt 152 352)(pt 136 352))
+	)
+	(port
+		(pt 152 368)
+		(output)
+		(text "TriX" (rect 0 0 22 14)(font "Arial" (font_size 8)))
+		(text "TriX" (rect 109 363 131 377)(font "Arial" (font_size 8)))
+		(line (pt 152 368)(pt 136 368))
+	)
+	(port
+		(pt 152 384)
+		(output)
+		(text "TriY" (rect 0 0 23 14)(font "Arial" (font_size 8)))
+		(text "TriY" (rect 108 379 131 393)(font "Arial" (font_size 8)))
+		(line (pt 152 384)(pt 136 384))
+	)
+	(drawing
+		(rectangle (rect 16 16 136 400))
+	)
+)
