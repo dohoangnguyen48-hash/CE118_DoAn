@@ -4,18 +4,22 @@
 
 | Khối | Cổng | Chức năng |
 |---|---|---|
-| `au16` | `A, B, Sub, SH → Y, Cout, Q` | Khối gộp: AU + bộ dịch |
-| `addsub16` | `A, B, Sub → Y, Cout` | AU cộng/trừ 16 bit |
-| `addsub16_pipe2` | `A, B, Sub, CLK → Y, Cout` | AU 2 tầng, kết quả trễ 1 chu kỳ |
+| `au16` | `A, B, Sub, Cin, SH → Y, Cout, Q` | Khối gộp: AU + bộ dịch |
+| `addsub16` | `A, B, Sub, Cin → Y, Cout` | AU cộng/trừ 16 bit |
+| `addsub16_pipe2` | `A, B, Sub, Cin, CLK → Y, Cout` | AU 2 tầng, kết quả trễ 1 chu kỳ |
 | `shifter16` | `D, SH[3:0] → Q` | Dịch phải số học 0…15 bit |
 | `shift16_1/2/4/8` | `D, EN → Q` | 4 tầng dịch 1/2/4/8 bit |
 | `fa1`, `mux2_1` | — | Bộ cộng toàn phần, mux 2:1 |
 
-`Sub = 0` cộng, `Sub = 1` trừ:
+```
+Y = A + (B ⊕ Sub) + Cin
+```
 
-```
-Y = A + (B ⊕ Sub) + Sub
-```
+| Sub | Cin | Kết quả |
+|---|---|---|
+| 0 | 0 | `A + B` |
+| 1 | 1 | `A − B` |
+| 1 | 0 | `A − B − 1` |
 
 `Q = A >>> SH` — dịch số học, điền bit dấu.
 
@@ -31,7 +35,7 @@ cd AU16
 & "$ms\vsim.exe" -c -quiet -do "run -all; quit -f" work.tb_pipe2
 ```
 
-Kết quả: `PASS (8 ca)`, `PASS (36 checks)`, `PASS (30 checks)`.
+Kết quả: `PASS (8 ca)`, `PASS (37 checks)`, `PASS (29 checks)`.
 
 ## Quartus
 
@@ -46,6 +50,6 @@ AU16/
 ├─ blocks/    sơ đồ khối .bdf + symbol .bsf
 ├─ quartus/   project và Waveform.vwf
 ├─ rtl/       file .v chuyển từ .bdf (mô phỏng không cần Quartus)
-├─ sim/       3 testbench: 8 ca, 36 check, 30 check
+├─ sim/       3 testbench (8 ca, 37 check, 29 check)
 └─ docs/      báo cáo chi tiết phần việc
 ```

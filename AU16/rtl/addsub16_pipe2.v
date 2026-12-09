@@ -14,10 +14,11 @@
 
 // PROGRAM		"Quartus II 64-Bit"
 // VERSION		"Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition"
-// CREATED		"Tue Dec 08 09:29:59 2026"
+// CREATED		"Wed Dec 09 18:21:01 2026"
 
 module addsub16_pipe2(
 	Sub,
+	Cin,
 	CLK,
 	A,
 	B,
@@ -27,6 +28,7 @@ module addsub16_pipe2(
 
 
 input wire	Sub;
+input wire	Cin;
 input wire	CLK;
 input wire	[15:0] A;
 input wire	[15:0] B;
@@ -50,6 +52,7 @@ reg	BH5;
 reg	BH6;
 reg	BH7;
 reg	C8Q;
+reg	CINQ;
 wire	CR0;
 wire	CR1;
 wire	CR2;
@@ -116,7 +119,7 @@ reg	YL7;
 fa1	b2v_u_a0(
 	.A(A[0]),
 	.B(XB0),
-	.Cin(Sub),
+	.Cin(Cin),
 	.S(SL0),
 	.Cout(CR0));
 
@@ -674,6 +677,7 @@ if (VN)
 	C8Q <= CR7;
 	end
 end
+
 
 
 always@(posedge CLK or negedge VN or negedge VN)
