@@ -1,0 +1,6 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="CORDIC">
+		<CBX_INST_ENTRY INSTANCE_NAME="|Controller_v1|lpm_decode1:inst|lpm_decode:LPM_DECODE_component" CBX_FILE_NAME="decode_c8f.tdf"/>
+	</PROJECT>
+</LOG_ROOT>
