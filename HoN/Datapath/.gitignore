@@ -1,7 +1,0 @@
-# Quartus regenerates these local build and session files.
-/db/
-/incremental_db/
-/output_files/
-/simulation/
-*.qws
-*.temp
