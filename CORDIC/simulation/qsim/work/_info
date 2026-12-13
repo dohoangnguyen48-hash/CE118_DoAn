@@ -1,0 +1,65 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\TKLLS\TH\CORDIC\simulation\qsim
+vtest_CORDIC
+Z1 InVl20`D<?2<h[?@DF6oI61
+Z2 VH@1`DQEH@Va831AbkF<Y_1
+Z3 dD:\TKLLS\TH\CORDIC\simulation\qsim
+Z4 w1797158294
+Z5 8CORDIC.vo
+Z6 FCORDIC.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+Z9 ntest_@c@o@r@d@i@c
+!i10b 1
+Z10 !s100 ]^`P?kWdVRKN_IhM1a9TM0
+!s85 0
+Z11 !s108 1797158296.541000
+Z12 !s107 CORDIC.vo|
+Z13 !s90 -work|work|CORDIC.vo|
+!s101 -O0
+vtest_CORDIC_vlg_sample_tst
+!i10b 1
+!s100 :7SbP:MXm;o_@6W[SJ3S:3
+IbJ5I_@8=j[]mZnB@B@A>>3
+VjifIB7:;M4=`4056=5AiY2
+R3
+R4
+Z14 8CORDIC.vt
+Z15 FCORDIC.vt
+L0 29
+R7
+r1
+!s85 0
+31
+Z16 !s108 1797158296.681000
+Z17 !s107 CORDIC.vt|
+Z18 !s90 -work|work|CORDIC.vt|
+!s101 -O0
+R8
+ntest_@c@o@r@d@i@c_vlg_sample_tst
+vtest_CORDIC_vlg_vec_tst
+!i10b 1
+!s100 A_TXR8fAlaTkVZ6jHkOlh1
+INiGC2Enj6EO^lCAlDIW7z2
+VF0D>o1_>VzTI5za6eCFUD0
+R3
+w0
+R14
+R15
+L0 949
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8
+ntest_@c@o@r@d@i@c_vlg_vec_tst
