@@ -1,5 +1,5 @@
 Simulator report for CORDIC
-Wed Dec 09 18:52:41 2026
+Sat Dec 12 10:10:57 2026
 Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
 
 
@@ -45,9 +45,9 @@ applicable agreement for further details.
 +-----------------------------+--------------+
 ; Simulation Start Time       ; 0 ps         ;
 ; Simulation End Time         ; 90.0 us      ;
-; Simulation Netlist Size     ; 1105 nodes   ;
-; Simulation Coverage         ;      85.16 % ;
-; Total Number of Transitions ; 47183        ;
+; Simulation Netlist Size     ; 1109 nodes   ;
+; Simulation Coverage         ;      85.21 % ;
+; Total Number of Transitions ; 47329        ;
 ; Simulation Breakpoints      ; 0            ;
 ; Family                      ; Cyclone II   ;
 +-----------------------------+--------------+
@@ -95,10 +95,10 @@ Please use Quartus II 64-Bit to view the waveform report data.
 +-----------------------------------------------------+--------------+
 ; Type                                                ; Value        ;
 +-----------------------------------------------------+--------------+
-; Total coverage as a percentage                      ;      85.16 % ;
-; Total nodes checked                                 ; 1105         ;
-; Total output ports checked                          ; 1105         ;
-; Total output ports with complete 1/0-value coverage ; 941          ;
+; Total coverage as a percentage                      ;      85.21 % ;
+; Total nodes checked                                 ; 1109         ;
+; Total output ports checked                          ; 1109         ;
+; Total output ports with complete 1/0-value coverage ; 945          ;
 ; Total output ports with no 1/0-value coverage       ; 51           ;
 ; Total output ports with no 1-value coverage         ; 132          ;
 ; Total output ports with no 0-value coverage         ; 83           ;
@@ -141,6 +141,10 @@ The following table displays output ports that toggle between 1 and 0 during sim
 ; |test_CORDIC|Sin[2]                                                                                                                   ; |test_CORDIC|Sin[2]                                                                                                                   ; pin_out          ;
 ; |test_CORDIC|Sin[1]                                                                                                                   ; |test_CORDIC|Sin[1]                                                                                                                   ; pin_out          ;
 ; |test_CORDIC|Sin[0]                                                                                                                   ; |test_CORDIC|Sin[0]                                                                                                                   ; pin_out          ;
+; |test_CORDIC|State[3]                                                                                                                 ; |test_CORDIC|State[3]                                                                                                                 ; pin_out          ;
+; |test_CORDIC|State[2]                                                                                                                 ; |test_CORDIC|State[2]                                                                                                                 ; pin_out          ;
+; |test_CORDIC|State[1]                                                                                                                 ; |test_CORDIC|State[1]                                                                                                                 ; pin_out          ;
+; |test_CORDIC|State[0]                                                                                                                 ; |test_CORDIC|State[0]                                                                                                                 ; pin_out          ;
 ; |test_CORDIC|CORDIC:inst|Check13:inst2|inst                                                                                           ; |test_CORDIC|CORDIC:inst|Check13:inst2|inst                                                                                           ; out0             ;
 ; |test_CORDIC|CORDIC:inst|Controller_v1:inst|Next_State:inst1|inst12                                                                   ; |test_CORDIC|CORDIC:inst|Controller_v1:inst|Next_State:inst1|inst12                                                                   ; out0             ;
 ; |test_CORDIC|CORDIC:inst|Controller_v1:inst|Next_State:inst1|inst13                                                                   ; |test_CORDIC|CORDIC:inst|Controller_v1:inst|Next_State:inst1|inst13                                                                   ; out0             ;
@@ -1301,19 +1305,19 @@ The following table displays output ports that do not toggle to 0 during simulat
 Info: *******************************************************************
 Info: Running Quartus II 64-Bit Simulator
     Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
-    Info: Processing started: Wed Dec 09 18:52:41 2026
+    Info: Processing started: Sat Dec 12 10:10:56 2026
 Info: Command: quartus_sim --simulation_results_format=VWF CORDIC -c CORDIC
 Info (324025): Using vector source file "D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC/test_CORDIC_04_Pos60.vwf"
 Info (310003): Option to preserve fewer signal transitions to reduce memory requirements is enabled
     Info (310004): Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
 Info (310002): Simulation partitioned into 1 sub-simulations
-Info (328053): Simulation coverage is      85.16 %
-Info (328052): Number of transitions in simulation is 47183
+Info (328053): Simulation coverage is      85.21 %
+Info (328052): Number of transitions in simulation is 47329
 Info (324045): Vector file CORDIC.sim.vwf is saved in VWF text format. You can compress it into CVWF format in order to reduce file size. For more details please refer to the Quartus II Help.
 Info: Quartus II 64-Bit Simulator was successful. 0 errors, 0 warnings
     Info: Peak virtual memory: 4453 megabytes
-    Info: Processing ended: Wed Dec 09 18:52:41 2026
-    Info: Elapsed time: 00:00:00
+    Info: Processing ended: Sat Dec 12 10:10:57 2026
+    Info: Elapsed time: 00:00:01
     Info: Total CPU time (on all processors): 00:00:00
 
 

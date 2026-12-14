@@ -72,6 +72,13 @@ applicable agreement for further details.
 		(text "State[3..0]" (rect 74 75 131 89)(font "Arial" (font_size 8)))
 		(line (pt 152 80)(pt 136 80)(line_width 3))
 	)
+	(port
+		(pt 152 96)
+		(output)
+		(text "Done" (rect 0 0 29 14)(font "Arial" (font_size 8)))
+		(text "Done" (rect 102 91 131 105)(font "Arial" (font_size 8)))
+		(line (pt 152 96)(pt 136 96))
+	)
 	(drawing
 		(rectangle (rect 16 16 136 112))
 	)
