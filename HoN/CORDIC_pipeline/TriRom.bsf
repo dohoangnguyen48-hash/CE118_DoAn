@@ -1,0 +1,10 @@
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 272 120)
+	(text "TriRom" (rect 20 0 74 14) (font "Arial" (font_size 9) (bold)))
+	(text "inst" (rect 20 88 52 101) (font "Arial" (font_size 8)))
+	(port (pt 0 40) (input) (text "S6" (rect 0 0 24 13) (font "Arial" (font_size 8))) (text "S6" (rect 21 34 45 47) (font "Arial" (font_size 8))) (line (pt 0 40) (pt 16 40)))
+	(port (pt 0 64) (input) (text "S10" (rect 0 0 24 13) (font "Arial" (font_size 8))) (text "S10" (rect 21 58 45 71) (font "Arial" (font_size 8))) (line (pt 0 64) (pt 16 64)))
+	(port (pt 256 40) (output) (text "TriRom" (rect 0 0 48 13) (font "Arial" (font_size 8))) (text "TriRom" (rect 193 34 241 47) (font "Arial" (font_size 8))) (line (pt 256 40) (pt 240 40)))
+	(drawing (rectangle (rect 16 24 240 80)))
+)

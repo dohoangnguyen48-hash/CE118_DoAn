@@ -1,0 +1,13 @@
+# do CORDIC.do 
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module test_CORDIC
+# 
+# Top level modules:
+# 	test_CORDIC
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module test_CORDIC_vlg_sample_tst
+# -- Compiling module test_CORDIC_vlg_check_tst
+# ** Error: CORDIC.vt(102): Port mode is incompatible with declaration: i
+# -- Compiling module test_CORDIC_vlg_vec_tst
+# ** Error: c:/quartus/modelsim_ase/win32aloem/vlog failed.
+# Executing ONERROR command at macro ./CORDIC.do line 4
