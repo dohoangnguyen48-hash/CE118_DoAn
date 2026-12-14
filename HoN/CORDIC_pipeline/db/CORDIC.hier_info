@@ -1,0 +1,6521 @@
+|DE2_CORDIC_pipeline_AU_Datapath
+HEX0[0] <= DE2_HexDisplay_2Stage:inst_disp.HEX0[0]
+HEX0[1] <= DE2_HexDisplay_2Stage:inst_disp.HEX0[1]
+HEX0[2] <= DE2_HexDisplay_2Stage:inst_disp.HEX0[2]
+HEX0[3] <= DE2_HexDisplay_2Stage:inst_disp.HEX0[3]
+HEX0[4] <= DE2_HexDisplay_2Stage:inst_disp.HEX0[4]
+HEX0[5] <= DE2_HexDisplay_2Stage:inst_disp.HEX0[5]
+HEX0[6] <= DE2_HexDisplay_2Stage:inst_disp.HEX0[6]
+SW[0] => CORDIC_pipeline_AU_Datapath:inst_core.Z[0]
+SW[1] => CORDIC_pipeline_AU_Datapath:inst_core.Z[1]
+SW[2] => CORDIC_pipeline_AU_Datapath:inst_core.Z[2]
+SW[3] => CORDIC_pipeline_AU_Datapath:inst_core.Z[3]
+SW[4] => CORDIC_pipeline_AU_Datapath:inst_core.Z[4]
+SW[5] => CORDIC_pipeline_AU_Datapath:inst_core.Z[5]
+SW[6] => CORDIC_pipeline_AU_Datapath:inst_core.Z[6]
+SW[7] => CORDIC_pipeline_AU_Datapath:inst_core.Z[7]
+SW[8] => CORDIC_pipeline_AU_Datapath:inst_core.Z[8]
+SW[9] => CORDIC_pipeline_AU_Datapath:inst_core.Z[9]
+SW[10] => CORDIC_pipeline_AU_Datapath:inst_core.Z[10]
+SW[11] => CORDIC_pipeline_AU_Datapath:inst_core.Z[11]
+SW[12] => CORDIC_pipeline_AU_Datapath:inst_core.Z[12]
+SW[13] => CORDIC_pipeline_AU_Datapath:inst_core.Z[13]
+SW[14] => CORDIC_pipeline_AU_Datapath:inst_core.Z[14]
+SW[15] => CORDIC_pipeline_AU_Datapath:inst_core.Z[15]
+SW[16] => CORDIC_pipeline_AU_Datapath:inst_core.Start
+SW[17] => DE2_HexDisplay_2Stage:inst_disp.Sel_SinCos
+KEY[3] => inst_key_not.IN0
+HEX1[0] <= DE2_HexDisplay_2Stage:inst_disp.HEX1[0]
+HEX1[1] <= DE2_HexDisplay_2Stage:inst_disp.HEX1[1]
+HEX1[2] <= DE2_HexDisplay_2Stage:inst_disp.HEX1[2]
+HEX1[3] <= DE2_HexDisplay_2Stage:inst_disp.HEX1[3]
+HEX1[4] <= DE2_HexDisplay_2Stage:inst_disp.HEX1[4]
+HEX1[5] <= DE2_HexDisplay_2Stage:inst_disp.HEX1[5]
+HEX1[6] <= DE2_HexDisplay_2Stage:inst_disp.HEX1[6]
+HEX2[0] <= DE2_HexDisplay_2Stage:inst_disp.HEX2[0]
+HEX2[1] <= DE2_HexDisplay_2Stage:inst_disp.HEX2[1]
+HEX2[2] <= DE2_HexDisplay_2Stage:inst_disp.HEX2[2]
+HEX2[3] <= DE2_HexDisplay_2Stage:inst_disp.HEX2[3]
+HEX2[4] <= DE2_HexDisplay_2Stage:inst_disp.HEX2[4]
+HEX2[5] <= DE2_HexDisplay_2Stage:inst_disp.HEX2[5]
+HEX2[6] <= DE2_HexDisplay_2Stage:inst_disp.HEX2[6]
+HEX3[0] <= DE2_HexDisplay_2Stage:inst_disp.HEX3[0]
+HEX3[1] <= DE2_HexDisplay_2Stage:inst_disp.HEX3[1]
+HEX3[2] <= DE2_HexDisplay_2Stage:inst_disp.HEX3[2]
+HEX3[3] <= DE2_HexDisplay_2Stage:inst_disp.HEX3[3]
+HEX3[4] <= DE2_HexDisplay_2Stage:inst_disp.HEX3[4]
+HEX3[5] <= DE2_HexDisplay_2Stage:inst_disp.HEX3[5]
+HEX3[6] <= DE2_HexDisplay_2Stage:inst_disp.HEX3[6]
+HEX4[0] <= DE2_HexDisplay_2Stage:inst_disp.HEX4[0]
+HEX4[1] <= DE2_HexDisplay_2Stage:inst_disp.HEX4[1]
+HEX4[2] <= DE2_HexDisplay_2Stage:inst_disp.HEX4[2]
+HEX4[3] <= DE2_HexDisplay_2Stage:inst_disp.HEX4[3]
+HEX4[4] <= DE2_HexDisplay_2Stage:inst_disp.HEX4[4]
+HEX4[5] <= DE2_HexDisplay_2Stage:inst_disp.HEX4[5]
+HEX4[6] <= DE2_HexDisplay_2Stage:inst_disp.HEX4[6]
+HEX5[0] <= DE2_HexDisplay_2Stage:inst_disp.HEX5[0]
+HEX5[1] <= DE2_HexDisplay_2Stage:inst_disp.HEX5[1]
+HEX5[2] <= DE2_HexDisplay_2Stage:inst_disp.HEX5[2]
+HEX5[3] <= DE2_HexDisplay_2Stage:inst_disp.HEX5[3]
+HEX5[4] <= DE2_HexDisplay_2Stage:inst_disp.HEX5[4]
+HEX5[5] <= DE2_HexDisplay_2Stage:inst_disp.HEX5[5]
+HEX5[6] <= DE2_HexDisplay_2Stage:inst_disp.HEX5[6]
+HEX6[0] <= DE2_HexDisplay_2Stage:inst_disp.HEX6[0]
+HEX6[1] <= DE2_HexDisplay_2Stage:inst_disp.HEX6[1]
+HEX6[2] <= DE2_HexDisplay_2Stage:inst_disp.HEX6[2]
+HEX6[3] <= DE2_HexDisplay_2Stage:inst_disp.HEX6[3]
+HEX6[4] <= DE2_HexDisplay_2Stage:inst_disp.HEX6[4]
+HEX6[5] <= DE2_HexDisplay_2Stage:inst_disp.HEX6[5]
+HEX6[6] <= DE2_HexDisplay_2Stage:inst_disp.HEX6[6]
+HEX7[0] <= DE2_HexDisplay_2Stage:inst_disp.HEX7[0]
+HEX7[1] <= DE2_HexDisplay_2Stage:inst_disp.HEX7[1]
+HEX7[2] <= DE2_HexDisplay_2Stage:inst_disp.HEX7[2]
+HEX7[3] <= DE2_HexDisplay_2Stage:inst_disp.HEX7[3]
+HEX7[4] <= DE2_HexDisplay_2Stage:inst_disp.HEX7[4]
+HEX7[5] <= DE2_HexDisplay_2Stage:inst_disp.HEX7[5]
+HEX7[6] <= DE2_HexDisplay_2Stage:inst_disp.HEX7[6]
+LEDG[8] <= DE2_HexDisplay_2Stage:inst_disp.LEDG8
+LEDR[17] <= DE2_HexDisplay_2Stage:inst_disp.LEDR17
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp
+Cos[0] => selected_val.DATAA
+Cos[1] => selected_val.DATAA
+Cos[2] => selected_val.DATAA
+Cos[3] => selected_val.DATAA
+Cos[4] => selected_val.DATAA
+Cos[5] => selected_val.DATAA
+Cos[6] => selected_val.DATAA
+Cos[7] => selected_val.DATAA
+Cos[8] => selected_val.DATAA
+Cos[9] => selected_val.DATAA
+Cos[10] => selected_val.DATAA
+Cos[11] => selected_val.DATAA
+Cos[12] => selected_val.DATAA
+Cos[13] => selected_val.DATAA
+Cos[14] => selected_val.DATAA
+Cos[15] => selected_val.DATAA
+Sin[0] => selected_val.DATAB
+Sin[1] => selected_val.DATAB
+Sin[2] => selected_val.DATAB
+Sin[3] => selected_val.DATAB
+Sin[4] => selected_val.DATAB
+Sin[5] => selected_val.DATAB
+Sin[6] => selected_val.DATAB
+Sin[7] => selected_val.DATAB
+Sin[8] => selected_val.DATAB
+Sin[9] => selected_val.DATAB
+Sin[10] => selected_val.DATAB
+Sin[11] => selected_val.DATAB
+Sin[12] => selected_val.DATAB
+Sin[13] => selected_val.DATAB
+Sin[14] => selected_val.DATAB
+Sin[15] => selected_val.DATAB
+i1[0] => i1[0].IN1
+i1[1] => i1[1].IN1
+i1[2] => i1[2].IN1
+i1[3] => i1[3].IN1
+i2[0] => i2[0].IN1
+i2[1] => i2[1].IN1
+i2[2] => i2[2].IN1
+i2[3] => i2[3].IN1
+Done => HEX7.OUTPUTSELECT
+Done => HEX7.OUTPUTSELECT
+Done => HEX7.OUTPUTSELECT
+Done => HEX7.OUTPUTSELECT
+Done => HEX7.OUTPUTSELECT
+Done => HEX7.OUTPUTSELECT
+Done => HEX7.OUTPUTSELECT
+Done => HEX6.OUTPUTSELECT
+Done => HEX6.OUTPUTSELECT
+Done => HEX6.OUTPUTSELECT
+Done => HEX6.OUTPUTSELECT
+Done => HEX6.OUTPUTSELECT
+Done => HEX6.OUTPUTSELECT
+Done => HEX6.OUTPUTSELECT
+Done => HEX5.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => LEDG8.DATAIN
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+HEX0[0] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[1] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[2] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[3] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[4] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[5] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[6] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[0] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[1] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[2] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[3] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[4] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[5] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[6] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[0] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[1] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[2] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[3] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[4] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[5] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[6] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[0] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[1] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[2] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[3] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[4] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[5] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[6] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[0] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[1] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[2] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[3] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[4] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[5] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[6] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX5[0] <= <VCC>
+HEX5[1] <= <VCC>
+HEX5[2] <= <VCC>
+HEX5[3] <= <VCC>
+HEX5[4] <= <VCC>
+HEX5[5] <= <VCC>
+HEX5[6] <= HEX5.DB_MAX_OUTPUT_PORT_TYPE
+HEX6[0] <= HEX6.DB_MAX_OUTPUT_PORT_TYPE
+HEX6[1] <= HEX6.DB_MAX_OUTPUT_PORT_TYPE
+HEX6[2] <= HEX6.DB_MAX_OUTPUT_PORT_TYPE
+HEX6[3] <= HEX6.DB_MAX_OUTPUT_PORT_TYPE
+HEX6[4] <= HEX6.DB_MAX_OUTPUT_PORT_TYPE
+HEX6[5] <= HEX6.DB_MAX_OUTPUT_PORT_TYPE
+HEX6[6] <= HEX6.DB_MAX_OUTPUT_PORT_TYPE
+HEX7[0] <= HEX7.DB_MAX_OUTPUT_PORT_TYPE
+HEX7[1] <= HEX7.DB_MAX_OUTPUT_PORT_TYPE
+HEX7[2] <= HEX7.DB_MAX_OUTPUT_PORT_TYPE
+HEX7[3] <= HEX7.DB_MAX_OUTPUT_PORT_TYPE
+HEX7[4] <= HEX7.DB_MAX_OUTPUT_PORT_TYPE
+HEX7[5] <= HEX7.DB_MAX_OUTPUT_PORT_TYPE
+HEX7[6] <= HEX7.DB_MAX_OUTPUT_PORT_TYPE
+LEDG8 <= Done.DB_MAX_OUTPUT_PORT_TYPE
+LEDR17 <= Equal0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd
+val_in[0] => abs_val[0].DATAA
+val_in[0] => Add0.IN32
+val_in[1] => abs_val[1].DATAA
+val_in[1] => Add0.IN31
+val_in[2] => abs_val[2].DATAA
+val_in[2] => Add0.IN30
+val_in[3] => abs_val[3].DATAA
+val_in[3] => Add0.IN29
+val_in[4] => abs_val[4].DATAA
+val_in[4] => Add0.IN28
+val_in[5] => abs_val[5].DATAA
+val_in[5] => Add0.IN27
+val_in[6] => abs_val[6].DATAA
+val_in[6] => Add0.IN26
+val_in[7] => abs_val[7].DATAA
+val_in[7] => Add0.IN25
+val_in[8] => abs_val[8].DATAA
+val_in[8] => Add0.IN24
+val_in[9] => abs_val[9].DATAA
+val_in[9] => Add0.IN23
+val_in[10] => abs_val[10].DATAA
+val_in[10] => Add0.IN22
+val_in[11] => abs_val[11].DATAA
+val_in[11] => Add0.IN21
+val_in[12] => abs_val[12].DATAA
+val_in[12] => Add0.IN20
+val_in[13] => abs_val[13].DATAA
+val_in[13] => Add0.IN19
+val_in[14] => abs_val[14].DATAA
+val_in[14] => Add0.IN18
+val_in[15] => abs_val[15].OUTPUTSELECT
+val_in[15] => abs_val[14].OUTPUTSELECT
+val_in[15] => abs_val[13].OUTPUTSELECT
+val_in[15] => abs_val[12].OUTPUTSELECT
+val_in[15] => abs_val[11].OUTPUTSELECT
+val_in[15] => abs_val[10].OUTPUTSELECT
+val_in[15] => abs_val[9].OUTPUTSELECT
+val_in[15] => abs_val[8].OUTPUTSELECT
+val_in[15] => abs_val[7].OUTPUTSELECT
+val_in[15] => abs_val[6].OUTPUTSELECT
+val_in[15] => abs_val[5].OUTPUTSELECT
+val_in[15] => abs_val[4].OUTPUTSELECT
+val_in[15] => abs_val[3].OUTPUTSELECT
+val_in[15] => abs_val[2].OUTPUTSELECT
+val_in[15] => abs_val[1].OUTPUTSELECT
+val_in[15] => abs_val[0].OUTPUTSELECT
+val_in[15] => sign_out.DATAIN
+val_in[15] => Add0.IN17
+sign_out <= val_in[15].DB_MAX_OUTPUT_PORT_TYPE
+d4[0] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d4[1] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d4[2] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d4[3] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d3[0] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d3[1] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d3[2] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d3[3] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d2[0] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d2[1] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d2[2] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d2[3] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d1[0] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d1[1] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d1[2] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d1[3] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d0[0] <= Mult0.DB_MAX_OUTPUT_PORT_TYPE
+d0[1] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d0[2] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d0[3] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Iter4_to_2Digits:u_i1
+iter[0] => LessThan0.IN8
+iter[0] => ones[0].DATAIN
+iter[1] => LessThan0.IN7
+iter[1] => Add0.IN6
+iter[1] => ones.DATAA
+iter[2] => LessThan0.IN6
+iter[2] => Add0.IN5
+iter[2] => ones.DATAA
+iter[3] => LessThan0.IN5
+iter[3] => Add0.IN4
+iter[3] => ones.DATAA
+tens[0] <= LessThan0.DB_MAX_OUTPUT_PORT_TYPE
+tens[1] <= <GND>
+tens[2] <= <GND>
+tens[3] <= <GND>
+ones[0] <= iter[0].DB_MAX_OUTPUT_PORT_TYPE
+ones[1] <= ones.DB_MAX_OUTPUT_PORT_TYPE
+ones[2] <= ones.DB_MAX_OUTPUT_PORT_TYPE
+ones[3] <= ones.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Iter4_to_2Digits:u_i2
+iter[0] => LessThan0.IN8
+iter[0] => ones[0].DATAIN
+iter[1] => LessThan0.IN7
+iter[1] => Add0.IN6
+iter[1] => ones.DATAA
+iter[2] => LessThan0.IN6
+iter[2] => Add0.IN5
+iter[2] => ones.DATAA
+iter[3] => LessThan0.IN5
+iter[3] => Add0.IN4
+iter[3] => ones.DATAA
+tens[0] <= LessThan0.DB_MAX_OUTPUT_PORT_TYPE
+tens[1] <= <GND>
+tens[2] <= <GND>
+tens[3] <= <GND>
+ones[0] <= iter[0].DB_MAX_OUTPUT_PORT_TYPE
+ones[1] <= ones.DB_MAX_OUTPUT_PORT_TYPE
+ones[2] <= ones.DB_MAX_OUTPUT_PORT_TYPE
+ones[3] <= ones.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_s4
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_s3
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_s2
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_s1
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_s0
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_1t
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_1o
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_2t
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_2o
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core
+Done <= D.DB_MAX_OUTPUT_PORT_TYPE
+Start => Control_pipeline:inst.Start
+CLK => Datapath_pipeline_1:inst20.CLK
+CLK => Control_pipeline:inst.CLK
+CLK => Datapath_pipeline_2:inst19.CLK
+CLK => Control_pipeline:inst18.CLK
+Z[0] => Datapath_pipeline_1:inst20.Z[0]
+Z[1] => Datapath_pipeline_1:inst20.Z[1]
+Z[2] => Datapath_pipeline_1:inst20.Z[2]
+Z[3] => Datapath_pipeline_1:inst20.Z[3]
+Z[4] => Datapath_pipeline_1:inst20.Z[4]
+Z[5] => Datapath_pipeline_1:inst20.Z[5]
+Z[6] => Datapath_pipeline_1:inst20.Z[6]
+Z[7] => Datapath_pipeline_1:inst20.Z[7]
+Z[8] => Datapath_pipeline_1:inst20.Z[8]
+Z[9] => Datapath_pipeline_1:inst20.Z[9]
+Z[10] => Datapath_pipeline_1:inst20.Z[10]
+Z[11] => Datapath_pipeline_1:inst20.Z[11]
+Z[12] => Datapath_pipeline_1:inst20.Z[12]
+Z[13] => Datapath_pipeline_1:inst20.Z[13]
+Z[14] => Datapath_pipeline_1:inst20.Z[14]
+Z[15] => Datapath_pipeline_1:inst20.Z[15]
+Cos[0] <= Datapath_pipeline_2:inst19.Cos[0]
+Cos[1] <= Datapath_pipeline_2:inst19.Cos[1]
+Cos[2] <= Datapath_pipeline_2:inst19.Cos[2]
+Cos[3] <= Datapath_pipeline_2:inst19.Cos[3]
+Cos[4] <= Datapath_pipeline_2:inst19.Cos[4]
+Cos[5] <= Datapath_pipeline_2:inst19.Cos[5]
+Cos[6] <= Datapath_pipeline_2:inst19.Cos[6]
+Cos[7] <= Datapath_pipeline_2:inst19.Cos[7]
+Cos[8] <= Datapath_pipeline_2:inst19.Cos[8]
+Cos[9] <= Datapath_pipeline_2:inst19.Cos[9]
+Cos[10] <= Datapath_pipeline_2:inst19.Cos[10]
+Cos[11] <= Datapath_pipeline_2:inst19.Cos[11]
+Cos[12] <= Datapath_pipeline_2:inst19.Cos[12]
+Cos[13] <= Datapath_pipeline_2:inst19.Cos[13]
+Cos[14] <= Datapath_pipeline_2:inst19.Cos[14]
+Cos[15] <= Datapath_pipeline_2:inst19.Cos[15]
+i13_1[0] <= Datapath_pipeline_1:inst20.i[0]
+i13_1[1] <= Datapath_pipeline_1:inst20.i[1]
+i13_1[2] <= Datapath_pipeline_1:inst20.i[2]
+i13_1[3] <= Datapath_pipeline_1:inst20.i[3]
+i13_2[0] <= Datapath_pipeline_2:inst19.i[0]
+i13_2[1] <= Datapath_pipeline_2:inst19.i[1]
+i13_2[2] <= Datapath_pipeline_2:inst19.i[2]
+i13_2[3] <= Datapath_pipeline_2:inst19.i[3]
+Sin[0] <= Datapath_pipeline_2:inst19.Sin[0]
+Sin[1] <= Datapath_pipeline_2:inst19.Sin[1]
+Sin[2] <= Datapath_pipeline_2:inst19.Sin[2]
+Sin[3] <= Datapath_pipeline_2:inst19.Sin[3]
+Sin[4] <= Datapath_pipeline_2:inst19.Sin[4]
+Sin[5] <= Datapath_pipeline_2:inst19.Sin[5]
+Sin[6] <= Datapath_pipeline_2:inst19.Sin[6]
+Sin[7] <= Datapath_pipeline_2:inst19.Sin[7]
+Sin[8] <= Datapath_pipeline_2:inst19.Sin[8]
+Sin[9] <= Datapath_pipeline_2:inst19.Sin[9]
+Sin[10] <= Datapath_pipeline_2:inst19.Sin[10]
+Sin[11] <= Datapath_pipeline_2:inst19.Sin[11]
+Sin[12] <= Datapath_pipeline_2:inst19.Sin[12]
+Sin[13] <= Datapath_pipeline_2:inst19.Sin[13]
+Sin[14] <= Datapath_pipeline_2:inst19.Sin[14]
+Sin[15] <= Datapath_pipeline_2:inst19.Sin[15]
+State1[0] <= Control_pipeline:inst.Q0
+State1[1] <= Control_pipeline:inst.Q1
+State1[2] <= Control_pipeline:inst.Q2
+State1[3] <= Control_pipeline:inst.Q3
+State2[0] <= Control_pipeline:inst18.Q0
+State2[1] <= Control_pipeline:inst18.Q1
+State2[2] <= Control_pipeline:inst18.Q2
+State2[3] <= Control_pipeline:inst18.Q3
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18
+LoadR1 <= OutputLogic:inst3.LoadR1
+Q3 <= State_reg:inst.Q3
+Start => Next_State:inst2.Start
+z_MSB => Next_State:inst2.z_MSB
+Eq13 => Next_State:inst2.Eq13
+CLK => State_reg:inst.CLK
+Q2 <= State_reg:inst.Q2
+Q1 <= State_reg:inst.Q1
+Q0 <= State_reg:inst.Q0
+LoadR2 <= OutputLogic:inst3.LoadR2
+LoadR3 <= OutputLogic:inst3.LoadR3
+TriR1 <= OutputLogic:inst3.TriR1
+TriR2 <= OutputLogic:inst3.TriR2
+TriR3 <= OutputLogic:inst3.TriR3
+LoadR4 <= OutputLogic:inst3.LoadR4
+LoadR5 <= OutputLogic:inst3.LoadR5
+Sel_AU <= OutputLogic:inst3.Sel_AU
+TriR4 <= OutputLogic:inst3.TriR4
+TriR5 <= OutputLogic:inst3.TriR5
+TriAU <= OutputLogic:inst3.TriAU
+TriRom <= OutputLogic:inst3.TriRom
+TriShift <= OutputLogic:inst3.TriShift
+En_Cnt <= OutputLogic:inst3.En_Cnt
+Set_Cnt <= OutputLogic:inst3.Set_Cnt
+RST_Cnt <= OutputLogic:inst3.RST_Cnt
+TriInZ <= OutputLogic:inst3.TriInZ
+TriR2_Out <= OutputLogic:inst3.TriR2_Out
+TriZero <= OutputLogic:inst3.TriZero
+TriX <= OutputLogic:inst3.TriX
+TriKconst <= OutputLogic:inst3.TriKconst
+TriY <= OutputLogic:inst3.TriY
+Done <= OutputLogic:inst3.Done
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3
+LoadR1 <= R1:R1_inst.LoadR1
+S1 => R1:R1_inst.S1
+S1 => R2:R2_inst.S1
+S1 => R3:R3_inst.S1
+S1 => En_Set_RST_Cnt:En_Set_RST_Cnt_inst.S1
+S1 => TriInZ.DATAIN
+S1 => TriZero.DATAIN
+S1 => TriKconst.DATAIN
+S5 => R1:R1_inst.S5
+S5 => R2:R2_inst.S5
+S5 => R4:R4_inst.S5
+S5 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S5
+S9 => R1:R1_inst.S9
+S9 => R2:R2_inst.S9
+S9 => R4:R4_inst.S9
+S9 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S9
+S2 => R1:R1_inst.S2
+S2 => R4:R4_inst.S2
+S2 => TriShift:TriShift_inst.S2
+S4 => R1:R1_inst.S4
+S4 => R5:R5_inst.S4
+S4 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S4
+S8 => R1:R1_inst.S8
+S8 => R5:R5_inst.S8
+S13 => R1:R1_inst.S13
+S13 => TriR2_Out.DATAIN
+S13 => TriX.DATAIN
+S13 => TriY.DATAIN
+S13 => Done.DATAIN
+TriR1 <= R1:R1_inst.TriR1
+LoadR2 <= R2:R2_inst.LoadR2
+S6 => R2:R2_inst.S6
+S6 => R3:R3_inst.S6
+S6 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S6
+S6 => TriRom:TriRom_inst.S6
+S10 => R2:R2_inst.S10
+S10 => R3:R3_inst.S10
+S10 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S10
+S10 => TriRom:TriRom_inst.S10
+S3 => R2:R2_inst.S3
+S3 => R5:R5_inst.S3
+S3 => TriShift:TriShift_inst.S3
+TriR2 <= R2:R2_inst.TriR2
+LoadR3 <= R3:R3_inst.LoadR3
+S7 => R3:R3_inst.S7
+S7 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S7
+S11 => R3:R3_inst.S11
+S11 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S11
+TriR3 <= R3:R3_inst.TriR3
+LoadR4 <= R4:R4_inst.LoadR4
+TriR4 <= R4:R4_inst.TriR4
+LoadR5 <= R5:R5_inst.LoadR5
+TriR5 <= R5:R5_inst.TriR5
+Sel_AU <= Sel_AU_TriAU:Sel_AU_TriAU_inst.Sel_AU
+TriAU <= Sel_AU_TriAU:Sel_AU_TriAU_inst.TriAU
+TriRom <= TriRom:TriRom_inst.TriRom
+TriShift <= TriShift:TriShift_inst.TriShift
+En_Cnt <= En_Set_RST_Cnt:En_Set_RST_Cnt_inst.En_Cnt
+S12 => En_Set_RST_Cnt:En_Set_RST_Cnt_inst.S12
+Set_Cnt <= En_Set_RST_Cnt:En_Set_RST_Cnt_inst.Set_Cnt
+RST_Cnt <= En_Set_RST_Cnt:En_Set_RST_Cnt_inst.RST_Cnt
+TriInZ <= S1.DB_MAX_OUTPUT_PORT_TYPE
+TriZero <= S1.DB_MAX_OUTPUT_PORT_TYPE
+TriKconst <= S1.DB_MAX_OUTPUT_PORT_TYPE
+TriR2_Out <= S13.DB_MAX_OUTPUT_PORT_TYPE
+TriX <= S13.DB_MAX_OUTPUT_PORT_TYPE
+TriY <= S13.DB_MAX_OUTPUT_PORT_TYPE
+Done <= S13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R1:R1_inst
+LoadR1 <= LoadR1_or.DB_MAX_OUTPUT_PORT_TYPE
+S5 => LoadR1_or.IN0
+S9 => LoadR1_or.IN1
+S1 => LoadR1_or.IN2
+TriR1 <= TriR1_or.DB_MAX_OUTPUT_PORT_TYPE
+S2 => TriR1_or.IN0
+S8 => TriR1_or.IN1
+S13 => TriR1_or.IN2
+S4 => TriR1_or.IN3
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R2:R2_inst
+LoadR2 <= LoadR2_or.DB_MAX_OUTPUT_PORT_TYPE
+S6 => LoadR2_or.IN0
+S10 => LoadR2_or.IN1
+S1 => LoadR2_or.IN2
+TriR2 <= TriR2_or.DB_MAX_OUTPUT_PORT_TYPE
+S5 => TriR2_or.IN0
+S9 => TriR2_or.IN1
+S3 => TriR2_or.IN2
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R3:R3_inst
+LoadR3 <= LoadR3_or.DB_MAX_OUTPUT_PORT_TYPE
+S7 => LoadR3_or.IN0
+S11 => LoadR3_or.IN1
+S1 => LoadR3_or.IN2
+TriR3 <= TriR3_or.DB_MAX_OUTPUT_PORT_TYPE
+S10 => TriR3_or.IN0
+S6 => TriR3_or.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R4:R4_inst
+LoadR4 <= S2.DB_MAX_OUTPUT_PORT_TYPE
+S2 => LoadR4.DATAIN
+TriR4 <= TriR4_or.DB_MAX_OUTPUT_PORT_TYPE
+S9 => TriR4_or.IN0
+S5 => TriR4_or.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R5:R5_inst
+LoadR5 <= S3.DB_MAX_OUTPUT_PORT_TYPE
+S3 => LoadR5.DATAIN
+TriR5 <= TriR5_or.DB_MAX_OUTPUT_PORT_TYPE
+S8 => TriR5_or.IN0
+S4 => TriR5_or.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|Sel_AU_TriAU:Sel_AU_TriAU_inst
+Sel_AU <= Sel_AU_or.DB_MAX_OUTPUT_PORT_TYPE
+S6 => Sel_AU_or.IN0
+S6 => TriAU_or.IN2
+S9 => Sel_AU_or.IN1
+S9 => TriAU_or.IN3
+S4 => Sel_AU_or.IN2
+TriAU <= TriAU_or.DB_MAX_OUTPUT_PORT_TYPE
+S5 => TriAU_or.IN0
+S7 => TriAU_or.IN1
+S10 => TriAU_or.IN4
+S11 => TriAU_or.IN5
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|TriRom:TriRom_inst
+TriRom <= TriRom_or.DB_MAX_OUTPUT_PORT_TYPE
+S10 => TriRom_or.IN0
+S6 => TriRom_or.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|TriShift:TriShift_inst
+TriShift <= TriShift_or.DB_MAX_OUTPUT_PORT_TYPE
+S3 => TriShift_or.IN0
+S2 => TriShift_or.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|En_Set_RST_Cnt:En_Set_RST_Cnt_inst
+En_Cnt <= S12.DB_MAX_OUTPUT_PORT_TYPE
+S12 => En_Cnt.DATAIN
+Set_Cnt <= <GND>
+RST_Cnt <= S1.DB_MAX_OUTPUT_PORT_TYPE
+S1 => RST_Cnt.DATAIN
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|State_decode:inst1
+S0 <= Decode_S0.DB_MAX_OUTPUT_PORT_TYPE
+Q3 => Invert_Q3.IN0
+Q3 => Decode_S8.IN0
+Q3 => Decode_S9.IN0
+Q3 => Decode_S10.IN0
+Q3 => Decode_S11.IN0
+Q3 => Decode_S12.IN0
+Q3 => Decode_S13.IN0
+Q2 => Invert_Q2.IN0
+Q2 => Decode_S4.IN1
+Q2 => Decode_S5.IN1
+Q2 => Decode_S6.IN1
+Q2 => Decode_S7.IN1
+Q2 => Decode_S12.IN1
+Q2 => Decode_S13.IN1
+Q1 => Invert_Q1.IN0
+Q1 => Decode_S2.IN2
+Q1 => Decode_S3.IN2
+Q1 => Decode_S6.IN2
+Q1 => Decode_S7.IN2
+Q1 => Decode_S10.IN2
+Q1 => Decode_S11.IN2
+Q0 => Invert_Q0.IN0
+Q0 => Decode_S1.IN3
+Q0 => Decode_S3.IN3
+Q0 => Decode_S5.IN3
+Q0 => Decode_S7.IN3
+Q0 => Decode_S9.IN3
+Q0 => Decode_S11.IN3
+Q0 => Decode_S13.IN3
+S1 <= Decode_S1.DB_MAX_OUTPUT_PORT_TYPE
+S2 <= Decode_S2.DB_MAX_OUTPUT_PORT_TYPE
+S3 <= Decode_S3.DB_MAX_OUTPUT_PORT_TYPE
+S4 <= Decode_S4.DB_MAX_OUTPUT_PORT_TYPE
+S5 <= Decode_S5.DB_MAX_OUTPUT_PORT_TYPE
+S6 <= Decode_S6.DB_MAX_OUTPUT_PORT_TYPE
+S7 <= Decode_S7.DB_MAX_OUTPUT_PORT_TYPE
+S8 <= Decode_S8.DB_MAX_OUTPUT_PORT_TYPE
+S9 <= Decode_S9.DB_MAX_OUTPUT_PORT_TYPE
+S10 <= Decode_S10.DB_MAX_OUTPUT_PORT_TYPE
+S11 <= Decode_S11.DB_MAX_OUTPUT_PORT_TYPE
+S12 <= Decode_S12.DB_MAX_OUTPUT_PORT_TYPE
+S13 <= Decode_S13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|State_reg:inst
+Q3 <= State_Q3.DB_MAX_OUTPUT_PORT_TYPE
+CLK => State_Q3.CLK
+CLK => State_Q2.CLK
+CLK => State_Q1.CLK
+CLK => State_Q0.CLK
+D3 => State_Q3.DATAIN
+Q2 <= State_Q2.DB_MAX_OUTPUT_PORT_TYPE
+D2 => State_Q2.DATAIN
+Q1 <= State_Q1.DB_MAX_OUTPUT_PORT_TYPE
+D1 => State_Q1.DATAIN
+Q0 <= State_Q0.DB_MAX_OUTPUT_PORT_TYPE
+D0 => State_Q0.DATAIN
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|Next_State:inst2
+D3 <= D3_or.DB_MAX_OUTPUT_PORT_TYPE
+S3 => NegBranch_and.IN0
+S3 => PosBranch_and.IN0
+z_MSB => NegBranch_and.IN1
+z_MSB => PositiveZ_not.IN0
+S8 => D3_or.IN1
+S8 => D0_or.IN5
+S7 => D3_or.IN2
+S7 => D2_or.IN5
+S9 => D3_or.IN3
+S9 => D1_or.IN5
+S11 => D3_or.IN4
+S11 => D2_or.IN4
+S10 => D3_or.IN5
+S10 => D1_or.IN4
+S10 => D0_or.IN4
+S12 => LastIter_and.IN0
+S12 => MoreIter_and.IN0
+Eq13 => LastIter_and.IN1
+Eq13 => MoreCount_not.IN0
+D2 <= D2_or.DB_MAX_OUTPUT_PORT_TYPE
+S5 => D2_or.IN1
+S5 => D1_or.IN1
+S4 => D2_or.IN2
+S4 => D0_or.IN1
+S6 => D2_or.IN3
+S6 => D1_or.IN3
+S6 => D0_or.IN3
+D1 <= D1_or.DB_MAX_OUTPUT_PORT_TYPE
+S1 => D1_or.IN0
+S2 => D1_or.IN2
+S2 => D0_or.IN2
+D0 <= D0_or.DB_MAX_OUTPUT_PORT_TYPE
+S0 => AcceptStart_and.IN0
+Start => AcceptStart_and.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst
+LoadR1 <= OutputLogic:inst3.LoadR1
+Q3 <= State_reg:inst.Q3
+Start => Next_State:inst2.Start
+z_MSB => Next_State:inst2.z_MSB
+Eq13 => Next_State:inst2.Eq13
+CLK => State_reg:inst.CLK
+Q2 <= State_reg:inst.Q2
+Q1 <= State_reg:inst.Q1
+Q0 <= State_reg:inst.Q0
+LoadR2 <= OutputLogic:inst3.LoadR2
+LoadR3 <= OutputLogic:inst3.LoadR3
+TriR1 <= OutputLogic:inst3.TriR1
+TriR2 <= OutputLogic:inst3.TriR2
+TriR3 <= OutputLogic:inst3.TriR3
+LoadR4 <= OutputLogic:inst3.LoadR4
+LoadR5 <= OutputLogic:inst3.LoadR5
+Sel_AU <= OutputLogic:inst3.Sel_AU
+TriR4 <= OutputLogic:inst3.TriR4
+TriR5 <= OutputLogic:inst3.TriR5
+TriAU <= OutputLogic:inst3.TriAU
+TriRom <= OutputLogic:inst3.TriRom
+TriShift <= OutputLogic:inst3.TriShift
+En_Cnt <= OutputLogic:inst3.En_Cnt
+Set_Cnt <= OutputLogic:inst3.Set_Cnt
+RST_Cnt <= OutputLogic:inst3.RST_Cnt
+TriInZ <= OutputLogic:inst3.TriInZ
+TriR2_Out <= OutputLogic:inst3.TriR2_Out
+TriZero <= OutputLogic:inst3.TriZero
+TriX <= OutputLogic:inst3.TriX
+TriKconst <= OutputLogic:inst3.TriKconst
+TriY <= OutputLogic:inst3.TriY
+Done <= OutputLogic:inst3.Done
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3
+LoadR1 <= R1:R1_inst.LoadR1
+S1 => R1:R1_inst.S1
+S1 => R2:R2_inst.S1
+S1 => R3:R3_inst.S1
+S1 => En_Set_RST_Cnt:En_Set_RST_Cnt_inst.S1
+S1 => TriInZ.DATAIN
+S1 => TriZero.DATAIN
+S1 => TriKconst.DATAIN
+S5 => R1:R1_inst.S5
+S5 => R2:R2_inst.S5
+S5 => R4:R4_inst.S5
+S5 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S5
+S9 => R1:R1_inst.S9
+S9 => R2:R2_inst.S9
+S9 => R4:R4_inst.S9
+S9 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S9
+S2 => R1:R1_inst.S2
+S2 => R4:R4_inst.S2
+S2 => TriShift:TriShift_inst.S2
+S4 => R1:R1_inst.S4
+S4 => R5:R5_inst.S4
+S4 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S4
+S8 => R1:R1_inst.S8
+S8 => R5:R5_inst.S8
+S13 => R1:R1_inst.S13
+S13 => TriR2_Out.DATAIN
+S13 => TriX.DATAIN
+S13 => TriY.DATAIN
+S13 => Done.DATAIN
+TriR1 <= R1:R1_inst.TriR1
+LoadR2 <= R2:R2_inst.LoadR2
+S6 => R2:R2_inst.S6
+S6 => R3:R3_inst.S6
+S6 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S6
+S6 => TriRom:TriRom_inst.S6
+S10 => R2:R2_inst.S10
+S10 => R3:R3_inst.S10
+S10 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S10
+S10 => TriRom:TriRom_inst.S10
+S3 => R2:R2_inst.S3
+S3 => R5:R5_inst.S3
+S3 => TriShift:TriShift_inst.S3
+TriR2 <= R2:R2_inst.TriR2
+LoadR3 <= R3:R3_inst.LoadR3
+S7 => R3:R3_inst.S7
+S7 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S7
+S11 => R3:R3_inst.S11
+S11 => Sel_AU_TriAU:Sel_AU_TriAU_inst.S11
+TriR3 <= R3:R3_inst.TriR3
+LoadR4 <= R4:R4_inst.LoadR4
+TriR4 <= R4:R4_inst.TriR4
+LoadR5 <= R5:R5_inst.LoadR5
+TriR5 <= R5:R5_inst.TriR5
+Sel_AU <= Sel_AU_TriAU:Sel_AU_TriAU_inst.Sel_AU
+TriAU <= Sel_AU_TriAU:Sel_AU_TriAU_inst.TriAU
+TriRom <= TriRom:TriRom_inst.TriRom
+TriShift <= TriShift:TriShift_inst.TriShift
+En_Cnt <= En_Set_RST_Cnt:En_Set_RST_Cnt_inst.En_Cnt
+S12 => En_Set_RST_Cnt:En_Set_RST_Cnt_inst.S12
+Set_Cnt <= En_Set_RST_Cnt:En_Set_RST_Cnt_inst.Set_Cnt
+RST_Cnt <= En_Set_RST_Cnt:En_Set_RST_Cnt_inst.RST_Cnt
+TriInZ <= S1.DB_MAX_OUTPUT_PORT_TYPE
+TriZero <= S1.DB_MAX_OUTPUT_PORT_TYPE
+TriKconst <= S1.DB_MAX_OUTPUT_PORT_TYPE
+TriR2_Out <= S13.DB_MAX_OUTPUT_PORT_TYPE
+TriX <= S13.DB_MAX_OUTPUT_PORT_TYPE
+TriY <= S13.DB_MAX_OUTPUT_PORT_TYPE
+Done <= S13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|R1:R1_inst
+LoadR1 <= LoadR1_or.DB_MAX_OUTPUT_PORT_TYPE
+S5 => LoadR1_or.IN0
+S9 => LoadR1_or.IN1
+S1 => LoadR1_or.IN2
+TriR1 <= TriR1_or.DB_MAX_OUTPUT_PORT_TYPE
+S2 => TriR1_or.IN0
+S8 => TriR1_or.IN1
+S13 => TriR1_or.IN2
+S4 => TriR1_or.IN3
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|R2:R2_inst
+LoadR2 <= LoadR2_or.DB_MAX_OUTPUT_PORT_TYPE
+S6 => LoadR2_or.IN0
+S10 => LoadR2_or.IN1
+S1 => LoadR2_or.IN2
+TriR2 <= TriR2_or.DB_MAX_OUTPUT_PORT_TYPE
+S5 => TriR2_or.IN0
+S9 => TriR2_or.IN1
+S3 => TriR2_or.IN2
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|R3:R3_inst
+LoadR3 <= LoadR3_or.DB_MAX_OUTPUT_PORT_TYPE
+S7 => LoadR3_or.IN0
+S11 => LoadR3_or.IN1
+S1 => LoadR3_or.IN2
+TriR3 <= TriR3_or.DB_MAX_OUTPUT_PORT_TYPE
+S10 => TriR3_or.IN0
+S6 => TriR3_or.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|R4:R4_inst
+LoadR4 <= S2.DB_MAX_OUTPUT_PORT_TYPE
+S2 => LoadR4.DATAIN
+TriR4 <= TriR4_or.DB_MAX_OUTPUT_PORT_TYPE
+S9 => TriR4_or.IN0
+S5 => TriR4_or.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|R5:R5_inst
+LoadR5 <= S3.DB_MAX_OUTPUT_PORT_TYPE
+S3 => LoadR5.DATAIN
+TriR5 <= TriR5_or.DB_MAX_OUTPUT_PORT_TYPE
+S8 => TriR5_or.IN0
+S4 => TriR5_or.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|Sel_AU_TriAU:Sel_AU_TriAU_inst
+Sel_AU <= Sel_AU_or.DB_MAX_OUTPUT_PORT_TYPE
+S6 => Sel_AU_or.IN0
+S6 => TriAU_or.IN2
+S9 => Sel_AU_or.IN1
+S9 => TriAU_or.IN3
+S4 => Sel_AU_or.IN2
+TriAU <= TriAU_or.DB_MAX_OUTPUT_PORT_TYPE
+S5 => TriAU_or.IN0
+S7 => TriAU_or.IN1
+S10 => TriAU_or.IN4
+S11 => TriAU_or.IN5
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|TriRom:TriRom_inst
+TriRom <= TriRom_or.DB_MAX_OUTPUT_PORT_TYPE
+S10 => TriRom_or.IN0
+S6 => TriRom_or.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|TriShift:TriShift_inst
+TriShift <= TriShift_or.DB_MAX_OUTPUT_PORT_TYPE
+S3 => TriShift_or.IN0
+S2 => TriShift_or.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|En_Set_RST_Cnt:En_Set_RST_Cnt_inst
+En_Cnt <= S12.DB_MAX_OUTPUT_PORT_TYPE
+S12 => En_Cnt.DATAIN
+Set_Cnt <= <GND>
+RST_Cnt <= S1.DB_MAX_OUTPUT_PORT_TYPE
+S1 => RST_Cnt.DATAIN
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|State_decode:inst1
+S0 <= Decode_S0.DB_MAX_OUTPUT_PORT_TYPE
+Q3 => Invert_Q3.IN0
+Q3 => Decode_S8.IN0
+Q3 => Decode_S9.IN0
+Q3 => Decode_S10.IN0
+Q3 => Decode_S11.IN0
+Q3 => Decode_S12.IN0
+Q3 => Decode_S13.IN0
+Q2 => Invert_Q2.IN0
+Q2 => Decode_S4.IN1
+Q2 => Decode_S5.IN1
+Q2 => Decode_S6.IN1
+Q2 => Decode_S7.IN1
+Q2 => Decode_S12.IN1
+Q2 => Decode_S13.IN1
+Q1 => Invert_Q1.IN0
+Q1 => Decode_S2.IN2
+Q1 => Decode_S3.IN2
+Q1 => Decode_S6.IN2
+Q1 => Decode_S7.IN2
+Q1 => Decode_S10.IN2
+Q1 => Decode_S11.IN2
+Q0 => Invert_Q0.IN0
+Q0 => Decode_S1.IN3
+Q0 => Decode_S3.IN3
+Q0 => Decode_S5.IN3
+Q0 => Decode_S7.IN3
+Q0 => Decode_S9.IN3
+Q0 => Decode_S11.IN3
+Q0 => Decode_S13.IN3
+S1 <= Decode_S1.DB_MAX_OUTPUT_PORT_TYPE
+S2 <= Decode_S2.DB_MAX_OUTPUT_PORT_TYPE
+S3 <= Decode_S3.DB_MAX_OUTPUT_PORT_TYPE
+S4 <= Decode_S4.DB_MAX_OUTPUT_PORT_TYPE
+S5 <= Decode_S5.DB_MAX_OUTPUT_PORT_TYPE
+S6 <= Decode_S6.DB_MAX_OUTPUT_PORT_TYPE
+S7 <= Decode_S7.DB_MAX_OUTPUT_PORT_TYPE
+S8 <= Decode_S8.DB_MAX_OUTPUT_PORT_TYPE
+S9 <= Decode_S9.DB_MAX_OUTPUT_PORT_TYPE
+S10 <= Decode_S10.DB_MAX_OUTPUT_PORT_TYPE
+S11 <= Decode_S11.DB_MAX_OUTPUT_PORT_TYPE
+S12 <= Decode_S12.DB_MAX_OUTPUT_PORT_TYPE
+S13 <= Decode_S13.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|State_reg:inst
+Q3 <= State_Q3.DB_MAX_OUTPUT_PORT_TYPE
+CLK => State_Q3.CLK
+CLK => State_Q2.CLK
+CLK => State_Q1.CLK
+CLK => State_Q0.CLK
+D3 => State_Q3.DATAIN
+Q2 <= State_Q2.DB_MAX_OUTPUT_PORT_TYPE
+D2 => State_Q2.DATAIN
+Q1 <= State_Q1.DB_MAX_OUTPUT_PORT_TYPE
+D1 => State_Q1.DATAIN
+Q0 <= State_Q0.DB_MAX_OUTPUT_PORT_TYPE
+D0 => State_Q0.DATAIN
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|Next_State:inst2
+D3 <= D3_or.DB_MAX_OUTPUT_PORT_TYPE
+S3 => NegBranch_and.IN0
+S3 => PosBranch_and.IN0
+z_MSB => NegBranch_and.IN1
+z_MSB => PositiveZ_not.IN0
+S8 => D3_or.IN1
+S8 => D0_or.IN5
+S7 => D3_or.IN2
+S7 => D2_or.IN5
+S9 => D3_or.IN3
+S9 => D1_or.IN5
+S11 => D3_or.IN4
+S11 => D2_or.IN4
+S10 => D3_or.IN5
+S10 => D1_or.IN4
+S10 => D0_or.IN4
+S12 => LastIter_and.IN0
+S12 => MoreIter_and.IN0
+Eq13 => LastIter_and.IN1
+Eq13 => MoreCount_not.IN0
+D2 <= D2_or.DB_MAX_OUTPUT_PORT_TYPE
+S5 => D2_or.IN1
+S5 => D1_or.IN1
+S4 => D2_or.IN2
+S4 => D0_or.IN1
+S6 => D2_or.IN3
+S6 => D1_or.IN3
+S6 => D0_or.IN3
+D1 <= D1_or.DB_MAX_OUTPUT_PORT_TYPE
+S1 => D1_or.IN0
+S2 => D1_or.IN2
+S2 => D0_or.IN2
+D0 <= D0_or.DB_MAX_OUTPUT_PORT_TYPE
+S0 => AcceptStart_and.IN0
+Start => AcceptStart_and.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20
+Cos[0] <= inst17[0].DB_MAX_OUTPUT_PORT_TYPE
+Cos[1] <= inst17[1].DB_MAX_OUTPUT_PORT_TYPE
+Cos[2] <= inst17[2].DB_MAX_OUTPUT_PORT_TYPE
+Cos[3] <= inst17[3].DB_MAX_OUTPUT_PORT_TYPE
+Cos[4] <= inst17[4].DB_MAX_OUTPUT_PORT_TYPE
+Cos[5] <= inst17[5].DB_MAX_OUTPUT_PORT_TYPE
+Cos[6] <= inst17[6].DB_MAX_OUTPUT_PORT_TYPE
+Cos[7] <= inst17[7].DB_MAX_OUTPUT_PORT_TYPE
+Cos[8] <= inst17[8].DB_MAX_OUTPUT_PORT_TYPE
+Cos[9] <= inst17[9].DB_MAX_OUTPUT_PORT_TYPE
+Cos[10] <= inst17[10].DB_MAX_OUTPUT_PORT_TYPE
+Cos[11] <= inst17[11].DB_MAX_OUTPUT_PORT_TYPE
+Cos[12] <= inst17[12].DB_MAX_OUTPUT_PORT_TYPE
+Cos[13] <= inst17[13].DB_MAX_OUTPUT_PORT_TYPE
+Cos[14] <= inst17[14].DB_MAX_OUTPUT_PORT_TYPE
+Cos[15] <= inst17[15].DB_MAX_OUTPUT_PORT_TYPE
+LoadR1 => Register_16bit:inst2.Load_EN
+CLK => Register_16bit:inst2.CLK
+CLK => Up_couter:inst12.CLK
+CLK => addsub16_pipe2:inst15.CLK
+CLK => Register_16bit:inst5.CLK
+CLK => Register_16bit:inst3.CLK
+CLK => Register_16bit:inst6.CLK
+CLK => Register_16bit:inst4.CLK
+TriKconst => inst19[15].OE
+TriKconst => inst19[14].OE
+TriKconst => inst19[13].OE
+TriKconst => inst19[12].OE
+TriKconst => inst19[11].OE
+TriKconst => inst19[10].OE
+TriKconst => inst19[9].OE
+TriKconst => inst19[8].OE
+TriKconst => inst19[7].OE
+TriKconst => inst19[6].OE
+TriKconst => inst19[5].OE
+TriKconst => inst19[4].OE
+TriKconst => inst19[3].OE
+TriKconst => inst19[2].OE
+TriKconst => inst19[1].OE
+TriKconst => inst19[0].OE
+EnCount => Up_couter:inst12.E
+SetCount => Up_couter:inst12.Set
+ResetCount => Up_couter:inst12.Reset
+TriShif => inst25[15].OE
+TriShif => inst25[14].OE
+TriShif => inst25[13].OE
+TriShif => inst25[12].OE
+TriShif => inst25[11].OE
+TriShif => inst25[10].OE
+TriShif => inst25[9].OE
+TriShif => inst25[8].OE
+TriShif => inst25[7].OE
+TriShif => inst25[6].OE
+TriShif => inst25[5].OE
+TriShif => inst25[4].OE
+TriShif => inst25[3].OE
+TriShif => inst25[2].OE
+TriShif => inst25[1].OE
+TriShif => inst25[0].OE
+Sel_AU => addsub16_pipe2:inst15.Sub
+Sel_AU => addsub16_pipe2:inst15.Cin
+LoadR4 => Register_16bit:inst5.Load_EN
+TriR4 => inst10[15].OE
+TriR4 => inst10[14].OE
+TriR4 => inst10[13].OE
+TriR4 => inst10[12].OE
+TriR4 => inst10[11].OE
+TriR4 => inst10[10].OE
+TriR4 => inst10[9].OE
+TriR4 => inst10[8].OE
+TriR4 => inst10[7].OE
+TriR4 => inst10[6].OE
+TriR4 => inst10[5].OE
+TriR4 => inst10[4].OE
+TriR4 => inst10[3].OE
+TriR4 => inst10[2].OE
+TriR4 => inst10[1].OE
+TriR4 => inst10[0].OE
+LoadR2 => Register_16bit:inst3.Load_EN
+TriAU => inst21[15].OE
+TriAU => inst21[14].OE
+TriAU => inst21[13].OE
+TriAU => inst21[12].OE
+TriAU => inst21[11].OE
+TriAU => inst21[10].OE
+TriAU => inst21[9].OE
+TriAU => inst21[8].OE
+TriAU => inst21[7].OE
+TriAU => inst21[6].OE
+TriAU => inst21[5].OE
+TriAU => inst21[4].OE
+TriAU => inst21[3].OE
+TriAU => inst21[2].OE
+TriAU => inst21[1].OE
+TriAU => inst21[0].OE
+TriAU => inst20[15].OE
+TriAU => inst20[14].OE
+TriAU => inst20[13].OE
+TriAU => inst20[12].OE
+TriAU => inst20[11].OE
+TriAU => inst20[10].OE
+TriAU => inst20[9].OE
+TriAU => inst20[8].OE
+TriAU => inst20[7].OE
+TriAU => inst20[6].OE
+TriAU => inst20[5].OE
+TriAU => inst20[4].OE
+TriAU => inst20[3].OE
+TriAU => inst20[2].OE
+TriAU => inst20[1].OE
+TriAU => inst20[0].OE
+TriAU => inst22[15].OE
+TriAU => inst22[14].OE
+TriAU => inst22[13].OE
+TriAU => inst22[12].OE
+TriAU => inst22[11].OE
+TriAU => inst22[10].OE
+TriAU => inst22[9].OE
+TriAU => inst22[8].OE
+TriAU => inst22[7].OE
+TriAU => inst22[6].OE
+TriAU => inst22[5].OE
+TriAU => inst22[4].OE
+TriAU => inst22[3].OE
+TriAU => inst22[2].OE
+TriAU => inst22[1].OE
+TriAU => inst22[0].OE
+TriZero => inst24[15].OE
+TriZero => inst24[14].OE
+TriZero => inst24[13].OE
+TriZero => inst24[12].OE
+TriZero => inst24[11].OE
+TriZero => inst24[10].OE
+TriZero => inst24[9].OE
+TriZero => inst24[8].OE
+TriZero => inst24[7].OE
+TriZero => inst24[6].OE
+TriZero => inst24[5].OE
+TriZero => inst24[4].OE
+TriZero => inst24[3].OE
+TriZero => inst24[2].OE
+TriZero => inst24[1].OE
+TriZero => inst24[0].OE
+TriR2_Out => inst13[15].OE
+TriR2_Out => inst13[14].OE
+TriR2_Out => inst13[13].OE
+TriR2_Out => inst13[12].OE
+TriR2_Out => inst13[11].OE
+TriR2_Out => inst13[10].OE
+TriR2_Out => inst13[9].OE
+TriR2_Out => inst13[8].OE
+TriR2_Out => inst13[7].OE
+TriR2_Out => inst13[6].OE
+TriR2_Out => inst13[5].OE
+TriR2_Out => inst13[4].OE
+TriR2_Out => inst13[3].OE
+TriR2_Out => inst13[2].OE
+TriR2_Out => inst13[1].OE
+TriR2_Out => inst13[0].OE
+TriROM => inst23[15].OE
+TriROM => inst23[14].OE
+TriROM => inst23[13].OE
+TriROM => inst23[12].OE
+TriROM => inst23[11].OE
+TriROM => inst23[10].OE
+TriROM => inst23[9].OE
+TriROM => inst23[8].OE
+TriROM => inst23[7].OE
+TriROM => inst23[6].OE
+TriROM => inst23[5].OE
+TriROM => inst23[4].OE
+TriROM => inst23[3].OE
+TriROM => inst23[2].OE
+TriROM => inst23[1].OE
+TriROM => inst23[0].OE
+LoadR5 => Register_16bit:inst6.Load_EN
+TriR5 => inst11[15].OE
+TriR5 => inst11[14].OE
+TriR5 => inst11[13].OE
+TriR5 => inst11[12].OE
+TriR5 => inst11[11].OE
+TriR5 => inst11[10].OE
+TriR5 => inst11[9].OE
+TriR5 => inst11[8].OE
+TriR5 => inst11[7].OE
+TriR5 => inst11[6].OE
+TriR5 => inst11[5].OE
+TriR5 => inst11[4].OE
+TriR5 => inst11[3].OE
+TriR5 => inst11[2].OE
+TriR5 => inst11[1].OE
+TriR5 => inst11[0].OE
+TriR1 => inst7[15].OE
+TriR1 => inst7[14].OE
+TriR1 => inst7[13].OE
+TriR1 => inst7[12].OE
+TriR1 => inst7[11].OE
+TriR1 => inst7[10].OE
+TriR1 => inst7[9].OE
+TriR1 => inst7[8].OE
+TriR1 => inst7[7].OE
+TriR1 => inst7[6].OE
+TriR1 => inst7[5].OE
+TriR1 => inst7[4].OE
+TriR1 => inst7[3].OE
+TriR1 => inst7[2].OE
+TriR1 => inst7[1].OE
+TriR1 => inst7[0].OE
+TriR2 => inst8[15].OE
+TriR2 => inst8[14].OE
+TriR2 => inst8[13].OE
+TriR2 => inst8[12].OE
+TriR2 => inst8[11].OE
+TriR2 => inst8[10].OE
+TriR2 => inst8[9].OE
+TriR2 => inst8[8].OE
+TriR2 => inst8[7].OE
+TriR2 => inst8[6].OE
+TriR2 => inst8[5].OE
+TriR2 => inst8[4].OE
+TriR2 => inst8[3].OE
+TriR2 => inst8[2].OE
+TriR2 => inst8[1].OE
+TriR2 => inst8[0].OE
+LoadR3 => Register_16bit:inst4.Load_EN
+Z[0] => inst26[0].DATAIN
+Z[1] => inst26[1].DATAIN
+Z[2] => inst26[2].DATAIN
+Z[3] => inst26[3].DATAIN
+Z[4] => inst26[4].DATAIN
+Z[5] => inst26[5].DATAIN
+Z[6] => inst26[6].DATAIN
+Z[7] => inst26[7].DATAIN
+Z[8] => inst26[8].DATAIN
+Z[9] => inst26[9].DATAIN
+Z[10] => inst26[10].DATAIN
+Z[11] => inst26[11].DATAIN
+Z[12] => inst26[12].DATAIN
+Z[13] => inst26[13].DATAIN
+Z[14] => inst26[14].DATAIN
+Z[15] => inst26[15].DATAIN
+TriInZ => inst26[15].OE
+TriInZ => inst26[14].OE
+TriInZ => inst26[13].OE
+TriInZ => inst26[12].OE
+TriInZ => inst26[11].OE
+TriInZ => inst26[10].OE
+TriInZ => inst26[9].OE
+TriInZ => inst26[8].OE
+TriInZ => inst26[7].OE
+TriInZ => inst26[6].OE
+TriInZ => inst26[5].OE
+TriInZ => inst26[4].OE
+TriInZ => inst26[3].OE
+TriInZ => inst26[2].OE
+TriInZ => inst26[1].OE
+TriInZ => inst26[0].OE
+TriR3 => inst9[15].OE
+TriR3 => inst9[14].OE
+TriR3 => inst9[13].OE
+TriR3 => inst9[12].OE
+TriR3 => inst9[11].OE
+TriR3 => inst9[10].OE
+TriR3 => inst9[9].OE
+TriR3 => inst9[8].OE
+TriR3 => inst9[7].OE
+TriR3 => inst9[6].OE
+TriR3 => inst9[5].OE
+TriR3 => inst9[4].OE
+TriR3 => inst9[3].OE
+TriR3 => inst9[2].OE
+TriR3 => inst9[1].OE
+TriR3 => inst9[0].OE
+TriX => inst17[15].OE
+TriX => inst17[14].OE
+TriX => inst17[13].OE
+TriX => inst17[12].OE
+TriX => inst17[11].OE
+TriX => inst17[10].OE
+TriX => inst17[9].OE
+TriX => inst17[8].OE
+TriX => inst17[7].OE
+TriX => inst17[6].OE
+TriX => inst17[5].OE
+TriX => inst17[4].OE
+TriX => inst17[3].OE
+TriX => inst17[2].OE
+TriX => inst17[1].OE
+TriX => inst17[0].OE
+i[0] <= Bus3[0].DB_MAX_OUTPUT_PORT_TYPE
+i[1] <= Bus3[1].DB_MAX_OUTPUT_PORT_TYPE
+i[2] <= Bus3[2].DB_MAX_OUTPUT_PORT_TYPE
+i[3] <= Bus3[3].DB_MAX_OUTPUT_PORT_TYPE
+OutX[0] <= Register_16bit:inst2.Q[0]
+OutX[1] <= Register_16bit:inst2.Q[1]
+OutX[2] <= Register_16bit:inst2.Q[2]
+OutX[3] <= Register_16bit:inst2.Q[3]
+OutX[4] <= Register_16bit:inst2.Q[4]
+OutX[5] <= Register_16bit:inst2.Q[5]
+OutX[6] <= Register_16bit:inst2.Q[6]
+OutX[7] <= Register_16bit:inst2.Q[7]
+OutX[8] <= Register_16bit:inst2.Q[8]
+OutX[9] <= Register_16bit:inst2.Q[9]
+OutX[10] <= Register_16bit:inst2.Q[10]
+OutX[11] <= Register_16bit:inst2.Q[11]
+OutX[12] <= Register_16bit:inst2.Q[12]
+OutX[13] <= Register_16bit:inst2.Q[13]
+OutX[14] <= Register_16bit:inst2.Q[14]
+OutX[15] <= Register_16bit:inst2.Q[15]
+OutY[0] <= Register_16bit:inst3.Q[0]
+OutY[1] <= Register_16bit:inst3.Q[1]
+OutY[2] <= Register_16bit:inst3.Q[2]
+OutY[3] <= Register_16bit:inst3.Q[3]
+OutY[4] <= Register_16bit:inst3.Q[4]
+OutY[5] <= Register_16bit:inst3.Q[5]
+OutY[6] <= Register_16bit:inst3.Q[6]
+OutY[7] <= Register_16bit:inst3.Q[7]
+OutY[8] <= Register_16bit:inst3.Q[8]
+OutY[9] <= Register_16bit:inst3.Q[9]
+OutY[10] <= Register_16bit:inst3.Q[10]
+OutY[11] <= Register_16bit:inst3.Q[11]
+OutY[12] <= Register_16bit:inst3.Q[12]
+OutY[13] <= Register_16bit:inst3.Q[13]
+OutY[14] <= Register_16bit:inst3.Q[14]
+OutY[15] <= Register_16bit:inst3.Q[15]
+Sin[0] <= inst18[0].DB_MAX_OUTPUT_PORT_TYPE
+Sin[1] <= inst18[1].DB_MAX_OUTPUT_PORT_TYPE
+Sin[2] <= inst18[2].DB_MAX_OUTPUT_PORT_TYPE
+Sin[3] <= inst18[3].DB_MAX_OUTPUT_PORT_TYPE
+Sin[4] <= inst18[4].DB_MAX_OUTPUT_PORT_TYPE
+Sin[5] <= inst18[5].DB_MAX_OUTPUT_PORT_TYPE
+Sin[6] <= inst18[6].DB_MAX_OUTPUT_PORT_TYPE
+Sin[7] <= inst18[7].DB_MAX_OUTPUT_PORT_TYPE
+Sin[8] <= inst18[8].DB_MAX_OUTPUT_PORT_TYPE
+Sin[9] <= inst18[9].DB_MAX_OUTPUT_PORT_TYPE
+Sin[10] <= inst18[10].DB_MAX_OUTPUT_PORT_TYPE
+Sin[11] <= inst18[11].DB_MAX_OUTPUT_PORT_TYPE
+Sin[12] <= inst18[12].DB_MAX_OUTPUT_PORT_TYPE
+Sin[13] <= inst18[13].DB_MAX_OUTPUT_PORT_TYPE
+Sin[14] <= inst18[14].DB_MAX_OUTPUT_PORT_TYPE
+Sin[15] <= inst18[15].DB_MAX_OUTPUT_PORT_TYPE
+TriY => inst18[15].OE
+TriY => inst18[14].OE
+TriY => inst18[13].OE
+TriY => inst18[12].OE
+TriY => inst18[11].OE
+TriY => inst18[10].OE
+TriY => inst18[9].OE
+TriY => inst18[8].OE
+TriY => inst18[7].OE
+TriY => inst18[6].OE
+TriY => inst18[5].OE
+TriY => inst18[4].OE
+TriY => inst18[3].OE
+TriY => inst18[2].OE
+TriY => inst18[1].OE
+TriY => inst18[0].OE
+Z_Val[0] <= ZVal[0].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[1] <= ZVal[1].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[2] <= ZVal[2].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[3] <= ZVal[3].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[4] <= ZVal[4].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[5] <= ZVal[5].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[6] <= ZVal[6].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[7] <= ZVal[7].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[8] <= ZVal[8].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[9] <= ZVal[9].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[10] <= ZVal[10].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[11] <= ZVal[11].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[12] <= ZVal[12].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[13] <= ZVal[13].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[14] <= ZVal[14].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[15] <= ZVal[15].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2
+Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Q[4] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Q[5] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Q[6] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[7] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Q[8] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Q[9] <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+Q[10] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Q[11] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+Q[12] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+Q[13] <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+Q[14] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+Q[15] <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+CLK => inst4.CLK
+CLK => inst5.CLK
+CLK => inst6.CLK
+CLK => inst7.CLK
+CLK => inst8.CLK
+CLK => inst9.CLK
+CLK => inst10.CLK
+CLK => inst11.CLK
+CLK => inst12.CLK
+CLK => inst13.CLK
+CLK => inst14.CLK
+CLK => inst15.CLK
+CLK => inst16.CLK
+Load_EN => Mux21:inst.Sel
+Load_EN => Mux21:inst18.Sel
+Load_EN => Mux21:inst19.Sel
+Load_EN => Mux21:inst20.Sel
+Load_EN => Mux21:inst21.Sel
+Load_EN => Mux21:inst22.Sel
+Load_EN => Mux21:inst23.Sel
+Load_EN => Mux21:inst24.Sel
+Load_EN => Mux21:inst25.Sel
+Load_EN => Mux21:inst26.Sel
+Load_EN => Mux21:inst27.Sel
+Load_EN => Mux21:inst28.Sel
+Load_EN => Mux21:inst29.Sel
+Load_EN => Mux21:inst30.Sel
+Load_EN => Mux21:inst31.Sel
+Load_EN => Mux21:inst32.Sel
+D[0] => Mux21:inst.I1
+D[1] => Mux21:inst18.I1
+D[2] => Mux21:inst19.I1
+D[3] => Mux21:inst20.I1
+D[4] => Mux21:inst21.I1
+D[5] => Mux21:inst22.I1
+D[6] => Mux21:inst23.I1
+D[7] => Mux21:inst24.I1
+D[8] => Mux21:inst25.I1
+D[9] => Mux21:inst26.I1
+D[10] => Mux21:inst27.I1
+D[11] => Mux21:inst28.I1
+D[12] => Mux21:inst29.I1
+D[13] => Mux21:inst30.I1
+D[14] => Mux21:inst31.I1
+D[15] => Mux21:inst32.I1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst18
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst19
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst20
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst21
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst22
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst23
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst24
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst25
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst26
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst27
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst28
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst29
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst30
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst31
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst32
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|K_const:inst
+Y[0] <= <VCC>
+Y[1] <= <VCC>
+Y[2] <= <VCC>
+Y[3] <= <VCC>
+Y[4] <= <GND>
+Y[5] <= <VCC>
+Y[6] <= <VCC>
+Y[7] <= <GND>
+Y[8] <= <VCC>
+Y[9] <= <VCC>
+Y[10] <= <GND>
+Y[11] <= <GND>
+Y[12] <= <VCC>
+Y[13] <= <GND>
+Y[14] <= <GND>
+Y[15] <= <GND>
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16
+Q[0] <= shift16_1:u_s3.Q[0]
+Q[1] <= shift16_1:u_s3.Q[1]
+Q[2] <= shift16_1:u_s3.Q[2]
+Q[3] <= shift16_1:u_s3.Q[3]
+Q[4] <= shift16_1:u_s3.Q[4]
+Q[5] <= shift16_1:u_s3.Q[5]
+Q[6] <= shift16_1:u_s3.Q[6]
+Q[7] <= shift16_1:u_s3.Q[7]
+Q[8] <= shift16_1:u_s3.Q[8]
+Q[9] <= shift16_1:u_s3.Q[9]
+Q[10] <= shift16_1:u_s3.Q[10]
+Q[11] <= shift16_1:u_s3.Q[11]
+Q[12] <= shift16_1:u_s3.Q[12]
+Q[13] <= shift16_1:u_s3.Q[13]
+Q[14] <= shift16_1:u_s3.Q[14]
+Q[15] <= shift16_1:u_s3.Q[15]
+SH[0] => shift16_1:u_s3.EN
+SH[1] => shift16_2:u_s2.EN
+SH[2] => shift16_4:u_s1.EN
+SH[3] => shift16_8:u_s0.EN
+D[0] => shift16_8:u_s0.D[0]
+D[1] => shift16_8:u_s0.D[1]
+D[2] => shift16_8:u_s0.D[2]
+D[3] => shift16_8:u_s0.D[3]
+D[4] => shift16_8:u_s0.D[4]
+D[5] => shift16_8:u_s0.D[5]
+D[6] => shift16_8:u_s0.D[6]
+D[7] => shift16_8:u_s0.D[7]
+D[8] => shift16_8:u_s0.D[8]
+D[9] => shift16_8:u_s0.D[9]
+D[10] => shift16_8:u_s0.D[10]
+D[11] => shift16_8:u_s0.D[11]
+D[12] => shift16_8:u_s0.D[12]
+D[13] => shift16_8:u_s0.D[13]
+D[14] => shift16_8:u_s0.D[14]
+D[15] => shift16_8:u_s0.D[15]
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3
+Q[0] <= MUX2_1:u_m0.Y
+Q[1] <= MUX2_1:u_m1.Y
+Q[2] <= MUX2_1:u_m2.Y
+Q[3] <= MUX2_1:u_m3.Y
+Q[4] <= MUX2_1:u_m4.Y
+Q[5] <= MUX2_1:u_m5.Y
+Q[6] <= MUX2_1:u_m6.Y
+Q[7] <= MUX2_1:u_m7.Y
+Q[8] <= MUX2_1:u_m8.Y
+Q[9] <= MUX2_1:u_m9.Y
+Q[10] <= MUX2_1:u_m10.Y
+Q[11] <= MUX2_1:u_m11.Y
+Q[12] <= MUX2_1:u_m12.Y
+Q[13] <= MUX2_1:u_m13.Y
+Q[14] <= MUX2_1:u_m14.Y
+Q[15] <= MUX2_1:u_m15.Y
+D[0] => MUX2_1:u_m0.D0
+D[1] => MUX2_1:u_m0.D1
+D[1] => MUX2_1:u_m1.D0
+D[2] => MUX2_1:u_m1.D1
+D[2] => MUX2_1:u_m2.D0
+D[3] => MUX2_1:u_m2.D1
+D[3] => MUX2_1:u_m3.D0
+D[4] => MUX2_1:u_m3.D1
+D[4] => MUX2_1:u_m4.D0
+D[5] => MUX2_1:u_m4.D1
+D[5] => MUX2_1:u_m5.D0
+D[6] => MUX2_1:u_m5.D1
+D[6] => MUX2_1:u_m6.D0
+D[7] => MUX2_1:u_m6.D1
+D[7] => MUX2_1:u_m7.D0
+D[8] => MUX2_1:u_m7.D1
+D[8] => MUX2_1:u_m8.D0
+D[9] => MUX2_1:u_m8.D1
+D[9] => MUX2_1:u_m9.D0
+D[10] => MUX2_1:u_m9.D1
+D[10] => MUX2_1:u_m10.D0
+D[11] => MUX2_1:u_m10.D1
+D[11] => MUX2_1:u_m11.D0
+D[12] => MUX2_1:u_m11.D1
+D[12] => MUX2_1:u_m12.D0
+D[13] => MUX2_1:u_m12.D1
+D[13] => MUX2_1:u_m13.D0
+D[14] => MUX2_1:u_m13.D1
+D[14] => MUX2_1:u_m14.D0
+D[15] => MUX2_1:u_m14.D1
+D[15] => MUX2_1:u_m15.D0
+D[15] => MUX2_1:u_m15.D1
+EN => MUX2_1:u_m0.Sel
+EN => MUX2_1:u_m1.Sel
+EN => MUX2_1:u_m2.Sel
+EN => MUX2_1:u_m3.Sel
+EN => MUX2_1:u_m4.Sel
+EN => MUX2_1:u_m5.Sel
+EN => MUX2_1:u_m6.Sel
+EN => MUX2_1:u_m7.Sel
+EN => MUX2_1:u_m8.Sel
+EN => MUX2_1:u_m9.Sel
+EN => MUX2_1:u_m10.Sel
+EN => MUX2_1:u_m11.Sel
+EN => MUX2_1:u_m12.Sel
+EN => MUX2_1:u_m13.Sel
+EN => MUX2_1:u_m14.Sel
+EN => MUX2_1:u_m15.Sel
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m0
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m1
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m2
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m3
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m4
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m5
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m6
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m7
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m8
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m9
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m10
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m11
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m12
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m13
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m14
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m15
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2
+Q[0] <= MUX2_1:u_m0.Y
+Q[1] <= MUX2_1:u_m1.Y
+Q[2] <= MUX2_1:u_m2.Y
+Q[3] <= MUX2_1:u_m3.Y
+Q[4] <= MUX2_1:u_m4.Y
+Q[5] <= MUX2_1:u_m5.Y
+Q[6] <= MUX2_1:u_m6.Y
+Q[7] <= MUX2_1:u_m7.Y
+Q[8] <= MUX2_1:u_m8.Y
+Q[9] <= MUX2_1:u_m9.Y
+Q[10] <= MUX2_1:u_m10.Y
+Q[11] <= MUX2_1:u_m11.Y
+Q[12] <= MUX2_1:u_m12.Y
+Q[13] <= MUX2_1:u_m13.Y
+Q[14] <= MUX2_1:u_m14.Y
+Q[15] <= MUX2_1:u_m15.Y
+D[0] => MUX2_1:u_m0.D0
+D[1] => MUX2_1:u_m1.D0
+D[2] => MUX2_1:u_m0.D1
+D[2] => MUX2_1:u_m2.D0
+D[3] => MUX2_1:u_m1.D1
+D[3] => MUX2_1:u_m3.D0
+D[4] => MUX2_1:u_m2.D1
+D[4] => MUX2_1:u_m4.D0
+D[5] => MUX2_1:u_m3.D1
+D[5] => MUX2_1:u_m5.D0
+D[6] => MUX2_1:u_m4.D1
+D[6] => MUX2_1:u_m6.D0
+D[7] => MUX2_1:u_m5.D1
+D[7] => MUX2_1:u_m7.D0
+D[8] => MUX2_1:u_m6.D1
+D[8] => MUX2_1:u_m8.D0
+D[9] => MUX2_1:u_m7.D1
+D[9] => MUX2_1:u_m9.D0
+D[10] => MUX2_1:u_m8.D1
+D[10] => MUX2_1:u_m10.D0
+D[11] => MUX2_1:u_m9.D1
+D[11] => MUX2_1:u_m11.D0
+D[12] => MUX2_1:u_m10.D1
+D[12] => MUX2_1:u_m12.D0
+D[13] => MUX2_1:u_m11.D1
+D[13] => MUX2_1:u_m13.D0
+D[14] => MUX2_1:u_m12.D1
+D[14] => MUX2_1:u_m14.D0
+D[15] => MUX2_1:u_m13.D1
+D[15] => MUX2_1:u_m14.D1
+D[15] => MUX2_1:u_m15.D0
+D[15] => MUX2_1:u_m15.D1
+EN => MUX2_1:u_m0.Sel
+EN => MUX2_1:u_m1.Sel
+EN => MUX2_1:u_m2.Sel
+EN => MUX2_1:u_m3.Sel
+EN => MUX2_1:u_m4.Sel
+EN => MUX2_1:u_m5.Sel
+EN => MUX2_1:u_m6.Sel
+EN => MUX2_1:u_m7.Sel
+EN => MUX2_1:u_m8.Sel
+EN => MUX2_1:u_m9.Sel
+EN => MUX2_1:u_m10.Sel
+EN => MUX2_1:u_m11.Sel
+EN => MUX2_1:u_m12.Sel
+EN => MUX2_1:u_m13.Sel
+EN => MUX2_1:u_m14.Sel
+EN => MUX2_1:u_m15.Sel
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m0
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m1
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m2
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m3
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m4
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m5
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m6
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m7
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m8
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m9
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m10
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m11
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m12
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m13
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m14
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m15
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1
+Q[0] <= MUX2_1:u_m0.Y
+Q[1] <= MUX2_1:u_m1.Y
+Q[2] <= MUX2_1:u_m2.Y
+Q[3] <= MUX2_1:u_m3.Y
+Q[4] <= MUX2_1:u_m4.Y
+Q[5] <= MUX2_1:u_m5.Y
+Q[6] <= MUX2_1:u_m6.Y
+Q[7] <= MUX2_1:u_m7.Y
+Q[8] <= MUX2_1:u_m8.Y
+Q[9] <= MUX2_1:u_m9.Y
+Q[10] <= MUX2_1:u_m10.Y
+Q[11] <= MUX2_1:u_m11.Y
+Q[12] <= MUX2_1:u_m12.Y
+Q[13] <= MUX2_1:u_m13.Y
+Q[14] <= MUX2_1:u_m14.Y
+Q[15] <= MUX2_1:u_m15.Y
+D[0] => MUX2_1:u_m0.D0
+D[1] => MUX2_1:u_m1.D0
+D[2] => MUX2_1:u_m2.D0
+D[3] => MUX2_1:u_m3.D0
+D[4] => MUX2_1:u_m0.D1
+D[4] => MUX2_1:u_m4.D0
+D[5] => MUX2_1:u_m1.D1
+D[5] => MUX2_1:u_m5.D0
+D[6] => MUX2_1:u_m2.D1
+D[6] => MUX2_1:u_m6.D0
+D[7] => MUX2_1:u_m3.D1
+D[7] => MUX2_1:u_m7.D0
+D[8] => MUX2_1:u_m4.D1
+D[8] => MUX2_1:u_m8.D0
+D[9] => MUX2_1:u_m5.D1
+D[9] => MUX2_1:u_m9.D0
+D[10] => MUX2_1:u_m6.D1
+D[10] => MUX2_1:u_m10.D0
+D[11] => MUX2_1:u_m7.D1
+D[11] => MUX2_1:u_m11.D0
+D[12] => MUX2_1:u_m8.D1
+D[12] => MUX2_1:u_m12.D0
+D[13] => MUX2_1:u_m9.D1
+D[13] => MUX2_1:u_m13.D0
+D[14] => MUX2_1:u_m10.D1
+D[14] => MUX2_1:u_m14.D0
+D[15] => MUX2_1:u_m11.D1
+D[15] => MUX2_1:u_m12.D1
+D[15] => MUX2_1:u_m13.D1
+D[15] => MUX2_1:u_m14.D1
+D[15] => MUX2_1:u_m15.D0
+D[15] => MUX2_1:u_m15.D1
+EN => MUX2_1:u_m0.Sel
+EN => MUX2_1:u_m1.Sel
+EN => MUX2_1:u_m2.Sel
+EN => MUX2_1:u_m3.Sel
+EN => MUX2_1:u_m4.Sel
+EN => MUX2_1:u_m5.Sel
+EN => MUX2_1:u_m6.Sel
+EN => MUX2_1:u_m7.Sel
+EN => MUX2_1:u_m8.Sel
+EN => MUX2_1:u_m9.Sel
+EN => MUX2_1:u_m10.Sel
+EN => MUX2_1:u_m11.Sel
+EN => MUX2_1:u_m12.Sel
+EN => MUX2_1:u_m13.Sel
+EN => MUX2_1:u_m14.Sel
+EN => MUX2_1:u_m15.Sel
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m0
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m1
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m2
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m3
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m4
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m5
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m6
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m7
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m8
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m9
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m10
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m11
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m12
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m13
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m14
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m15
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0
+Q[0] <= MUX2_1:u_m0.Y
+Q[1] <= MUX2_1:u_m1.Y
+Q[2] <= MUX2_1:u_m2.Y
+Q[3] <= MUX2_1:u_m3.Y
+Q[4] <= MUX2_1:u_m4.Y
+Q[5] <= MUX2_1:u_m5.Y
+Q[6] <= MUX2_1:u_m6.Y
+Q[7] <= MUX2_1:u_m7.Y
+Q[8] <= MUX2_1:u_m8.Y
+Q[9] <= MUX2_1:u_m9.Y
+Q[10] <= MUX2_1:u_m10.Y
+Q[11] <= MUX2_1:u_m11.Y
+Q[12] <= MUX2_1:u_m12.Y
+Q[13] <= MUX2_1:u_m13.Y
+Q[14] <= MUX2_1:u_m14.Y
+Q[15] <= MUX2_1:u_m15.Y
+D[0] => MUX2_1:u_m0.D0
+D[1] => MUX2_1:u_m1.D0
+D[2] => MUX2_1:u_m2.D0
+D[3] => MUX2_1:u_m3.D0
+D[4] => MUX2_1:u_m4.D0
+D[5] => MUX2_1:u_m5.D0
+D[6] => MUX2_1:u_m6.D0
+D[7] => MUX2_1:u_m7.D0
+D[8] => MUX2_1:u_m0.D1
+D[8] => MUX2_1:u_m8.D0
+D[9] => MUX2_1:u_m1.D1
+D[9] => MUX2_1:u_m9.D0
+D[10] => MUX2_1:u_m2.D1
+D[10] => MUX2_1:u_m10.D0
+D[11] => MUX2_1:u_m3.D1
+D[11] => MUX2_1:u_m11.D0
+D[12] => MUX2_1:u_m4.D1
+D[12] => MUX2_1:u_m12.D0
+D[13] => MUX2_1:u_m5.D1
+D[13] => MUX2_1:u_m13.D0
+D[14] => MUX2_1:u_m6.D1
+D[14] => MUX2_1:u_m14.D0
+D[15] => MUX2_1:u_m7.D1
+D[15] => MUX2_1:u_m8.D1
+D[15] => MUX2_1:u_m9.D1
+D[15] => MUX2_1:u_m10.D1
+D[15] => MUX2_1:u_m11.D1
+D[15] => MUX2_1:u_m12.D1
+D[15] => MUX2_1:u_m13.D1
+D[15] => MUX2_1:u_m14.D1
+D[15] => MUX2_1:u_m15.D0
+D[15] => MUX2_1:u_m15.D1
+EN => MUX2_1:u_m0.Sel
+EN => MUX2_1:u_m1.Sel
+EN => MUX2_1:u_m2.Sel
+EN => MUX2_1:u_m3.Sel
+EN => MUX2_1:u_m4.Sel
+EN => MUX2_1:u_m5.Sel
+EN => MUX2_1:u_m6.Sel
+EN => MUX2_1:u_m7.Sel
+EN => MUX2_1:u_m8.Sel
+EN => MUX2_1:u_m9.Sel
+EN => MUX2_1:u_m10.Sel
+EN => MUX2_1:u_m11.Sel
+EN => MUX2_1:u_m12.Sel
+EN => MUX2_1:u_m13.Sel
+EN => MUX2_1:u_m14.Sel
+EN => MUX2_1:u_m15.Sel
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m0
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m1
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m2
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m3
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m4
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m5
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m6
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m7
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m8
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m9
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m10
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m11
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m12
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m13
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m14
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m15
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Up_couter:inst12
+CarryOut <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Set => inst11.IN0
+Set => inst9.IN0
+E => FA1:inst.A
+Q[0] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Reset => inst10.IN0
+CLK => inst5.CLK
+CLK => inst6.CLK
+CLK => inst7.CLK
+CLK => inst8.CLK
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Up_couter:inst12|fa1:inst4
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Up_couter:inst12|fa1:inst3
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Up_couter:inst12|fa1:inst2
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Up_couter:inst12|fa1:inst
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15
+Cout <= FA1:u_b7.Cout
+A[0] => FA1:u_a0.A
+A[1] => FA1:u_a1.A
+A[2] => FA1:u_a2.A
+A[3] => FA1:u_a3.A
+A[4] => FA1:u_a4.A
+A[5] => FA1:u_a5.A
+A[6] => FA1:u_a6.A
+A[7] => FA1:u_a7.A
+A[8] => u_qa0.DATAIN
+A[9] => u_qa1.DATAIN
+A[10] => u_qa2.DATAIN
+A[11] => u_qa3.DATAIN
+A[12] => u_qa4.DATAIN
+A[13] => u_qa5.DATAIN
+A[14] => u_qa6.DATAIN
+A[15] => u_qa7.DATAIN
+CLK => u_qa7.CLK
+CLK => u_qb7.CLK
+CLK => u_qsub.CLK
+CLK => u_qa6.CLK
+CLK => u_qb6.CLK
+CLK => u_qa5.CLK
+CLK => u_qb5.CLK
+CLK => u_qa4.CLK
+CLK => u_qb4.CLK
+CLK => u_qa3.CLK
+CLK => u_qb3.CLK
+CLK => u_qa2.CLK
+CLK => u_qb2.CLK
+CLK => u_qa1.CLK
+CLK => u_qb1.CLK
+CLK => u_qa0.CLK
+CLK => u_qb0.CLK
+CLK => u_qc8.CLK
+CLK => u_qy1.CLK
+CLK => u_qy2.CLK
+CLK => u_qy3.CLK
+CLK => u_qy4.CLK
+CLK => u_qy5.CLK
+CLK => u_qy6.CLK
+CLK => u_qy7.CLK
+CLK => u_qy0.CLK
+B[0] => u_x0.IN0
+B[1] => u_x1.IN0
+B[2] => u_x2.IN0
+B[3] => u_x3.IN0
+B[4] => u_x4.IN0
+B[5] => u_x5.IN0
+B[6] => u_x6.IN0
+B[7] => u_x7.IN0
+B[8] => u_qb0.DATAIN
+B[9] => u_qb1.DATAIN
+B[10] => u_qb2.DATAIN
+B[11] => u_qb3.DATAIN
+B[12] => u_qb4.DATAIN
+B[13] => u_qb5.DATAIN
+B[14] => u_qb6.DATAIN
+B[15] => u_qb7.DATAIN
+Sub => u_qsub.DATAIN
+Sub => u_x7.IN1
+Sub => u_x6.IN1
+Sub => u_x5.IN1
+Sub => u_x4.IN1
+Sub => u_x3.IN1
+Sub => u_x2.IN1
+Sub => u_x1.IN1
+Sub => u_x0.IN1
+Cin => FA1:u_a0.Cin
+Y[0] <= MUX2_1:u_bo0.Y
+Y[1] <= MUX2_1:u_bo1.Y
+Y[2] <= MUX2_1:u_bo2.Y
+Y[3] <= MUX2_1:u_bo3.Y
+Y[4] <= MUX2_1:u_bo4.Y
+Y[5] <= MUX2_1:u_bo5.Y
+Y[6] <= MUX2_1:u_bo6.Y
+Y[7] <= MUX2_1:u_bo7.Y
+Y[8] <= MUX2_1:u_bo8.Y
+Y[9] <= MUX2_1:u_bo9.Y
+Y[10] <= MUX2_1:u_bo10.Y
+Y[11] <= MUX2_1:u_bo11.Y
+Y[12] <= MUX2_1:u_bo12.Y
+Y[13] <= MUX2_1:u_bo13.Y
+Y[14] <= MUX2_1:u_bo14.Y
+Y[15] <= MUX2_1:u_bo15.Y
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b7
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b6
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b5
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b4
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b3
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b2
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b1
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b0
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a7
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a6
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a5
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a4
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a3
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a2
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a1
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a0
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo1
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo2
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo3
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo4
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo5
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo6
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo7
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo8
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo9
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo10
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo11
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo12
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo13
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo14
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo15
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|mux2_1:u_bo0
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5
+Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Q[4] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Q[5] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Q[6] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[7] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Q[8] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Q[9] <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+Q[10] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Q[11] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+Q[12] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+Q[13] <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+Q[14] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+Q[15] <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+CLK => inst4.CLK
+CLK => inst5.CLK
+CLK => inst6.CLK
+CLK => inst7.CLK
+CLK => inst8.CLK
+CLK => inst9.CLK
+CLK => inst10.CLK
+CLK => inst11.CLK
+CLK => inst12.CLK
+CLK => inst13.CLK
+CLK => inst14.CLK
+CLK => inst15.CLK
+CLK => inst16.CLK
+Load_EN => Mux21:inst.Sel
+Load_EN => Mux21:inst18.Sel
+Load_EN => Mux21:inst19.Sel
+Load_EN => Mux21:inst20.Sel
+Load_EN => Mux21:inst21.Sel
+Load_EN => Mux21:inst22.Sel
+Load_EN => Mux21:inst23.Sel
+Load_EN => Mux21:inst24.Sel
+Load_EN => Mux21:inst25.Sel
+Load_EN => Mux21:inst26.Sel
+Load_EN => Mux21:inst27.Sel
+Load_EN => Mux21:inst28.Sel
+Load_EN => Mux21:inst29.Sel
+Load_EN => Mux21:inst30.Sel
+Load_EN => Mux21:inst31.Sel
+Load_EN => Mux21:inst32.Sel
+D[0] => Mux21:inst.I1
+D[1] => Mux21:inst18.I1
+D[2] => Mux21:inst19.I1
+D[3] => Mux21:inst20.I1
+D[4] => Mux21:inst21.I1
+D[5] => Mux21:inst22.I1
+D[6] => Mux21:inst23.I1
+D[7] => Mux21:inst24.I1
+D[8] => Mux21:inst25.I1
+D[9] => Mux21:inst26.I1
+D[10] => Mux21:inst27.I1
+D[11] => Mux21:inst28.I1
+D[12] => Mux21:inst29.I1
+D[13] => Mux21:inst30.I1
+D[14] => Mux21:inst31.I1
+D[15] => Mux21:inst32.I1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst18
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst19
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst20
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst21
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst22
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst23
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst24
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst25
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst26
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst27
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst28
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst29
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst30
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst31
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|Mux21:inst32
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3
+Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Q[4] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Q[5] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Q[6] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[7] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Q[8] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Q[9] <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+Q[10] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Q[11] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+Q[12] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+Q[13] <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+Q[14] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+Q[15] <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+CLK => inst4.CLK
+CLK => inst5.CLK
+CLK => inst6.CLK
+CLK => inst7.CLK
+CLK => inst8.CLK
+CLK => inst9.CLK
+CLK => inst10.CLK
+CLK => inst11.CLK
+CLK => inst12.CLK
+CLK => inst13.CLK
+CLK => inst14.CLK
+CLK => inst15.CLK
+CLK => inst16.CLK
+Load_EN => Mux21:inst.Sel
+Load_EN => Mux21:inst18.Sel
+Load_EN => Mux21:inst19.Sel
+Load_EN => Mux21:inst20.Sel
+Load_EN => Mux21:inst21.Sel
+Load_EN => Mux21:inst22.Sel
+Load_EN => Mux21:inst23.Sel
+Load_EN => Mux21:inst24.Sel
+Load_EN => Mux21:inst25.Sel
+Load_EN => Mux21:inst26.Sel
+Load_EN => Mux21:inst27.Sel
+Load_EN => Mux21:inst28.Sel
+Load_EN => Mux21:inst29.Sel
+Load_EN => Mux21:inst30.Sel
+Load_EN => Mux21:inst31.Sel
+Load_EN => Mux21:inst32.Sel
+D[0] => Mux21:inst.I1
+D[1] => Mux21:inst18.I1
+D[2] => Mux21:inst19.I1
+D[3] => Mux21:inst20.I1
+D[4] => Mux21:inst21.I1
+D[5] => Mux21:inst22.I1
+D[6] => Mux21:inst23.I1
+D[7] => Mux21:inst24.I1
+D[8] => Mux21:inst25.I1
+D[9] => Mux21:inst26.I1
+D[10] => Mux21:inst27.I1
+D[11] => Mux21:inst28.I1
+D[12] => Mux21:inst29.I1
+D[13] => Mux21:inst30.I1
+D[14] => Mux21:inst31.I1
+D[15] => Mux21:inst32.I1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst18
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst19
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst20
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst21
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst22
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst23
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst24
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst25
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst26
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst27
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst28
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst29
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst30
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst31
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3|Mux21:inst32
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Zero_const:inst1
+Y[0] <= <GND>
+Y[1] <= <GND>
+Y[2] <= <GND>
+Y[3] <= <GND>
+Y[4] <= <GND>
+Y[5] <= <GND>
+Y[6] <= <GND>
+Y[7] <= <GND>
+Y[8] <= <GND>
+Y[9] <= <GND>
+Y[10] <= <GND>
+Y[11] <= <GND>
+Y[12] <= <GND>
+Y[13] <= <GND>
+Y[14] <= <GND>
+Y[15] <= <GND>
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|rom16_16_verilog:inst155
+addr[0] => Decoder0.IN3
+addr[1] => Decoder0.IN2
+addr[1] => Decoder1.IN2
+addr[2] => Decoder0.IN1
+addr[2] => Decoder1.IN1
+addr[3] => Decoder0.IN0
+addr[3] => Decoder1.IN0
+data[0] <= WideOr8.DB_MAX_OUTPUT_PORT_TYPE
+data[1] <= WideOr7.DB_MAX_OUTPUT_PORT_TYPE
+data[2] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+data[3] <= data.DB_MAX_OUTPUT_PORT_TYPE
+data[4] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+data[5] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+data[6] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+data[7] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+data[8] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+data[9] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+data[10] <= data.DB_MAX_OUTPUT_PORT_TYPE
+data[11] <= Decoder1.DB_MAX_OUTPUT_PORT_TYPE
+data[12] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+data[13] <= <GND>
+data[14] <= <GND>
+data[15] <= <GND>
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6
+Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Q[4] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Q[5] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Q[6] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[7] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Q[8] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Q[9] <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+Q[10] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Q[11] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+Q[12] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+Q[13] <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+Q[14] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+Q[15] <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+CLK => inst4.CLK
+CLK => inst5.CLK
+CLK => inst6.CLK
+CLK => inst7.CLK
+CLK => inst8.CLK
+CLK => inst9.CLK
+CLK => inst10.CLK
+CLK => inst11.CLK
+CLK => inst12.CLK
+CLK => inst13.CLK
+CLK => inst14.CLK
+CLK => inst15.CLK
+CLK => inst16.CLK
+Load_EN => Mux21:inst.Sel
+Load_EN => Mux21:inst18.Sel
+Load_EN => Mux21:inst19.Sel
+Load_EN => Mux21:inst20.Sel
+Load_EN => Mux21:inst21.Sel
+Load_EN => Mux21:inst22.Sel
+Load_EN => Mux21:inst23.Sel
+Load_EN => Mux21:inst24.Sel
+Load_EN => Mux21:inst25.Sel
+Load_EN => Mux21:inst26.Sel
+Load_EN => Mux21:inst27.Sel
+Load_EN => Mux21:inst28.Sel
+Load_EN => Mux21:inst29.Sel
+Load_EN => Mux21:inst30.Sel
+Load_EN => Mux21:inst31.Sel
+Load_EN => Mux21:inst32.Sel
+D[0] => Mux21:inst.I1
+D[1] => Mux21:inst18.I1
+D[2] => Mux21:inst19.I1
+D[3] => Mux21:inst20.I1
+D[4] => Mux21:inst21.I1
+D[5] => Mux21:inst22.I1
+D[6] => Mux21:inst23.I1
+D[7] => Mux21:inst24.I1
+D[8] => Mux21:inst25.I1
+D[9] => Mux21:inst26.I1
+D[10] => Mux21:inst27.I1
+D[11] => Mux21:inst28.I1
+D[12] => Mux21:inst29.I1
+D[13] => Mux21:inst30.I1
+D[14] => Mux21:inst31.I1
+D[15] => Mux21:inst32.I1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst18
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst19
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst20
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst21
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst22
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst23
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst24
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst25
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst26
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst27
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst28
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst29
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst30
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst31
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6|Mux21:inst32
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4
+Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Q[4] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Q[5] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Q[6] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[7] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Q[8] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Q[9] <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+Q[10] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Q[11] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+Q[12] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+Q[13] <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+Q[14] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+Q[15] <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+CLK => inst4.CLK
+CLK => inst5.CLK
+CLK => inst6.CLK
+CLK => inst7.CLK
+CLK => inst8.CLK
+CLK => inst9.CLK
+CLK => inst10.CLK
+CLK => inst11.CLK
+CLK => inst12.CLK
+CLK => inst13.CLK
+CLK => inst14.CLK
+CLK => inst15.CLK
+CLK => inst16.CLK
+Load_EN => Mux21:inst.Sel
+Load_EN => Mux21:inst18.Sel
+Load_EN => Mux21:inst19.Sel
+Load_EN => Mux21:inst20.Sel
+Load_EN => Mux21:inst21.Sel
+Load_EN => Mux21:inst22.Sel
+Load_EN => Mux21:inst23.Sel
+Load_EN => Mux21:inst24.Sel
+Load_EN => Mux21:inst25.Sel
+Load_EN => Mux21:inst26.Sel
+Load_EN => Mux21:inst27.Sel
+Load_EN => Mux21:inst28.Sel
+Load_EN => Mux21:inst29.Sel
+Load_EN => Mux21:inst30.Sel
+Load_EN => Mux21:inst31.Sel
+Load_EN => Mux21:inst32.Sel
+D[0] => Mux21:inst.I1
+D[1] => Mux21:inst18.I1
+D[2] => Mux21:inst19.I1
+D[3] => Mux21:inst20.I1
+D[4] => Mux21:inst21.I1
+D[5] => Mux21:inst22.I1
+D[6] => Mux21:inst23.I1
+D[7] => Mux21:inst24.I1
+D[8] => Mux21:inst25.I1
+D[9] => Mux21:inst26.I1
+D[10] => Mux21:inst27.I1
+D[11] => Mux21:inst28.I1
+D[12] => Mux21:inst29.I1
+D[13] => Mux21:inst30.I1
+D[14] => Mux21:inst31.I1
+D[15] => Mux21:inst32.I1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst18
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst19
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst20
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst21
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst22
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst23
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst24
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst25
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst26
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst27
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst28
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst29
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst30
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst31
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst32
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Check6:inst2
+is6 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+Data[0] => inst3.IN0
+Data[1] => inst.IN2
+Data[2] => inst.IN1
+Data[3] => inst2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19
+Cos[0] <= inst17[0].DB_MAX_OUTPUT_PORT_TYPE
+Cos[1] <= inst17[1].DB_MAX_OUTPUT_PORT_TYPE
+Cos[2] <= inst17[2].DB_MAX_OUTPUT_PORT_TYPE
+Cos[3] <= inst17[3].DB_MAX_OUTPUT_PORT_TYPE
+Cos[4] <= inst17[4].DB_MAX_OUTPUT_PORT_TYPE
+Cos[5] <= inst17[5].DB_MAX_OUTPUT_PORT_TYPE
+Cos[6] <= inst17[6].DB_MAX_OUTPUT_PORT_TYPE
+Cos[7] <= inst17[7].DB_MAX_OUTPUT_PORT_TYPE
+Cos[8] <= inst17[8].DB_MAX_OUTPUT_PORT_TYPE
+Cos[9] <= inst17[9].DB_MAX_OUTPUT_PORT_TYPE
+Cos[10] <= inst17[10].DB_MAX_OUTPUT_PORT_TYPE
+Cos[11] <= inst17[11].DB_MAX_OUTPUT_PORT_TYPE
+Cos[12] <= inst17[12].DB_MAX_OUTPUT_PORT_TYPE
+Cos[13] <= inst17[13].DB_MAX_OUTPUT_PORT_TYPE
+Cos[14] <= inst17[14].DB_MAX_OUTPUT_PORT_TYPE
+Cos[15] <= inst17[15].DB_MAX_OUTPUT_PORT_TYPE
+LoadR1 => Register_16bit:inst2.Load_EN
+CLK => Register_16bit:inst2.CLK
+CLK => Up_couter_7:inst12.CLK
+CLK => addsub16_pipe2:inst15.CLK
+CLK => Register_16bit:inst5.CLK
+CLK => Register_16bit:inst3.CLK
+CLK => Register_16bit:inst6.CLK
+CLK => Register_16bit:inst4.CLK
+InX[0] => inst19[0].DATAIN
+InX[1] => inst19[1].DATAIN
+InX[2] => inst19[2].DATAIN
+InX[3] => inst19[3].DATAIN
+InX[4] => inst19[4].DATAIN
+InX[5] => inst19[5].DATAIN
+InX[6] => inst19[6].DATAIN
+InX[7] => inst19[7].DATAIN
+InX[8] => inst19[8].DATAIN
+InX[9] => inst19[9].DATAIN
+InX[10] => inst19[10].DATAIN
+InX[11] => inst19[11].DATAIN
+InX[12] => inst19[12].DATAIN
+InX[13] => inst19[13].DATAIN
+InX[14] => inst19[14].DATAIN
+InX[15] => inst19[15].DATAIN
+TriKconst => inst19[15].OE
+TriKconst => inst19[14].OE
+TriKconst => inst19[13].OE
+TriKconst => inst19[12].OE
+TriKconst => inst19[11].OE
+TriKconst => inst19[10].OE
+TriKconst => inst19[9].OE
+TriKconst => inst19[8].OE
+TriKconst => inst19[7].OE
+TriKconst => inst19[6].OE
+TriKconst => inst19[5].OE
+TriKconst => inst19[4].OE
+TriKconst => inst19[3].OE
+TriKconst => inst19[2].OE
+TriKconst => inst19[1].OE
+TriKconst => inst19[0].OE
+EnCount => Up_couter_7:inst12.E
+SetCount => Up_couter_7:inst12.Set
+ResetCount => Up_couter_7:inst12.Reset
+TriShif => inst25[15].OE
+TriShif => inst25[14].OE
+TriShif => inst25[13].OE
+TriShif => inst25[12].OE
+TriShif => inst25[11].OE
+TriShif => inst25[10].OE
+TriShif => inst25[9].OE
+TriShif => inst25[8].OE
+TriShif => inst25[7].OE
+TriShif => inst25[6].OE
+TriShif => inst25[5].OE
+TriShif => inst25[4].OE
+TriShif => inst25[3].OE
+TriShif => inst25[2].OE
+TriShif => inst25[1].OE
+TriShif => inst25[0].OE
+Sel_AU => addsub16_pipe2:inst15.Sub
+Sel_AU => addsub16_pipe2:inst15.Cin
+LoadR4 => Register_16bit:inst5.Load_EN
+TriR4 => inst10[15].OE
+TriR4 => inst10[14].OE
+TriR4 => inst10[13].OE
+TriR4 => inst10[12].OE
+TriR4 => inst10[11].OE
+TriR4 => inst10[10].OE
+TriR4 => inst10[9].OE
+TriR4 => inst10[8].OE
+TriR4 => inst10[7].OE
+TriR4 => inst10[6].OE
+TriR4 => inst10[5].OE
+TriR4 => inst10[4].OE
+TriR4 => inst10[3].OE
+TriR4 => inst10[2].OE
+TriR4 => inst10[1].OE
+TriR4 => inst10[0].OE
+LoadR2 => Register_16bit:inst3.Load_EN
+TriAU => inst21[15].OE
+TriAU => inst21[14].OE
+TriAU => inst21[13].OE
+TriAU => inst21[12].OE
+TriAU => inst21[11].OE
+TriAU => inst21[10].OE
+TriAU => inst21[9].OE
+TriAU => inst21[8].OE
+TriAU => inst21[7].OE
+TriAU => inst21[6].OE
+TriAU => inst21[5].OE
+TriAU => inst21[4].OE
+TriAU => inst21[3].OE
+TriAU => inst21[2].OE
+TriAU => inst21[1].OE
+TriAU => inst21[0].OE
+TriAU => inst20[15].OE
+TriAU => inst20[14].OE
+TriAU => inst20[13].OE
+TriAU => inst20[12].OE
+TriAU => inst20[11].OE
+TriAU => inst20[10].OE
+TriAU => inst20[9].OE
+TriAU => inst20[8].OE
+TriAU => inst20[7].OE
+TriAU => inst20[6].OE
+TriAU => inst20[5].OE
+TriAU => inst20[4].OE
+TriAU => inst20[3].OE
+TriAU => inst20[2].OE
+TriAU => inst20[1].OE
+TriAU => inst20[0].OE
+TriAU => inst22[15].OE
+TriAU => inst22[14].OE
+TriAU => inst22[13].OE
+TriAU => inst22[12].OE
+TriAU => inst22[11].OE
+TriAU => inst22[10].OE
+TriAU => inst22[9].OE
+TriAU => inst22[8].OE
+TriAU => inst22[7].OE
+TriAU => inst22[6].OE
+TriAU => inst22[5].OE
+TriAU => inst22[4].OE
+TriAU => inst22[3].OE
+TriAU => inst22[2].OE
+TriAU => inst22[1].OE
+TriAU => inst22[0].OE
+InY[0] => inst24[0].DATAIN
+InY[1] => inst24[1].DATAIN
+InY[2] => inst24[2].DATAIN
+InY[3] => inst24[3].DATAIN
+InY[4] => inst24[4].DATAIN
+InY[5] => inst24[5].DATAIN
+InY[6] => inst24[6].DATAIN
+InY[7] => inst24[7].DATAIN
+InY[8] => inst24[8].DATAIN
+InY[9] => inst24[9].DATAIN
+InY[10] => inst24[10].DATAIN
+InY[11] => inst24[11].DATAIN
+InY[12] => inst24[12].DATAIN
+InY[13] => inst24[13].DATAIN
+InY[14] => inst24[14].DATAIN
+InY[15] => inst24[15].DATAIN
+TriZero => inst24[15].OE
+TriZero => inst24[14].OE
+TriZero => inst24[13].OE
+TriZero => inst24[12].OE
+TriZero => inst24[11].OE
+TriZero => inst24[10].OE
+TriZero => inst24[9].OE
+TriZero => inst24[8].OE
+TriZero => inst24[7].OE
+TriZero => inst24[6].OE
+TriZero => inst24[5].OE
+TriZero => inst24[4].OE
+TriZero => inst24[3].OE
+TriZero => inst24[2].OE
+TriZero => inst24[1].OE
+TriZero => inst24[0].OE
+TriR2_Out => inst13[15].OE
+TriR2_Out => inst13[14].OE
+TriR2_Out => inst13[13].OE
+TriR2_Out => inst13[12].OE
+TriR2_Out => inst13[11].OE
+TriR2_Out => inst13[10].OE
+TriR2_Out => inst13[9].OE
+TriR2_Out => inst13[8].OE
+TriR2_Out => inst13[7].OE
+TriR2_Out => inst13[6].OE
+TriR2_Out => inst13[5].OE
+TriR2_Out => inst13[4].OE
+TriR2_Out => inst13[3].OE
+TriR2_Out => inst13[2].OE
+TriR2_Out => inst13[1].OE
+TriR2_Out => inst13[0].OE
+TriROM => inst23[15].OE
+TriROM => inst23[14].OE
+TriROM => inst23[13].OE
+TriROM => inst23[12].OE
+TriROM => inst23[11].OE
+TriROM => inst23[10].OE
+TriROM => inst23[9].OE
+TriROM => inst23[8].OE
+TriROM => inst23[7].OE
+TriROM => inst23[6].OE
+TriROM => inst23[5].OE
+TriROM => inst23[4].OE
+TriROM => inst23[3].OE
+TriROM => inst23[2].OE
+TriROM => inst23[1].OE
+TriROM => inst23[0].OE
+LoadR5 => Register_16bit:inst6.Load_EN
+TriR5 => inst11[15].OE
+TriR5 => inst11[14].OE
+TriR5 => inst11[13].OE
+TriR5 => inst11[12].OE
+TriR5 => inst11[11].OE
+TriR5 => inst11[10].OE
+TriR5 => inst11[9].OE
+TriR5 => inst11[8].OE
+TriR5 => inst11[7].OE
+TriR5 => inst11[6].OE
+TriR5 => inst11[5].OE
+TriR5 => inst11[4].OE
+TriR5 => inst11[3].OE
+TriR5 => inst11[2].OE
+TriR5 => inst11[1].OE
+TriR5 => inst11[0].OE
+TriR1 => inst7[15].OE
+TriR1 => inst7[14].OE
+TriR1 => inst7[13].OE
+TriR1 => inst7[12].OE
+TriR1 => inst7[11].OE
+TriR1 => inst7[10].OE
+TriR1 => inst7[9].OE
+TriR1 => inst7[8].OE
+TriR1 => inst7[7].OE
+TriR1 => inst7[6].OE
+TriR1 => inst7[5].OE
+TriR1 => inst7[4].OE
+TriR1 => inst7[3].OE
+TriR1 => inst7[2].OE
+TriR1 => inst7[1].OE
+TriR1 => inst7[0].OE
+TriR2 => inst8[15].OE
+TriR2 => inst8[14].OE
+TriR2 => inst8[13].OE
+TriR2 => inst8[12].OE
+TriR2 => inst8[11].OE
+TriR2 => inst8[10].OE
+TriR2 => inst8[9].OE
+TriR2 => inst8[8].OE
+TriR2 => inst8[7].OE
+TriR2 => inst8[6].OE
+TriR2 => inst8[5].OE
+TriR2 => inst8[4].OE
+TriR2 => inst8[3].OE
+TriR2 => inst8[2].OE
+TriR2 => inst8[1].OE
+TriR2 => inst8[0].OE
+LoadR3 => Register_16bit:inst4.Load_EN
+Z[0] => inst26[0].DATAIN
+Z[1] => inst26[1].DATAIN
+Z[2] => inst26[2].DATAIN
+Z[3] => inst26[3].DATAIN
+Z[4] => inst26[4].DATAIN
+Z[5] => inst26[5].DATAIN
+Z[6] => inst26[6].DATAIN
+Z[7] => inst26[7].DATAIN
+Z[8] => inst26[8].DATAIN
+Z[9] => inst26[9].DATAIN
+Z[10] => inst26[10].DATAIN
+Z[11] => inst26[11].DATAIN
+Z[12] => inst26[12].DATAIN
+Z[13] => inst26[13].DATAIN
+Z[14] => inst26[14].DATAIN
+Z[15] => inst26[15].DATAIN
+TriInZ => inst26[15].OE
+TriInZ => inst26[14].OE
+TriInZ => inst26[13].OE
+TriInZ => inst26[12].OE
+TriInZ => inst26[11].OE
+TriInZ => inst26[10].OE
+TriInZ => inst26[9].OE
+TriInZ => inst26[8].OE
+TriInZ => inst26[7].OE
+TriInZ => inst26[6].OE
+TriInZ => inst26[5].OE
+TriInZ => inst26[4].OE
+TriInZ => inst26[3].OE
+TriInZ => inst26[2].OE
+TriInZ => inst26[1].OE
+TriInZ => inst26[0].OE
+TriR3 => inst9[15].OE
+TriR3 => inst9[14].OE
+TriR3 => inst9[13].OE
+TriR3 => inst9[12].OE
+TriR3 => inst9[11].OE
+TriR3 => inst9[10].OE
+TriR3 => inst9[9].OE
+TriR3 => inst9[8].OE
+TriR3 => inst9[7].OE
+TriR3 => inst9[6].OE
+TriR3 => inst9[5].OE
+TriR3 => inst9[4].OE
+TriR3 => inst9[3].OE
+TriR3 => inst9[2].OE
+TriR3 => inst9[1].OE
+TriR3 => inst9[0].OE
+TriX => inst17[15].OE
+TriX => inst17[14].OE
+TriX => inst17[13].OE
+TriX => inst17[12].OE
+TriX => inst17[11].OE
+TriX => inst17[10].OE
+TriX => inst17[9].OE
+TriX => inst17[8].OE
+TriX => inst17[7].OE
+TriX => inst17[6].OE
+TriX => inst17[5].OE
+TriX => inst17[4].OE
+TriX => inst17[3].OE
+TriX => inst17[2].OE
+TriX => inst17[1].OE
+TriX => inst17[0].OE
+i[0] <= Bus3[0].DB_MAX_OUTPUT_PORT_TYPE
+i[1] <= Bus3[1].DB_MAX_OUTPUT_PORT_TYPE
+i[2] <= Bus3[2].DB_MAX_OUTPUT_PORT_TYPE
+i[3] <= Bus3[3].DB_MAX_OUTPUT_PORT_TYPE
+OutX[0] <= Register_16bit:inst2.Q[0]
+OutX[1] <= Register_16bit:inst2.Q[1]
+OutX[2] <= Register_16bit:inst2.Q[2]
+OutX[3] <= Register_16bit:inst2.Q[3]
+OutX[4] <= Register_16bit:inst2.Q[4]
+OutX[5] <= Register_16bit:inst2.Q[5]
+OutX[6] <= Register_16bit:inst2.Q[6]
+OutX[7] <= Register_16bit:inst2.Q[7]
+OutX[8] <= Register_16bit:inst2.Q[8]
+OutX[9] <= Register_16bit:inst2.Q[9]
+OutX[10] <= Register_16bit:inst2.Q[10]
+OutX[11] <= Register_16bit:inst2.Q[11]
+OutX[12] <= Register_16bit:inst2.Q[12]
+OutX[13] <= Register_16bit:inst2.Q[13]
+OutX[14] <= Register_16bit:inst2.Q[14]
+OutX[15] <= Register_16bit:inst2.Q[15]
+OutY[0] <= Register_16bit:inst3.Q[0]
+OutY[1] <= Register_16bit:inst3.Q[1]
+OutY[2] <= Register_16bit:inst3.Q[2]
+OutY[3] <= Register_16bit:inst3.Q[3]
+OutY[4] <= Register_16bit:inst3.Q[4]
+OutY[5] <= Register_16bit:inst3.Q[5]
+OutY[6] <= Register_16bit:inst3.Q[6]
+OutY[7] <= Register_16bit:inst3.Q[7]
+OutY[8] <= Register_16bit:inst3.Q[8]
+OutY[9] <= Register_16bit:inst3.Q[9]
+OutY[10] <= Register_16bit:inst3.Q[10]
+OutY[11] <= Register_16bit:inst3.Q[11]
+OutY[12] <= Register_16bit:inst3.Q[12]
+OutY[13] <= Register_16bit:inst3.Q[13]
+OutY[14] <= Register_16bit:inst3.Q[14]
+OutY[15] <= Register_16bit:inst3.Q[15]
+Sin[0] <= inst18[0].DB_MAX_OUTPUT_PORT_TYPE
+Sin[1] <= inst18[1].DB_MAX_OUTPUT_PORT_TYPE
+Sin[2] <= inst18[2].DB_MAX_OUTPUT_PORT_TYPE
+Sin[3] <= inst18[3].DB_MAX_OUTPUT_PORT_TYPE
+Sin[4] <= inst18[4].DB_MAX_OUTPUT_PORT_TYPE
+Sin[5] <= inst18[5].DB_MAX_OUTPUT_PORT_TYPE
+Sin[6] <= inst18[6].DB_MAX_OUTPUT_PORT_TYPE
+Sin[7] <= inst18[7].DB_MAX_OUTPUT_PORT_TYPE
+Sin[8] <= inst18[8].DB_MAX_OUTPUT_PORT_TYPE
+Sin[9] <= inst18[9].DB_MAX_OUTPUT_PORT_TYPE
+Sin[10] <= inst18[10].DB_MAX_OUTPUT_PORT_TYPE
+Sin[11] <= inst18[11].DB_MAX_OUTPUT_PORT_TYPE
+Sin[12] <= inst18[12].DB_MAX_OUTPUT_PORT_TYPE
+Sin[13] <= inst18[13].DB_MAX_OUTPUT_PORT_TYPE
+Sin[14] <= inst18[14].DB_MAX_OUTPUT_PORT_TYPE
+Sin[15] <= inst18[15].DB_MAX_OUTPUT_PORT_TYPE
+TriY => inst18[15].OE
+TriY => inst18[14].OE
+TriY => inst18[13].OE
+TriY => inst18[12].OE
+TriY => inst18[11].OE
+TriY => inst18[10].OE
+TriY => inst18[9].OE
+TriY => inst18[8].OE
+TriY => inst18[7].OE
+TriY => inst18[6].OE
+TriY => inst18[5].OE
+TriY => inst18[4].OE
+TriY => inst18[3].OE
+TriY => inst18[2].OE
+TriY => inst18[1].OE
+TriY => inst18[0].OE
+Z_Val[0] <= ZVal[0].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[1] <= ZVal[1].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[2] <= ZVal[2].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[3] <= ZVal[3].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[4] <= ZVal[4].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[5] <= ZVal[5].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[6] <= ZVal[6].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[7] <= ZVal[7].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[8] <= ZVal[8].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[9] <= ZVal[9].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[10] <= ZVal[10].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[11] <= ZVal[11].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[12] <= ZVal[12].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[13] <= ZVal[13].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[14] <= ZVal[14].DB_MAX_OUTPUT_PORT_TYPE
+Z_Val[15] <= ZVal[15].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2
+Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Q[4] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Q[5] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Q[6] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[7] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Q[8] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Q[9] <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+Q[10] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Q[11] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+Q[12] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+Q[13] <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+Q[14] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+Q[15] <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+CLK => inst4.CLK
+CLK => inst5.CLK
+CLK => inst6.CLK
+CLK => inst7.CLK
+CLK => inst8.CLK
+CLK => inst9.CLK
+CLK => inst10.CLK
+CLK => inst11.CLK
+CLK => inst12.CLK
+CLK => inst13.CLK
+CLK => inst14.CLK
+CLK => inst15.CLK
+CLK => inst16.CLK
+Load_EN => Mux21:inst.Sel
+Load_EN => Mux21:inst18.Sel
+Load_EN => Mux21:inst19.Sel
+Load_EN => Mux21:inst20.Sel
+Load_EN => Mux21:inst21.Sel
+Load_EN => Mux21:inst22.Sel
+Load_EN => Mux21:inst23.Sel
+Load_EN => Mux21:inst24.Sel
+Load_EN => Mux21:inst25.Sel
+Load_EN => Mux21:inst26.Sel
+Load_EN => Mux21:inst27.Sel
+Load_EN => Mux21:inst28.Sel
+Load_EN => Mux21:inst29.Sel
+Load_EN => Mux21:inst30.Sel
+Load_EN => Mux21:inst31.Sel
+Load_EN => Mux21:inst32.Sel
+D[0] => Mux21:inst.I1
+D[1] => Mux21:inst18.I1
+D[2] => Mux21:inst19.I1
+D[3] => Mux21:inst20.I1
+D[4] => Mux21:inst21.I1
+D[5] => Mux21:inst22.I1
+D[6] => Mux21:inst23.I1
+D[7] => Mux21:inst24.I1
+D[8] => Mux21:inst25.I1
+D[9] => Mux21:inst26.I1
+D[10] => Mux21:inst27.I1
+D[11] => Mux21:inst28.I1
+D[12] => Mux21:inst29.I1
+D[13] => Mux21:inst30.I1
+D[14] => Mux21:inst31.I1
+D[15] => Mux21:inst32.I1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst18
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst19
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst20
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst21
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst22
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst23
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst24
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst25
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst26
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst27
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst28
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst29
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst30
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst31
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|Mux21:inst32
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16
+Q[0] <= shift16_1:u_s3.Q[0]
+Q[1] <= shift16_1:u_s3.Q[1]
+Q[2] <= shift16_1:u_s3.Q[2]
+Q[3] <= shift16_1:u_s3.Q[3]
+Q[4] <= shift16_1:u_s3.Q[4]
+Q[5] <= shift16_1:u_s3.Q[5]
+Q[6] <= shift16_1:u_s3.Q[6]
+Q[7] <= shift16_1:u_s3.Q[7]
+Q[8] <= shift16_1:u_s3.Q[8]
+Q[9] <= shift16_1:u_s3.Q[9]
+Q[10] <= shift16_1:u_s3.Q[10]
+Q[11] <= shift16_1:u_s3.Q[11]
+Q[12] <= shift16_1:u_s3.Q[12]
+Q[13] <= shift16_1:u_s3.Q[13]
+Q[14] <= shift16_1:u_s3.Q[14]
+Q[15] <= shift16_1:u_s3.Q[15]
+SH[0] => shift16_1:u_s3.EN
+SH[1] => shift16_2:u_s2.EN
+SH[2] => shift16_4:u_s1.EN
+SH[3] => shift16_8:u_s0.EN
+D[0] => shift16_8:u_s0.D[0]
+D[1] => shift16_8:u_s0.D[1]
+D[2] => shift16_8:u_s0.D[2]
+D[3] => shift16_8:u_s0.D[3]
+D[4] => shift16_8:u_s0.D[4]
+D[5] => shift16_8:u_s0.D[5]
+D[6] => shift16_8:u_s0.D[6]
+D[7] => shift16_8:u_s0.D[7]
+D[8] => shift16_8:u_s0.D[8]
+D[9] => shift16_8:u_s0.D[9]
+D[10] => shift16_8:u_s0.D[10]
+D[11] => shift16_8:u_s0.D[11]
+D[12] => shift16_8:u_s0.D[12]
+D[13] => shift16_8:u_s0.D[13]
+D[14] => shift16_8:u_s0.D[14]
+D[15] => shift16_8:u_s0.D[15]
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3
+Q[0] <= MUX2_1:u_m0.Y
+Q[1] <= MUX2_1:u_m1.Y
+Q[2] <= MUX2_1:u_m2.Y
+Q[3] <= MUX2_1:u_m3.Y
+Q[4] <= MUX2_1:u_m4.Y
+Q[5] <= MUX2_1:u_m5.Y
+Q[6] <= MUX2_1:u_m6.Y
+Q[7] <= MUX2_1:u_m7.Y
+Q[8] <= MUX2_1:u_m8.Y
+Q[9] <= MUX2_1:u_m9.Y
+Q[10] <= MUX2_1:u_m10.Y
+Q[11] <= MUX2_1:u_m11.Y
+Q[12] <= MUX2_1:u_m12.Y
+Q[13] <= MUX2_1:u_m13.Y
+Q[14] <= MUX2_1:u_m14.Y
+Q[15] <= MUX2_1:u_m15.Y
+D[0] => MUX2_1:u_m0.D0
+D[1] => MUX2_1:u_m0.D1
+D[1] => MUX2_1:u_m1.D0
+D[2] => MUX2_1:u_m1.D1
+D[2] => MUX2_1:u_m2.D0
+D[3] => MUX2_1:u_m2.D1
+D[3] => MUX2_1:u_m3.D0
+D[4] => MUX2_1:u_m3.D1
+D[4] => MUX2_1:u_m4.D0
+D[5] => MUX2_1:u_m4.D1
+D[5] => MUX2_1:u_m5.D0
+D[6] => MUX2_1:u_m5.D1
+D[6] => MUX2_1:u_m6.D0
+D[7] => MUX2_1:u_m6.D1
+D[7] => MUX2_1:u_m7.D0
+D[8] => MUX2_1:u_m7.D1
+D[8] => MUX2_1:u_m8.D0
+D[9] => MUX2_1:u_m8.D1
+D[9] => MUX2_1:u_m9.D0
+D[10] => MUX2_1:u_m9.D1
+D[10] => MUX2_1:u_m10.D0
+D[11] => MUX2_1:u_m10.D1
+D[11] => MUX2_1:u_m11.D0
+D[12] => MUX2_1:u_m11.D1
+D[12] => MUX2_1:u_m12.D0
+D[13] => MUX2_1:u_m12.D1
+D[13] => MUX2_1:u_m13.D0
+D[14] => MUX2_1:u_m13.D1
+D[14] => MUX2_1:u_m14.D0
+D[15] => MUX2_1:u_m14.D1
+D[15] => MUX2_1:u_m15.D0
+D[15] => MUX2_1:u_m15.D1
+EN => MUX2_1:u_m0.Sel
+EN => MUX2_1:u_m1.Sel
+EN => MUX2_1:u_m2.Sel
+EN => MUX2_1:u_m3.Sel
+EN => MUX2_1:u_m4.Sel
+EN => MUX2_1:u_m5.Sel
+EN => MUX2_1:u_m6.Sel
+EN => MUX2_1:u_m7.Sel
+EN => MUX2_1:u_m8.Sel
+EN => MUX2_1:u_m9.Sel
+EN => MUX2_1:u_m10.Sel
+EN => MUX2_1:u_m11.Sel
+EN => MUX2_1:u_m12.Sel
+EN => MUX2_1:u_m13.Sel
+EN => MUX2_1:u_m14.Sel
+EN => MUX2_1:u_m15.Sel
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m0
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m1
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m2
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m3
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m4
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m5
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m6
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m7
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m8
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m9
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m10
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m11
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m12
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m13
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m14
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m15
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2
+Q[0] <= MUX2_1:u_m0.Y
+Q[1] <= MUX2_1:u_m1.Y
+Q[2] <= MUX2_1:u_m2.Y
+Q[3] <= MUX2_1:u_m3.Y
+Q[4] <= MUX2_1:u_m4.Y
+Q[5] <= MUX2_1:u_m5.Y
+Q[6] <= MUX2_1:u_m6.Y
+Q[7] <= MUX2_1:u_m7.Y
+Q[8] <= MUX2_1:u_m8.Y
+Q[9] <= MUX2_1:u_m9.Y
+Q[10] <= MUX2_1:u_m10.Y
+Q[11] <= MUX2_1:u_m11.Y
+Q[12] <= MUX2_1:u_m12.Y
+Q[13] <= MUX2_1:u_m13.Y
+Q[14] <= MUX2_1:u_m14.Y
+Q[15] <= MUX2_1:u_m15.Y
+D[0] => MUX2_1:u_m0.D0
+D[1] => MUX2_1:u_m1.D0
+D[2] => MUX2_1:u_m0.D1
+D[2] => MUX2_1:u_m2.D0
+D[3] => MUX2_1:u_m1.D1
+D[3] => MUX2_1:u_m3.D0
+D[4] => MUX2_1:u_m2.D1
+D[4] => MUX2_1:u_m4.D0
+D[5] => MUX2_1:u_m3.D1
+D[5] => MUX2_1:u_m5.D0
+D[6] => MUX2_1:u_m4.D1
+D[6] => MUX2_1:u_m6.D0
+D[7] => MUX2_1:u_m5.D1
+D[7] => MUX2_1:u_m7.D0
+D[8] => MUX2_1:u_m6.D1
+D[8] => MUX2_1:u_m8.D0
+D[9] => MUX2_1:u_m7.D1
+D[9] => MUX2_1:u_m9.D0
+D[10] => MUX2_1:u_m8.D1
+D[10] => MUX2_1:u_m10.D0
+D[11] => MUX2_1:u_m9.D1
+D[11] => MUX2_1:u_m11.D0
+D[12] => MUX2_1:u_m10.D1
+D[12] => MUX2_1:u_m12.D0
+D[13] => MUX2_1:u_m11.D1
+D[13] => MUX2_1:u_m13.D0
+D[14] => MUX2_1:u_m12.D1
+D[14] => MUX2_1:u_m14.D0
+D[15] => MUX2_1:u_m13.D1
+D[15] => MUX2_1:u_m14.D1
+D[15] => MUX2_1:u_m15.D0
+D[15] => MUX2_1:u_m15.D1
+EN => MUX2_1:u_m0.Sel
+EN => MUX2_1:u_m1.Sel
+EN => MUX2_1:u_m2.Sel
+EN => MUX2_1:u_m3.Sel
+EN => MUX2_1:u_m4.Sel
+EN => MUX2_1:u_m5.Sel
+EN => MUX2_1:u_m6.Sel
+EN => MUX2_1:u_m7.Sel
+EN => MUX2_1:u_m8.Sel
+EN => MUX2_1:u_m9.Sel
+EN => MUX2_1:u_m10.Sel
+EN => MUX2_1:u_m11.Sel
+EN => MUX2_1:u_m12.Sel
+EN => MUX2_1:u_m13.Sel
+EN => MUX2_1:u_m14.Sel
+EN => MUX2_1:u_m15.Sel
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m0
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m1
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m2
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m3
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m4
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m5
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m6
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m7
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m8
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m9
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m10
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m11
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m12
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m13
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m14
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m15
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1
+Q[0] <= MUX2_1:u_m0.Y
+Q[1] <= MUX2_1:u_m1.Y
+Q[2] <= MUX2_1:u_m2.Y
+Q[3] <= MUX2_1:u_m3.Y
+Q[4] <= MUX2_1:u_m4.Y
+Q[5] <= MUX2_1:u_m5.Y
+Q[6] <= MUX2_1:u_m6.Y
+Q[7] <= MUX2_1:u_m7.Y
+Q[8] <= MUX2_1:u_m8.Y
+Q[9] <= MUX2_1:u_m9.Y
+Q[10] <= MUX2_1:u_m10.Y
+Q[11] <= MUX2_1:u_m11.Y
+Q[12] <= MUX2_1:u_m12.Y
+Q[13] <= MUX2_1:u_m13.Y
+Q[14] <= MUX2_1:u_m14.Y
+Q[15] <= MUX2_1:u_m15.Y
+D[0] => MUX2_1:u_m0.D0
+D[1] => MUX2_1:u_m1.D0
+D[2] => MUX2_1:u_m2.D0
+D[3] => MUX2_1:u_m3.D0
+D[4] => MUX2_1:u_m0.D1
+D[4] => MUX2_1:u_m4.D0
+D[5] => MUX2_1:u_m1.D1
+D[5] => MUX2_1:u_m5.D0
+D[6] => MUX2_1:u_m2.D1
+D[6] => MUX2_1:u_m6.D0
+D[7] => MUX2_1:u_m3.D1
+D[7] => MUX2_1:u_m7.D0
+D[8] => MUX2_1:u_m4.D1
+D[8] => MUX2_1:u_m8.D0
+D[9] => MUX2_1:u_m5.D1
+D[9] => MUX2_1:u_m9.D0
+D[10] => MUX2_1:u_m6.D1
+D[10] => MUX2_1:u_m10.D0
+D[11] => MUX2_1:u_m7.D1
+D[11] => MUX2_1:u_m11.D0
+D[12] => MUX2_1:u_m8.D1
+D[12] => MUX2_1:u_m12.D0
+D[13] => MUX2_1:u_m9.D1
+D[13] => MUX2_1:u_m13.D0
+D[14] => MUX2_1:u_m10.D1
+D[14] => MUX2_1:u_m14.D0
+D[15] => MUX2_1:u_m11.D1
+D[15] => MUX2_1:u_m12.D1
+D[15] => MUX2_1:u_m13.D1
+D[15] => MUX2_1:u_m14.D1
+D[15] => MUX2_1:u_m15.D0
+D[15] => MUX2_1:u_m15.D1
+EN => MUX2_1:u_m0.Sel
+EN => MUX2_1:u_m1.Sel
+EN => MUX2_1:u_m2.Sel
+EN => MUX2_1:u_m3.Sel
+EN => MUX2_1:u_m4.Sel
+EN => MUX2_1:u_m5.Sel
+EN => MUX2_1:u_m6.Sel
+EN => MUX2_1:u_m7.Sel
+EN => MUX2_1:u_m8.Sel
+EN => MUX2_1:u_m9.Sel
+EN => MUX2_1:u_m10.Sel
+EN => MUX2_1:u_m11.Sel
+EN => MUX2_1:u_m12.Sel
+EN => MUX2_1:u_m13.Sel
+EN => MUX2_1:u_m14.Sel
+EN => MUX2_1:u_m15.Sel
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m0
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m1
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m2
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m3
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m4
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m5
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m6
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m7
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m8
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m9
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m10
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m11
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m12
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m13
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m14
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m15
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0
+Q[0] <= MUX2_1:u_m0.Y
+Q[1] <= MUX2_1:u_m1.Y
+Q[2] <= MUX2_1:u_m2.Y
+Q[3] <= MUX2_1:u_m3.Y
+Q[4] <= MUX2_1:u_m4.Y
+Q[5] <= MUX2_1:u_m5.Y
+Q[6] <= MUX2_1:u_m6.Y
+Q[7] <= MUX2_1:u_m7.Y
+Q[8] <= MUX2_1:u_m8.Y
+Q[9] <= MUX2_1:u_m9.Y
+Q[10] <= MUX2_1:u_m10.Y
+Q[11] <= MUX2_1:u_m11.Y
+Q[12] <= MUX2_1:u_m12.Y
+Q[13] <= MUX2_1:u_m13.Y
+Q[14] <= MUX2_1:u_m14.Y
+Q[15] <= MUX2_1:u_m15.Y
+D[0] => MUX2_1:u_m0.D0
+D[1] => MUX2_1:u_m1.D0
+D[2] => MUX2_1:u_m2.D0
+D[3] => MUX2_1:u_m3.D0
+D[4] => MUX2_1:u_m4.D0
+D[5] => MUX2_1:u_m5.D0
+D[6] => MUX2_1:u_m6.D0
+D[7] => MUX2_1:u_m7.D0
+D[8] => MUX2_1:u_m0.D1
+D[8] => MUX2_1:u_m8.D0
+D[9] => MUX2_1:u_m1.D1
+D[9] => MUX2_1:u_m9.D0
+D[10] => MUX2_1:u_m2.D1
+D[10] => MUX2_1:u_m10.D0
+D[11] => MUX2_1:u_m3.D1
+D[11] => MUX2_1:u_m11.D0
+D[12] => MUX2_1:u_m4.D1
+D[12] => MUX2_1:u_m12.D0
+D[13] => MUX2_1:u_m5.D1
+D[13] => MUX2_1:u_m13.D0
+D[14] => MUX2_1:u_m6.D1
+D[14] => MUX2_1:u_m14.D0
+D[15] => MUX2_1:u_m7.D1
+D[15] => MUX2_1:u_m8.D1
+D[15] => MUX2_1:u_m9.D1
+D[15] => MUX2_1:u_m10.D1
+D[15] => MUX2_1:u_m11.D1
+D[15] => MUX2_1:u_m12.D1
+D[15] => MUX2_1:u_m13.D1
+D[15] => MUX2_1:u_m14.D1
+D[15] => MUX2_1:u_m15.D0
+D[15] => MUX2_1:u_m15.D1
+EN => MUX2_1:u_m0.Sel
+EN => MUX2_1:u_m1.Sel
+EN => MUX2_1:u_m2.Sel
+EN => MUX2_1:u_m3.Sel
+EN => MUX2_1:u_m4.Sel
+EN => MUX2_1:u_m5.Sel
+EN => MUX2_1:u_m6.Sel
+EN => MUX2_1:u_m7.Sel
+EN => MUX2_1:u_m8.Sel
+EN => MUX2_1:u_m9.Sel
+EN => MUX2_1:u_m10.Sel
+EN => MUX2_1:u_m11.Sel
+EN => MUX2_1:u_m12.Sel
+EN => MUX2_1:u_m13.Sel
+EN => MUX2_1:u_m14.Sel
+EN => MUX2_1:u_m15.Sel
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m0
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m1
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m2
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m3
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m4
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m5
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m6
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m7
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m8
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m9
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m10
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m11
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m12
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m13
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m14
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m15
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Up_couter_7:inst12
+CarryOut <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Set => inst11.IN0
+Set => inst9.IN0
+E => FA1:inst.A
+Q[0] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst5.CLK
+CLK => inst6.CLK
+CLK => inst7.CLK
+CLK => inst8.CLK
+Reset => inst10.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Up_couter_7:inst12|fa1:inst4
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Up_couter_7:inst12|fa1:inst3
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Up_couter_7:inst12|fa1:inst2
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Up_couter_7:inst12|fa1:inst
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15
+Cout <= FA1:u_b7.Cout
+A[0] => FA1:u_a0.A
+A[1] => FA1:u_a1.A
+A[2] => FA1:u_a2.A
+A[3] => FA1:u_a3.A
+A[4] => FA1:u_a4.A
+A[5] => FA1:u_a5.A
+A[6] => FA1:u_a6.A
+A[7] => FA1:u_a7.A
+A[8] => u_qa0.DATAIN
+A[9] => u_qa1.DATAIN
+A[10] => u_qa2.DATAIN
+A[11] => u_qa3.DATAIN
+A[12] => u_qa4.DATAIN
+A[13] => u_qa5.DATAIN
+A[14] => u_qa6.DATAIN
+A[15] => u_qa7.DATAIN
+CLK => u_qa7.CLK
+CLK => u_qb7.CLK
+CLK => u_qsub.CLK
+CLK => u_qa6.CLK
+CLK => u_qb6.CLK
+CLK => u_qa5.CLK
+CLK => u_qb5.CLK
+CLK => u_qa4.CLK
+CLK => u_qb4.CLK
+CLK => u_qa3.CLK
+CLK => u_qb3.CLK
+CLK => u_qa2.CLK
+CLK => u_qb2.CLK
+CLK => u_qa1.CLK
+CLK => u_qb1.CLK
+CLK => u_qa0.CLK
+CLK => u_qb0.CLK
+CLK => u_qc8.CLK
+CLK => u_qy1.CLK
+CLK => u_qy2.CLK
+CLK => u_qy3.CLK
+CLK => u_qy4.CLK
+CLK => u_qy5.CLK
+CLK => u_qy6.CLK
+CLK => u_qy7.CLK
+CLK => u_qy0.CLK
+B[0] => u_x0.IN0
+B[1] => u_x1.IN0
+B[2] => u_x2.IN0
+B[3] => u_x3.IN0
+B[4] => u_x4.IN0
+B[5] => u_x5.IN0
+B[6] => u_x6.IN0
+B[7] => u_x7.IN0
+B[8] => u_qb0.DATAIN
+B[9] => u_qb1.DATAIN
+B[10] => u_qb2.DATAIN
+B[11] => u_qb3.DATAIN
+B[12] => u_qb4.DATAIN
+B[13] => u_qb5.DATAIN
+B[14] => u_qb6.DATAIN
+B[15] => u_qb7.DATAIN
+Sub => u_qsub.DATAIN
+Sub => u_x7.IN1
+Sub => u_x6.IN1
+Sub => u_x5.IN1
+Sub => u_x4.IN1
+Sub => u_x3.IN1
+Sub => u_x2.IN1
+Sub => u_x1.IN1
+Sub => u_x0.IN1
+Cin => FA1:u_a0.Cin
+Y[0] <= MUX2_1:u_bo0.Y
+Y[1] <= MUX2_1:u_bo1.Y
+Y[2] <= MUX2_1:u_bo2.Y
+Y[3] <= MUX2_1:u_bo3.Y
+Y[4] <= MUX2_1:u_bo4.Y
+Y[5] <= MUX2_1:u_bo5.Y
+Y[6] <= MUX2_1:u_bo6.Y
+Y[7] <= MUX2_1:u_bo7.Y
+Y[8] <= MUX2_1:u_bo8.Y
+Y[9] <= MUX2_1:u_bo9.Y
+Y[10] <= MUX2_1:u_bo10.Y
+Y[11] <= MUX2_1:u_bo11.Y
+Y[12] <= MUX2_1:u_bo12.Y
+Y[13] <= MUX2_1:u_bo13.Y
+Y[14] <= MUX2_1:u_bo14.Y
+Y[15] <= MUX2_1:u_bo15.Y
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b7
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b6
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b5
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b4
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b3
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b2
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b1
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b0
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a7
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a6
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a5
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a4
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a3
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a2
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a1
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a0
+S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
+A => u1_xor.IN0
+A => u3_and2.IN0
+B => u1_xor.IN1
+B => u3_and2.IN1
+Cin => u2_xor.IN1
+Cin => u4_and2.IN1
+Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo1
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo2
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo3
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo4
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo5
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo6
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo7
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo8
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo9
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo10
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo11
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo12
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo13
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo14
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo15
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|mux2_1:u_bo0
+Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
+D0 => u2_and2.IN0
+Sel => u1_not.IN0
+Sel => u3_and2.IN1
+D1 => u3_and2.IN0
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5
+Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Q[4] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Q[5] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Q[6] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[7] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Q[8] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Q[9] <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+Q[10] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Q[11] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+Q[12] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+Q[13] <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+Q[14] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+Q[15] <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+CLK => inst4.CLK
+CLK => inst5.CLK
+CLK => inst6.CLK
+CLK => inst7.CLK
+CLK => inst8.CLK
+CLK => inst9.CLK
+CLK => inst10.CLK
+CLK => inst11.CLK
+CLK => inst12.CLK
+CLK => inst13.CLK
+CLK => inst14.CLK
+CLK => inst15.CLK
+CLK => inst16.CLK
+Load_EN => Mux21:inst.Sel
+Load_EN => Mux21:inst18.Sel
+Load_EN => Mux21:inst19.Sel
+Load_EN => Mux21:inst20.Sel
+Load_EN => Mux21:inst21.Sel
+Load_EN => Mux21:inst22.Sel
+Load_EN => Mux21:inst23.Sel
+Load_EN => Mux21:inst24.Sel
+Load_EN => Mux21:inst25.Sel
+Load_EN => Mux21:inst26.Sel
+Load_EN => Mux21:inst27.Sel
+Load_EN => Mux21:inst28.Sel
+Load_EN => Mux21:inst29.Sel
+Load_EN => Mux21:inst30.Sel
+Load_EN => Mux21:inst31.Sel
+Load_EN => Mux21:inst32.Sel
+D[0] => Mux21:inst.I1
+D[1] => Mux21:inst18.I1
+D[2] => Mux21:inst19.I1
+D[3] => Mux21:inst20.I1
+D[4] => Mux21:inst21.I1
+D[5] => Mux21:inst22.I1
+D[6] => Mux21:inst23.I1
+D[7] => Mux21:inst24.I1
+D[8] => Mux21:inst25.I1
+D[9] => Mux21:inst26.I1
+D[10] => Mux21:inst27.I1
+D[11] => Mux21:inst28.I1
+D[12] => Mux21:inst29.I1
+D[13] => Mux21:inst30.I1
+D[14] => Mux21:inst31.I1
+D[15] => Mux21:inst32.I1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst18
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst19
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst20
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst21
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst22
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst23
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst24
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst25
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst26
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst27
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst28
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst29
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst30
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst31
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5|Mux21:inst32
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3
+Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Q[4] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Q[5] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Q[6] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[7] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Q[8] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Q[9] <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+Q[10] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Q[11] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+Q[12] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+Q[13] <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+Q[14] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+Q[15] <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+CLK => inst4.CLK
+CLK => inst5.CLK
+CLK => inst6.CLK
+CLK => inst7.CLK
+CLK => inst8.CLK
+CLK => inst9.CLK
+CLK => inst10.CLK
+CLK => inst11.CLK
+CLK => inst12.CLK
+CLK => inst13.CLK
+CLK => inst14.CLK
+CLK => inst15.CLK
+CLK => inst16.CLK
+Load_EN => Mux21:inst.Sel
+Load_EN => Mux21:inst18.Sel
+Load_EN => Mux21:inst19.Sel
+Load_EN => Mux21:inst20.Sel
+Load_EN => Mux21:inst21.Sel
+Load_EN => Mux21:inst22.Sel
+Load_EN => Mux21:inst23.Sel
+Load_EN => Mux21:inst24.Sel
+Load_EN => Mux21:inst25.Sel
+Load_EN => Mux21:inst26.Sel
+Load_EN => Mux21:inst27.Sel
+Load_EN => Mux21:inst28.Sel
+Load_EN => Mux21:inst29.Sel
+Load_EN => Mux21:inst30.Sel
+Load_EN => Mux21:inst31.Sel
+Load_EN => Mux21:inst32.Sel
+D[0] => Mux21:inst.I1
+D[1] => Mux21:inst18.I1
+D[2] => Mux21:inst19.I1
+D[3] => Mux21:inst20.I1
+D[4] => Mux21:inst21.I1
+D[5] => Mux21:inst22.I1
+D[6] => Mux21:inst23.I1
+D[7] => Mux21:inst24.I1
+D[8] => Mux21:inst25.I1
+D[9] => Mux21:inst26.I1
+D[10] => Mux21:inst27.I1
+D[11] => Mux21:inst28.I1
+D[12] => Mux21:inst29.I1
+D[13] => Mux21:inst30.I1
+D[14] => Mux21:inst31.I1
+D[15] => Mux21:inst32.I1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst18
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst19
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst20
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst21
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst22
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst23
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst24
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst25
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst26
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst27
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst28
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst29
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst30
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst31
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst32
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|rom16_16_verilog:inst155
+addr[0] => Decoder0.IN3
+addr[1] => Decoder0.IN2
+addr[1] => Decoder1.IN2
+addr[2] => Decoder0.IN1
+addr[2] => Decoder1.IN1
+addr[3] => Decoder0.IN0
+addr[3] => Decoder1.IN0
+data[0] <= WideOr8.DB_MAX_OUTPUT_PORT_TYPE
+data[1] <= WideOr7.DB_MAX_OUTPUT_PORT_TYPE
+data[2] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+data[3] <= data.DB_MAX_OUTPUT_PORT_TYPE
+data[4] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+data[5] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+data[6] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+data[7] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+data[8] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+data[9] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+data[10] <= data.DB_MAX_OUTPUT_PORT_TYPE
+data[11] <= Decoder1.DB_MAX_OUTPUT_PORT_TYPE
+data[12] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+data[13] <= <GND>
+data[14] <= <GND>
+data[15] <= <GND>
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6
+Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Q[4] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Q[5] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Q[6] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[7] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Q[8] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Q[9] <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+Q[10] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Q[11] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+Q[12] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+Q[13] <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+Q[14] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+Q[15] <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+CLK => inst4.CLK
+CLK => inst5.CLK
+CLK => inst6.CLK
+CLK => inst7.CLK
+CLK => inst8.CLK
+CLK => inst9.CLK
+CLK => inst10.CLK
+CLK => inst11.CLK
+CLK => inst12.CLK
+CLK => inst13.CLK
+CLK => inst14.CLK
+CLK => inst15.CLK
+CLK => inst16.CLK
+Load_EN => Mux21:inst.Sel
+Load_EN => Mux21:inst18.Sel
+Load_EN => Mux21:inst19.Sel
+Load_EN => Mux21:inst20.Sel
+Load_EN => Mux21:inst21.Sel
+Load_EN => Mux21:inst22.Sel
+Load_EN => Mux21:inst23.Sel
+Load_EN => Mux21:inst24.Sel
+Load_EN => Mux21:inst25.Sel
+Load_EN => Mux21:inst26.Sel
+Load_EN => Mux21:inst27.Sel
+Load_EN => Mux21:inst28.Sel
+Load_EN => Mux21:inst29.Sel
+Load_EN => Mux21:inst30.Sel
+Load_EN => Mux21:inst31.Sel
+Load_EN => Mux21:inst32.Sel
+D[0] => Mux21:inst.I1
+D[1] => Mux21:inst18.I1
+D[2] => Mux21:inst19.I1
+D[3] => Mux21:inst20.I1
+D[4] => Mux21:inst21.I1
+D[5] => Mux21:inst22.I1
+D[6] => Mux21:inst23.I1
+D[7] => Mux21:inst24.I1
+D[8] => Mux21:inst25.I1
+D[9] => Mux21:inst26.I1
+D[10] => Mux21:inst27.I1
+D[11] => Mux21:inst28.I1
+D[12] => Mux21:inst29.I1
+D[13] => Mux21:inst30.I1
+D[14] => Mux21:inst31.I1
+D[15] => Mux21:inst32.I1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst18
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst19
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst20
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst21
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst22
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst23
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst24
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst25
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst26
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst27
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst28
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst29
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst30
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst31
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6|Mux21:inst32
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4
+Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Q[4] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+Q[5] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+Q[6] <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Q[7] <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+Q[8] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+Q[9] <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+Q[10] <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+Q[11] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+Q[12] <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+Q[13] <= inst14.DB_MAX_OUTPUT_PORT_TYPE
+Q[14] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+Q[15] <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+CLK => inst4.CLK
+CLK => inst5.CLK
+CLK => inst6.CLK
+CLK => inst7.CLK
+CLK => inst8.CLK
+CLK => inst9.CLK
+CLK => inst10.CLK
+CLK => inst11.CLK
+CLK => inst12.CLK
+CLK => inst13.CLK
+CLK => inst14.CLK
+CLK => inst15.CLK
+CLK => inst16.CLK
+Load_EN => Mux21:inst.Sel
+Load_EN => Mux21:inst18.Sel
+Load_EN => Mux21:inst19.Sel
+Load_EN => Mux21:inst20.Sel
+Load_EN => Mux21:inst21.Sel
+Load_EN => Mux21:inst22.Sel
+Load_EN => Mux21:inst23.Sel
+Load_EN => Mux21:inst24.Sel
+Load_EN => Mux21:inst25.Sel
+Load_EN => Mux21:inst26.Sel
+Load_EN => Mux21:inst27.Sel
+Load_EN => Mux21:inst28.Sel
+Load_EN => Mux21:inst29.Sel
+Load_EN => Mux21:inst30.Sel
+Load_EN => Mux21:inst31.Sel
+Load_EN => Mux21:inst32.Sel
+D[0] => Mux21:inst.I1
+D[1] => Mux21:inst18.I1
+D[2] => Mux21:inst19.I1
+D[3] => Mux21:inst20.I1
+D[4] => Mux21:inst21.I1
+D[5] => Mux21:inst22.I1
+D[6] => Mux21:inst23.I1
+D[7] => Mux21:inst24.I1
+D[8] => Mux21:inst25.I1
+D[9] => Mux21:inst26.I1
+D[10] => Mux21:inst27.I1
+D[11] => Mux21:inst28.I1
+D[12] => Mux21:inst29.I1
+D[13] => Mux21:inst30.I1
+D[14] => Mux21:inst31.I1
+D[15] => Mux21:inst32.I1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst18
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst19
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst20
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst21
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst22
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst23
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst24
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst25
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst26
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst27
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst28
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst29
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst30
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst31
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst32
+Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Sel => inst1.IN0
+Sel => inst3.IN0
+I1 => inst1.IN1
+I0 => inst.IN1
+
+
+|DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Check13:inst3
+is13 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+Data[0] => inst.IN3
+Data[1] => inst2.IN0
+Data[2] => inst.IN1
+Data[3] => inst.IN0
+
+

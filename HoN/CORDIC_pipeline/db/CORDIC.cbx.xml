@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="CORDIC">
+		<CBX_INST_ENTRY INSTANCE_NAME="|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[0]" CBX_FILE_NAME="add_sub_9ch.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[1]" CBX_FILE_NAME="add_sub_9ch.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add|lpm_add_sub:adder[0]" CBX_FILE_NAME="add_sub_4ch.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

@@ -1,0 +1,941 @@
+Analysis & Synthesis report for CORDIC
+Mon Dec 14 14:03:04 2026
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. General Register Statistics
+  9. Inverted Register Statistics
+ 10. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 11. Parameter Settings for Inferred Entity Instance: DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0
+ 12. lpm_mult Parameter Settings by Entity Instance
+ 13. Elapsed Time Per Partition
+ 14. Analysis & Synthesis Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++--------------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                         ;
++------------------------------------+-------------------------------------------------+
+; Analysis & Synthesis Status        ; Successful - Mon Dec 14 14:03:04 2026           ;
+; Quartus II 64-Bit Version          ; 13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition ;
+; Revision Name                      ; CORDIC                                          ;
+; Top-level Entity Name              ; DE2_CORDIC_pipeline_AU_Datapath                 ;
+; Family                             ; Cyclone II                                      ;
+; Total logic elements               ; 965                                             ;
+;     Total combinational functions  ; 901                                             ;
+;     Dedicated logic registers      ; 228                                             ;
+; Total registers                    ; 228                                             ;
+; Total pins                         ; 77                                              ;
+; Total virtual pins                 ; 0                                               ;
+; Total memory bits                  ; 0                                               ;
+; Embedded Multiplier 9-bit elements ; 0                                               ;
+; Total PLLs                         ; 0                                               ;
++------------------------------------+-------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                                                     ;
++----------------------------------------------------------------------------+---------------------------------+--------------------+
+; Option                                                                     ; Setting                         ; Default Value      ;
++----------------------------------------------------------------------------+---------------------------------+--------------------+
+; Device                                                                     ; EP2C35F672C6                    ;                    ;
+; Top-level entity name                                                      ; DE2_CORDIC_pipeline_AU_Datapath ; CORDIC             ;
+; Family name                                                                ; Cyclone II                      ; Cyclone IV GX      ;
+; Use smart compilation                                                      ; Off                             ; Off                ;
+; Enable parallel Assembler and TimeQuest Timing Analyzer during compilation ; On                              ; On                 ;
+; Enable compact report table                                                ; Off                             ; Off                ;
+; Restructure Multiplexers                                                   ; Auto                            ; Auto               ;
+; Create Debugging Nodes for IP Cores                                        ; Off                             ; Off                ;
+; Preserve fewer node names                                                  ; On                              ; On                 ;
+; Disable OpenCore Plus hardware evaluation                                  ; Off                             ; Off                ;
+; Verilog Version                                                            ; Verilog_2001                    ; Verilog_2001       ;
+; VHDL Version                                                               ; VHDL_1993                       ; VHDL_1993          ;
+; State Machine Processing                                                   ; Auto                            ; Auto               ;
+; Safe State Machine                                                         ; Off                             ; Off                ;
+; Extract Verilog State Machines                                             ; On                              ; On                 ;
+; Extract VHDL State Machines                                                ; On                              ; On                 ;
+; Ignore Verilog initial constructs                                          ; Off                             ; Off                ;
+; Iteration limit for constant Verilog loops                                 ; 5000                            ; 5000               ;
+; Iteration limit for non-constant Verilog loops                             ; 250                             ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                                    ; On                              ; On                 ;
+; Infer RAMs from Raw Logic                                                  ; On                              ; On                 ;
+; Parallel Synthesis                                                         ; On                              ; On                 ;
+; DSP Block Balancing                                                        ; Auto                            ; Auto               ;
+; NOT Gate Push-Back                                                         ; On                              ; On                 ;
+; Power-Up Don't Care                                                        ; On                              ; On                 ;
+; Remove Redundant Logic Cells                                               ; Off                             ; Off                ;
+; Remove Duplicate Registers                                                 ; On                              ; On                 ;
+; Ignore CARRY Buffers                                                       ; Off                             ; Off                ;
+; Ignore CASCADE Buffers                                                     ; Off                             ; Off                ;
+; Ignore GLOBAL Buffers                                                      ; Off                             ; Off                ;
+; Ignore ROW GLOBAL Buffers                                                  ; Off                             ; Off                ;
+; Ignore LCELL Buffers                                                       ; Off                             ; Off                ;
+; Ignore SOFT Buffers                                                        ; On                              ; On                 ;
+; Limit AHDL Integers to 32 Bits                                             ; Off                             ; Off                ;
+; Optimization Technique                                                     ; Balanced                        ; Balanced           ;
+; Carry Chain Length                                                         ; 70                              ; 70                 ;
+; Auto Carry Chains                                                          ; On                              ; On                 ;
+; Auto Open-Drain Pins                                                       ; On                              ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                                      ; Off                             ; Off                ;
+; Auto ROM Replacement                                                       ; On                              ; On                 ;
+; Auto RAM Replacement                                                       ; On                              ; On                 ;
+; Auto Shift Register Replacement                                            ; Auto                            ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                            ; Auto                            ; Auto               ;
+; Auto Clock Enable Replacement                                              ; On                              ; On                 ;
+; Strict RAM Replacement                                                     ; Off                             ; Off                ;
+; Allow Synchronous Control Signals                                          ; On                              ; On                 ;
+; Force Use of Synchronous Clear Signals                                     ; Off                             ; Off                ;
+; Auto RAM to Logic Cell Conversion                                          ; Off                             ; Off                ;
+; Auto Resource Sharing                                                      ; Off                             ; Off                ;
+; Allow Any RAM Size For Recognition                                         ; Off                             ; Off                ;
+; Allow Any ROM Size For Recognition                                         ; Off                             ; Off                ;
+; Allow Any Shift Register Size For Recognition                              ; Off                             ; Off                ;
+; Use LogicLock Constraints during Resource Balancing                        ; On                              ; On                 ;
+; Ignore translate_off and synthesis_off directives                          ; Off                             ; Off                ;
+; Timing-Driven Synthesis                                                    ; Off                             ; Off                ;
+; Report Parameter Settings                                                  ; On                              ; On                 ;
+; Report Source Assignments                                                  ; On                              ; On                 ;
+; Report Connectivity Checks                                                 ; On                              ; On                 ;
+; Ignore Maximum Fan-Out Assignments                                         ; Off                             ; Off                ;
+; Synchronization Register Chain Length                                      ; 2                               ; 2                  ;
+; PowerPlay Power Optimization                                               ; Normal compilation              ; Normal compilation ;
+; HDL message level                                                          ; Level2                          ; Level2             ;
+; Suppress Register Optimization Related Messages                            ; Off                             ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report                   ; 5000                            ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report                         ; 5000                            ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report                  ; 100                             ; 100                ;
+; Clock MUX Protection                                                       ; On                              ; On                 ;
+; Auto Gated Clock Conversion                                                ; Off                             ; Off                ;
+; Block Design Naming                                                        ; Auto                            ; Auto               ;
+; SDC constraint protection                                                  ; Off                             ; Off                ;
+; Synthesis Effort                                                           ; Auto                            ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal               ; On                              ; On                 ;
+; Pre-Mapping Resynthesis Optimization                                       ; Off                             ; Off                ;
+; Analysis & Synthesis Message Level                                         ; Medium                          ; Medium             ;
+; Disable Register Merging Across Hierarchies                                ; Auto                            ; Auto               ;
+; Resource Aware Inference For Block RAM                                     ; On                              ; On                 ;
+; Synthesis Seed                                                             ; 1                               ; 1                  ;
++----------------------------------------------------------------------------+---------------------------------+--------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 12     ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                                                  ;
++-------------------------------------+-----------------+------------------------------------+--------------------------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path    ; Used in Netlist ; File Type                          ; File Name with Absolute Path                                                                     ; Library ;
++-------------------------------------+-----------------+------------------------------------+--------------------------------------------------------------------------------------------------+---------+
+; OutputLogic.bdf                     ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/OutputLogic.bdf                     ;         ;
+; TriShift.bdf                        ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/TriShift.bdf                        ;         ;
+; TriRom.bdf                          ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/TriRom.bdf                          ;         ;
+; State_decode.bdf                    ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/State_decode.bdf                    ;         ;
+; Sel_AU_TriAU.bdf                    ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/Sel_AU_TriAU.bdf                    ;         ;
+; R5.bdf                              ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/R5.bdf                              ;         ;
+; R4.bdf                              ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/R4.bdf                              ;         ;
+; R3.bdf                              ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/R3.bdf                              ;         ;
+; R2.bdf                              ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/R2.bdf                              ;         ;
+; R1.bdf                              ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/R1.bdf                              ;         ;
+; En_Set_RST_Cnt.bdf                  ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/En_Set_RST_Cnt.bdf                  ;         ;
+; Control_pipeline.bdf                ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/Control_pipeline.bdf                ;         ;
+; addsub16_pipe2.bdf                  ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/addsub16_pipe2.bdf                  ;         ;
+; Check13.bdf                         ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/Check13.bdf                         ;         ;
+; Check6.bdf                          ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/Check6.bdf                          ;         ;
+; ROM_LUT.sv                          ; yes             ; User SystemVerilog HDL File        ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/ROM_LUT.sv                          ;         ;
+; fa1.bdf                             ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/fa1.bdf                             ;         ;
+; K_const.bdf                         ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/K_const.bdf                         ;         ;
+; mux2_1.bdf                          ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/mux2_1.bdf                          ;         ;
+; Mux21.bdf                           ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/Mux21.bdf                           ;         ;
+; Next_State.bdf                      ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/Next_State.bdf                      ;         ;
+; Register_16bit.bdf                  ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/Register_16bit.bdf                  ;         ;
+; shift16_1.bdf                       ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/shift16_1.bdf                       ;         ;
+; shift16_2.bdf                       ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/shift16_2.bdf                       ;         ;
+; shift16_4.bdf                       ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/shift16_4.bdf                       ;         ;
+; shift16_8.bdf                       ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/shift16_8.bdf                       ;         ;
+; shifter16.bdf                       ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/shifter16.bdf                       ;         ;
+; State_reg.bdf                       ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/State_reg.bdf                       ;         ;
+; Up_couter.bdf                       ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/Up_couter.bdf                       ;         ;
+; Up_couter_7.bdf                     ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/Up_couter_7.bdf                     ;         ;
+; Zero_const.bdf                      ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/Zero_const.bdf                      ;         ;
+; Datapath_pipeline_1.bdf             ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/Datapath_pipeline_1.bdf             ;         ;
+; Datapath_pipeline_2.bdf             ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/Datapath_pipeline_2.bdf             ;         ;
+; CORDIC_pipeline_AU_Datapath.bdf     ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/CORDIC_pipeline_AU_Datapath.bdf     ;         ;
+; DE2_Display_Common.sv               ; yes             ; User SystemVerilog HDL File        ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/DE2_Display_Common.sv               ;         ;
+; DE2_HexDisplay_2Stage.sv            ; yes             ; User SystemVerilog HDL File        ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/DE2_HexDisplay_2Stage.sv            ;         ;
+; DE2_CORDIC_pipeline_AU_Datapath.bdf ; yes             ; User Block Diagram/Schematic File  ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/DE2_CORDIC_pipeline_AU_Datapath.bdf ;         ;
+; lpm_mult.tdf                        ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/lpm_mult.tdf                       ;         ;
+; aglobal130.inc                      ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/aglobal130.inc                     ;         ;
+; lpm_add_sub.inc                     ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/lpm_add_sub.inc                    ;         ;
+; multcore.inc                        ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/multcore.inc                       ;         ;
+; bypassff.inc                        ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/bypassff.inc                       ;         ;
+; altshift.inc                        ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/altshift.inc                       ;         ;
+; multcore.tdf                        ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/multcore.tdf                       ;         ;
+; csa_add.inc                         ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/csa_add.inc                        ;         ;
+; mpar_add.inc                        ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/mpar_add.inc                       ;         ;
+; muleabz.inc                         ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/muleabz.inc                        ;         ;
+; mul_lfrg.inc                        ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/mul_lfrg.inc                       ;         ;
+; mul_boothc.inc                      ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/mul_boothc.inc                     ;         ;
+; alt_ded_mult.inc                    ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/alt_ded_mult.inc                   ;         ;
+; alt_ded_mult_y.inc                  ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/alt_ded_mult_y.inc                 ;         ;
+; dffpipe.inc                         ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/dffpipe.inc                        ;         ;
+; mpar_add.tdf                        ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/mpar_add.tdf                       ;         ;
+; lpm_add_sub.tdf                     ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/lpm_add_sub.tdf                    ;         ;
+; addcore.inc                         ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/addcore.inc                        ;         ;
+; look_add.inc                        ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/look_add.inc                       ;         ;
+; alt_stratix_add_sub.inc             ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/alt_stratix_add_sub.inc            ;         ;
+; db/add_sub_9ch.tdf                  ; yes             ; Auto-Generated Megafunction        ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/db/add_sub_9ch.tdf                  ;         ;
+; db/add_sub_4ch.tdf                  ; yes             ; Auto-Generated Megafunction        ; D:/PROJECT/Quartus/CE118_DoAn/CE118_DoAn/HoN/CORDIC_pipeline/db/add_sub_4ch.tdf                  ;         ;
+; altshift.tdf                        ; yes             ; Megafunction                       ; c:/software/quatus/quatus_exe/quartus/libraries/megafunctions/altshift.tdf                       ;         ;
++-------------------------------------+-----------------+------------------------------------+--------------------------------------------------------------------------------------------------+---------+
+
+
++------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary          ;
++---------------------------------------------+--------+
+; Resource                                    ; Usage  ;
++---------------------------------------------+--------+
+; Estimated Total logic elements              ; 965    ;
+;                                             ;        ;
+; Total combinational functions               ; 901    ;
+; Logic element usage by number of LUT inputs ;        ;
+;     -- 4 input functions                    ; 599    ;
+;     -- 3 input functions                    ; 206    ;
+;     -- <=2 input functions                  ; 96     ;
+;                                             ;        ;
+; Logic elements by mode                      ;        ;
+;     -- normal mode                          ; 845    ;
+;     -- arithmetic mode                      ; 56     ;
+;                                             ;        ;
+; Total registers                             ; 228    ;
+;     -- Dedicated logic registers            ; 228    ;
+;     -- I/O registers                        ; 0      ;
+;                                             ;        ;
+; I/O pins                                    ; 77     ;
+; Embedded Multiplier 9-bit elements          ; 0      ;
+; Maximum fan-out node                        ; KEY[3] ;
+; Maximum fan-out                             ; 228    ;
+; Total fan-out                               ; 3878   ;
+; Average fan-out                             ; 3.22   ;
++---------------------------------------------+--------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                                                                                                                                                                ;
++------------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------+
+; Compilation Hierarchy Node                           ; LC Combinationals ; LC Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                                                                                                                                              ; Library Name ;
++------------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------+
+; |DE2_CORDIC_pipeline_AU_Datapath                     ; 901 (0)           ; 228 (0)      ; 0           ; 0            ; 0       ; 0         ; 77   ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath                                                                                                                                                                                 ; work         ;
+;    |CORDIC_pipeline_AU_Datapath:inst_core|           ; 537 (0)           ; 228 (0)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core                                                                                                                                           ; work         ;
+;       |Check6:inst2|                                 ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Check6:inst2                                                                                                                              ; work         ;
+;       |Control_pipeline:inst18|                      ; 33 (0)            ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18                                                                                                                   ; work         ;
+;          |Next_State:inst2|                          ; 13 (13)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|Next_State:inst2                                                                                                  ; work         ;
+;          |OutputLogic:inst3|                         ; 10 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3                                                                                                 ; work         ;
+;             |R1:R1_inst|                             ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R1:R1_inst                                                                                      ; work         ;
+;             |R2:R2_inst|                             ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R2:R2_inst                                                                                      ; work         ;
+;             |R3:R3_inst|                             ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R3:R3_inst                                                                                      ; work         ;
+;             |R4:R4_inst|                             ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R4:R4_inst                                                                                      ; work         ;
+;             |R5:R5_inst|                             ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R5:R5_inst                                                                                      ; work         ;
+;             |Sel_AU_TriAU:Sel_AU_TriAU_inst|         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|Sel_AU_TriAU:Sel_AU_TriAU_inst                                                                  ; work         ;
+;          |State_decode:inst1|                        ; 10 (10)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|State_decode:inst1                                                                                                ; work         ;
+;          |State_reg:inst|                            ; 0 (0)             ; 4 (4)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|State_reg:inst                                                                                                    ; work         ;
+;       |Control_pipeline:inst|                        ; 31 (0)            ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst                                                                                                                     ; work         ;
+;          |Next_State:inst2|                          ; 10 (10)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|Next_State:inst2                                                                                                    ; work         ;
+;          |OutputLogic:inst3|                         ; 7 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3                                                                                                   ; work         ;
+;             |R1:R1_inst|                             ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|R1:R1_inst                                                                                        ; work         ;
+;             |R2:R2_inst|                             ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|R2:R2_inst                                                                                        ; work         ;
+;             |R3:R3_inst|                             ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|R3:R3_inst                                                                                        ; work         ;
+;             |Sel_AU_TriAU:Sel_AU_TriAU_inst|         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|Sel_AU_TriAU:Sel_AU_TriAU_inst                                                                    ; work         ;
+;             |TriShift:TriShift_inst|                 ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|OutputLogic:inst3|TriShift:TriShift_inst                                                                            ; work         ;
+;          |State_decode:inst1|                        ; 14 (14)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|State_decode:inst1                                                                                                  ; work         ;
+;          |State_reg:inst|                            ; 0 (0)             ; 4 (4)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst|State_reg:inst                                                                                                      ; work         ;
+;       |Datapath_pipeline_1:inst20|                   ; 235 (138)         ; 110 (0)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20                                                                                                                ; work         ;
+;          |Register_16bit:inst2|                      ; 0 (0)             ; 16 (16)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2                                                                                           ; work         ;
+;          |Register_16bit:inst3|                      ; 0 (0)             ; 16 (16)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst3                                                                                           ; work         ;
+;          |Register_16bit:inst4|                      ; 15 (0)            ; 16 (16)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4                                                                                           ; work         ;
+;             |Mux21:inst18|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst18                                                                              ; work         ;
+;             |Mux21:inst19|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst19                                                                              ; work         ;
+;             |Mux21:inst20|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst20                                                                              ; work         ;
+;             |Mux21:inst21|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst21                                                                              ; work         ;
+;             |Mux21:inst22|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst22                                                                              ; work         ;
+;             |Mux21:inst23|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst23                                                                              ; work         ;
+;             |Mux21:inst24|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst24                                                                              ; work         ;
+;             |Mux21:inst25|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst25                                                                              ; work         ;
+;             |Mux21:inst26|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst26                                                                              ; work         ;
+;             |Mux21:inst27|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst27                                                                              ; work         ;
+;             |Mux21:inst28|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst28                                                                              ; work         ;
+;             |Mux21:inst29|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst29                                                                              ; work         ;
+;             |Mux21:inst30|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst30                                                                              ; work         ;
+;             |Mux21:inst31|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst31                                                                              ; work         ;
+;             |Mux21:inst|                             ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst                                                                                ; work         ;
+;          |Register_16bit:inst5|                      ; 0 (0)             ; 16 (16)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5                                                                                           ; work         ;
+;          |Register_16bit:inst6|                      ; 0 (0)             ; 16 (16)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst6                                                                                           ; work         ;
+;          |Up_couter:inst12|                          ; 5 (4)             ; 4 (4)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Up_couter:inst12                                                                                               ; work         ;
+;             |fa1:inst3|                              ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Up_couter:inst12|fa1:inst3                                                                                     ; work         ;
+;          |addsub16_pipe2:inst15|                     ; 36 (4)            ; 26 (26)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15                                                                                          ; work         ;
+;             |fa1:u_a0|                               ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a0                                                                                 ; work         ;
+;             |fa1:u_a1|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a1                                                                                 ; work         ;
+;             |fa1:u_a2|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a2                                                                                 ; work         ;
+;             |fa1:u_a3|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a3                                                                                 ; work         ;
+;             |fa1:u_a4|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a4                                                                                 ; work         ;
+;             |fa1:u_a5|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a5                                                                                 ; work         ;
+;             |fa1:u_a6|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a6                                                                                 ; work         ;
+;             |fa1:u_a7|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_a7                                                                                 ; work         ;
+;             |fa1:u_b0|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b0                                                                                 ; work         ;
+;             |fa1:u_b1|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b1                                                                                 ; work         ;
+;             |fa1:u_b2|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b2                                                                                 ; work         ;
+;             |fa1:u_b3|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b3                                                                                 ; work         ;
+;             |fa1:u_b4|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b4                                                                                 ; work         ;
+;             |fa1:u_b5|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b5                                                                                 ; work         ;
+;             |fa1:u_b6|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b6                                                                                 ; work         ;
+;             |fa1:u_b7|                               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|fa1:u_b7                                                                                 ; work         ;
+;          |rom16_16_verilog:inst155|                  ; 13 (13)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|rom16_16_verilog:inst155                                                                                       ; work         ;
+;          |shifter16:inst16|                          ; 28 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16                                                                                               ; work         ;
+;             |shift16_1:u_s3|                         ; 1 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3                                                                                ; work         ;
+;                |mux2_1:u_m10|                        ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m10                                                                   ; work         ;
+;             |shift16_2:u_s2|                         ; 16 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2                                                                                ; work         ;
+;                |mux2_1:u_m10|                        ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m10                                                                   ; work         ;
+;                |mux2_1:u_m1|                         ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m1                                                                    ; work         ;
+;                |mux2_1:u_m5|                         ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m5                                                                    ; work         ;
+;                |mux2_1:u_m6|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m6                                                                    ; work         ;
+;                |mux2_1:u_m7|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m7                                                                    ; work         ;
+;                |mux2_1:u_m8|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m8                                                                    ; work         ;
+;                |mux2_1:u_m9|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m9                                                                    ; work         ;
+;             |shift16_4:u_s1|                         ; 11 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1                                                                                ; work         ;
+;                |mux2_1:u_m2|                         ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m2                                                                    ; work         ;
+;                |mux2_1:u_m3|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m3                                                                    ; work         ;
+;                |mux2_1:u_m4|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m4                                                                    ; work         ;
+;                |mux2_1:u_m5|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m5                                                                    ; work         ;
+;                |mux2_1:u_m6|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m6                                                                    ; work         ;
+;       |Datapath_pipeline_2:inst19|                   ; 237 (111)         ; 110 (0)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19                                                                                                                ; work         ;
+;          |Register_16bit:inst2|                      ; 0 (0)             ; 16 (16)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2                                                                                           ; work         ;
+;          |Register_16bit:inst3|                      ; 16 (0)            ; 16 (16)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3                                                                                           ; work         ;
+;             |Mux21:inst18|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst18                                                                              ; work         ;
+;             |Mux21:inst19|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst19                                                                              ; work         ;
+;             |Mux21:inst20|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst20                                                                              ; work         ;
+;             |Mux21:inst21|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst21                                                                              ; work         ;
+;             |Mux21:inst22|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst22                                                                              ; work         ;
+;             |Mux21:inst23|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst23                                                                              ; work         ;
+;             |Mux21:inst24|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst24                                                                              ; work         ;
+;             |Mux21:inst25|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst25                                                                              ; work         ;
+;             |Mux21:inst26|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst26                                                                              ; work         ;
+;             |Mux21:inst27|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst27                                                                              ; work         ;
+;             |Mux21:inst28|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst28                                                                              ; work         ;
+;             |Mux21:inst29|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst29                                                                              ; work         ;
+;             |Mux21:inst30|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst30                                                                              ; work         ;
+;             |Mux21:inst31|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst31                                                                              ; work         ;
+;             |Mux21:inst32|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst32                                                                              ; work         ;
+;             |Mux21:inst|                             ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|Mux21:inst                                                                                ; work         ;
+;          |Register_16bit:inst4|                      ; 16 (0)            ; 16 (16)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4                                                                                           ; work         ;
+;             |Mux21:inst18|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst18                                                                              ; work         ;
+;             |Mux21:inst19|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst19                                                                              ; work         ;
+;             |Mux21:inst20|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst20                                                                              ; work         ;
+;             |Mux21:inst21|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst21                                                                              ; work         ;
+;             |Mux21:inst22|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst22                                                                              ; work         ;
+;             |Mux21:inst23|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst23                                                                              ; work         ;
+;             |Mux21:inst24|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst24                                                                              ; work         ;
+;             |Mux21:inst25|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst25                                                                              ; work         ;
+;             |Mux21:inst26|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst26                                                                              ; work         ;
+;             |Mux21:inst27|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst27                                                                              ; work         ;
+;             |Mux21:inst28|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst28                                                                              ; work         ;
+;             |Mux21:inst29|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst29                                                                              ; work         ;
+;             |Mux21:inst30|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst30                                                                              ; work         ;
+;             |Mux21:inst31|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst31                                                                              ; work         ;
+;             |Mux21:inst32|                           ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst32                                                                              ; work         ;
+;             |Mux21:inst|                             ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst                                                                                ; work         ;
+;          |Register_16bit:inst5|                      ; 0 (0)             ; 16 (16)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst5                                                                                           ; work         ;
+;          |Register_16bit:inst6|                      ; 0 (0)             ; 16 (16)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst6                                                                                           ; work         ;
+;          |Up_couter_7:inst12|                        ; 5 (4)             ; 4 (4)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Up_couter_7:inst12                                                                                             ; work         ;
+;             |fa1:inst3|                              ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Up_couter_7:inst12|fa1:inst3                                                                                   ; work         ;
+;          |addsub16_pipe2:inst15|                     ; 33 (1)            ; 26 (26)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15                                                                                          ; work         ;
+;             |fa1:u_a0|                               ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a0                                                                                 ; work         ;
+;             |fa1:u_a1|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a1                                                                                 ; work         ;
+;             |fa1:u_a2|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a2                                                                                 ; work         ;
+;             |fa1:u_a3|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a3                                                                                 ; work         ;
+;             |fa1:u_a4|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a4                                                                                 ; work         ;
+;             |fa1:u_a5|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a5                                                                                 ; work         ;
+;             |fa1:u_a6|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a6                                                                                 ; work         ;
+;             |fa1:u_a7|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a7                                                                                 ; work         ;
+;             |fa1:u_b0|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b0                                                                                 ; work         ;
+;             |fa1:u_b1|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b1                                                                                 ; work         ;
+;             |fa1:u_b2|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b2                                                                                 ; work         ;
+;             |fa1:u_b3|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b3                                                                                 ; work         ;
+;             |fa1:u_b4|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b4                                                                                 ; work         ;
+;             |fa1:u_b5|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b5                                                                                 ; work         ;
+;             |fa1:u_b6|                               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b6                                                                                 ; work         ;
+;             |fa1:u_b7|                               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_b7                                                                                 ; work         ;
+;          |rom16_16_verilog:inst155|                  ; 11 (11)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|rom16_16_verilog:inst155                                                                                       ; work         ;
+;          |shifter16:inst16|                          ; 45 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16                                                                                               ; work         ;
+;             |shift16_1:u_s3|                         ; 3 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3                                                                                ; work         ;
+;                |mux2_1:u_m0|                         ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m0                                                                    ; work         ;
+;             |shift16_2:u_s2|                         ; 31 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2                                                                                ; work         ;
+;                |mux2_1:u_m10|                        ; 4 (4)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m10                                                                   ; work         ;
+;                |mux2_1:u_m11|                        ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m11                                                                   ; work         ;
+;                |mux2_1:u_m12|                        ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m12                                                                   ; work         ;
+;                |mux2_1:u_m13|                        ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m13                                                                   ; work         ;
+;                |mux2_1:u_m14|                        ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m14                                                                   ; work         ;
+;                |mux2_1:u_m1|                         ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m1                                                                    ; work         ;
+;                |mux2_1:u_m2|                         ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m2                                                                    ; work         ;
+;                |mux2_1:u_m3|                         ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m3                                                                    ; work         ;
+;                |mux2_1:u_m4|                         ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m4                                                                    ; work         ;
+;                |mux2_1:u_m5|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m5                                                                    ; work         ;
+;                |mux2_1:u_m6|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m6                                                                    ; work         ;
+;                |mux2_1:u_m7|                         ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m7                                                                    ; work         ;
+;                |mux2_1:u_m8|                         ; 4 (4)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m8                                                                    ; work         ;
+;                |mux2_1:u_m9|                         ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m9                                                                    ; work         ;
+;             |shift16_4:u_s1|                         ; 11 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1                                                                                ; work         ;
+;                |mux2_1:u_m2|                         ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m2                                                                    ; work         ;
+;                |mux2_1:u_m3|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m3                                                                    ; work         ;
+;                |mux2_1:u_m4|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m4                                                                    ; work         ;
+;                |mux2_1:u_m5|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m5                                                                    ; work         ;
+;                |mux2_1:u_m6|                         ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m6                                                                    ; work         ;
+;    |DE2_HexDisplay_2Stage:inst_disp|                 ; 364 (60)          ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp                                                                                                                                                 ; work         ;
+;       |Bin4_to_7Seg:u_1o|                            ; 10 (10)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_1o                                                                                                                               ; work         ;
+;       |Bin4_to_7Seg:u_2o|                            ; 4 (4)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_2o                                                                                                                               ; work         ;
+;       |Bin4_to_7Seg:u_s0|                            ; 7 (7)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_s0                                                                                                                               ; work         ;
+;       |Bin4_to_7Seg:u_s1|                            ; 7 (7)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_s1                                                                                                                               ; work         ;
+;       |Bin4_to_7Seg:u_s2|                            ; 7 (7)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_s2                                                                                                                               ; work         ;
+;       |Bin4_to_7Seg:u_s3|                            ; 7 (7)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_s3                                                                                                                               ; work         ;
+;       |Bin4_to_7Seg:u_s4|                            ; 4 (4)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_s4                                                                                                                               ; work         ;
+;       |FixedQ213_to_BCD20:u_bcd|                     ; 256 (169)         ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd                                                                                                                        ; work         ;
+;          |lpm_mult:Mult0|                            ; 87 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0                                                                                                         ; work         ;
+;             |multcore:mult_core|                     ; 87 (43)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core                                                                                      ; work         ;
+;                |mpar_add:padder|                     ; 44 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder                                                                      ; work         ;
+;                   |lpm_add_sub:adder[0]|             ; 14 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[0]                                                 ; work         ;
+;                      |add_sub_9ch:auto_generated|    ; 14 (14)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[0]|add_sub_9ch:auto_generated                      ; work         ;
+;                   |lpm_add_sub:adder[1]|             ; 13 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[1]                                                 ; work         ;
+;                      |add_sub_9ch:auto_generated|    ; 13 (13)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[1]|add_sub_9ch:auto_generated                      ; work         ;
+;                   |mpar_add:sub_par_add|             ; 17 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add                                                 ; work         ;
+;                      |lpm_add_sub:adder[0]|          ; 17 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add|lpm_add_sub:adder[0]                            ; work         ;
+;                         |add_sub_4ch:auto_generated| ; 17 (17)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add|lpm_add_sub:adder[0]|add_sub_4ch:auto_generated ; work         ;
+;       |Iter4_to_2Digits:u_i1|                        ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |DE2_CORDIC_pipeline_AU_Datapath|DE2_HexDisplay_2Stage:inst_disp|Iter4_to_2Digits:u_i1                                                                                                                           ; work         ;
++------------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 228   ;
+; Number of registers using Synchronous Clear  ; 0     ;
+; Number of registers using Synchronous Load   ; 0     ;
+; Number of registers using Asynchronous Clear ; 8     ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 160   ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++-----------------------------------------------------------------------------------------------------+
+; Inverted Register Statistics                                                                        ;
++-------------------------------------------------------------------------------------------+---------+
+; Inverted Register                                                                         ; Fan out ;
++-------------------------------------------------------------------------------------------+---------+
+; CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Up_couter_7:inst12|inst5 ; 26      ;
+; CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Up_couter_7:inst12|inst6 ; 43      ;
+; CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Up_couter_7:inst12|inst7 ; 49      ;
+; Total number of inverted registers = 3                                                    ;         ;
++-------------------------------------------------------------------------------------------+---------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                                                                                                                     ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                                                                                                           ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
+; 3:1                ; 15 bits   ; 30 LEs        ; 15 LEs               ; 15 LEs                 ; Yes        ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|inst4                         ;
+; 7:1                ; 3 bits    ; 12 LEs        ; 6 LEs                ; 6 LEs                  ; Yes        ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|u_qb7                        ;
+; 7:1                ; 5 bits    ; 20 LEs        ; 10 LEs               ; 10 LEs                 ; Yes        ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|u_qb0                        ;
+; 3:1                ; 16 bits   ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; Yes        ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst3|inst3                         ;
+; 3:1                ; 16 bits   ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; Yes        ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|inst3                         ;
+; 3:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m2|u4_or2 ;
+; 3:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m3|u4_or2 ;
+; 7:1                ; 8 bits    ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; No         ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[7]                                            ;
+; 9:1                ; 15 bits   ; 90 LEs        ; 30 LEs               ; 60 LEs                 ; No         ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[12]                                           ;
+; 9:1                ; 14 bits   ; 84 LEs        ; 28 LEs               ; 56 LEs                 ; No         ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[1]                                            ;
+; 9:1                ; 8 bits    ; 48 LEs        ; 16 LEs               ; 32 LEs                 ; No         ; |DE2_CORDIC_pipeline_AU_Datapath|CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[12]                                           ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for Inferred Entity Instance: DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0 ;
++------------------------------------------------+------------+------------------------------------------------------------+
+; Parameter Name                                 ; Value      ; Type                                                       ;
++------------------------------------------------+------------+------------------------------------------------------------+
+; AUTO_CARRY_CHAINS                              ; ON         ; AUTO_CARRY                                                 ;
+; IGNORE_CARRY_BUFFERS                           ; OFF        ; IGNORE_CARRY                                               ;
+; AUTO_CASCADE_CHAINS                            ; ON         ; AUTO_CASCADE                                               ;
+; IGNORE_CASCADE_BUFFERS                         ; OFF        ; IGNORE_CASCADE                                             ;
+; LPM_WIDTHA                                     ; 16         ; Untyped                                                    ;
+; LPM_WIDTHB                                     ; 14         ; Untyped                                                    ;
+; LPM_WIDTHP                                     ; 30         ; Untyped                                                    ;
+; LPM_WIDTHR                                     ; 30         ; Untyped                                                    ;
+; LPM_WIDTHS                                     ; 1          ; Untyped                                                    ;
+; LPM_REPRESENTATION                             ; UNSIGNED   ; Untyped                                                    ;
+; LPM_PIPELINE                                   ; 0          ; Untyped                                                    ;
+; LATENCY                                        ; 0          ; Untyped                                                    ;
+; INPUT_A_IS_CONSTANT                            ; NO         ; Untyped                                                    ;
+; INPUT_B_IS_CONSTANT                            ; YES        ; Untyped                                                    ;
+; USE_EAB                                        ; OFF        ; Untyped                                                    ;
+; MAXIMIZE_SPEED                                 ; 6          ; Untyped                                                    ;
+; DEVICE_FAMILY                                  ; Cyclone II ; Untyped                                                    ;
+; CARRY_CHAIN                                    ; MANUAL     ; Untyped                                                    ;
+; APEX20K_TECHNOLOGY_MAPPER                      ; LUT        ; TECH_MAPPER_APEX20K                                        ;
+; DEDICATED_MULTIPLIER_CIRCUITRY                 ; AUTO       ; Untyped                                                    ;
+; DEDICATED_MULTIPLIER_MIN_INPUT_WIDTH_FOR_AUTO  ; 0          ; Untyped                                                    ;
+; DEDICATED_MULTIPLIER_MIN_OUTPUT_WIDTH_FOR_AUTO ; 0          ; Untyped                                                    ;
+; CBXI_PARAMETER                                 ; NOTHING    ; Untyped                                                    ;
+; INPUT_A_FIXED_VALUE                            ; Bx         ; Untyped                                                    ;
+; INPUT_B_FIXED_VALUE                            ; Bx         ; Untyped                                                    ;
+; USE_AHDL_IMPLEMENTATION                        ; OFF        ; Untyped                                                    ;
++------------------------------------------------+------------+------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------------------------------------------------------+
+; lpm_mult Parameter Settings by Entity Instance                                                                  ;
++---------------------------------------+-------------------------------------------------------------------------+
+; Name                                  ; Value                                                                   ;
++---------------------------------------+-------------------------------------------------------------------------+
+; Number of entity instances            ; 1                                                                       ;
+; Entity Instance                       ; DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0 ;
+;     -- LPM_WIDTHA                     ; 16                                                                      ;
+;     -- LPM_WIDTHB                     ; 14                                                                      ;
+;     -- LPM_WIDTHP                     ; 30                                                                      ;
+;     -- LPM_REPRESENTATION             ; UNSIGNED                                                                ;
+;     -- INPUT_A_IS_CONSTANT            ; NO                                                                      ;
+;     -- INPUT_B_IS_CONSTANT            ; YES                                                                     ;
+;     -- USE_EAB                        ; OFF                                                                     ;
+;     -- DEDICATED_MULTIPLIER_CIRCUITRY ; AUTO                                                                    ;
+;     -- INPUT_A_FIXED_VALUE            ; Bx                                                                      ;
+;     -- INPUT_B_FIXED_VALUE            ; Bx                                                                      ;
++---------------------------------------+-------------------------------------------------------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:03     ;
++----------------+--------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit Analysis & Synthesis
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Mon Dec 14 14:02:59 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off CORDIC -c CORDIC
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (12021): Found 1 design units, including 1 entities, in source file outputlogic.bdf
+    Info (12023): Found entity 1: OutputLogic
+Info (12021): Found 1 design units, including 1 entities, in source file trishift.bdf
+    Info (12023): Found entity 1: TriShift
+Info (12021): Found 1 design units, including 1 entities, in source file trirom.bdf
+    Info (12023): Found entity 1: TriRom
+Info (12021): Found 1 design units, including 1 entities, in source file state_decode.bdf
+    Info (12023): Found entity 1: State_decode
+Info (12021): Found 1 design units, including 1 entities, in source file sel_au_triau.bdf
+    Info (12023): Found entity 1: Sel_AU_TriAU
+Info (12021): Found 1 design units, including 1 entities, in source file r5.bdf
+    Info (12023): Found entity 1: R5
+Info (12021): Found 1 design units, including 1 entities, in source file r4.bdf
+    Info (12023): Found entity 1: R4
+Info (12021): Found 1 design units, including 1 entities, in source file r3.bdf
+    Info (12023): Found entity 1: R3
+Info (12021): Found 1 design units, including 1 entities, in source file r2.bdf
+    Info (12023): Found entity 1: R2
+Info (12021): Found 1 design units, including 1 entities, in source file r1.bdf
+    Info (12023): Found entity 1: R1
+Info (12021): Found 1 design units, including 1 entities, in source file en_set_rst_cnt.bdf
+    Info (12023): Found entity 1: En_Set_RST_Cnt
+Info (12021): Found 1 design units, including 1 entities, in source file control_pipeline.bdf
+    Info (12023): Found entity 1: Control_pipeline
+Info (12021): Found 1 design units, including 1 entities, in source file addsub16_pipe2.bdf
+    Info (12023): Found entity 1: addsub16_pipe2
+Info (12021): Found 1 design units, including 1 entities, in source file check13.bdf
+    Info (12023): Found entity 1: Check13
+Info (12021): Found 1 design units, including 1 entities, in source file check6.bdf
+    Info (12023): Found entity 1: Check6
+Info (12021): Found 1 design units, including 1 entities, in source file cordic_pipeline_au.bdf
+    Info (12023): Found entity 1: CORDIC_pipeline_AU
+Info (12021): Found 1 design units, including 1 entities, in source file test_cordic_pipeline_au.bdf
+    Info (12023): Found entity 1: test_CORDIC_pipeline_AU
+Info (12021): Found 1 design units, including 1 entities, in source file rom_lut.sv
+    Info (12023): Found entity 1: rom16_16_verilog
+Info (12021): Found 1 design units, including 1 entities, in source file datapath_pipeline_au.bdf
+    Info (12023): Found entity 1: Datapath_pipeline_AU
+Info (12021): Found 1 design units, including 1 entities, in source file fa1.bdf
+    Info (12023): Found entity 1: fa1
+Info (12021): Found 1 design units, including 1 entities, in source file k_const.bdf
+    Info (12023): Found entity 1: K_const
+Info (12021): Found 1 design units, including 1 entities, in source file mux2_1.bdf
+    Info (12023): Found entity 1: mux2_1
+Info (12021): Found 1 design units, including 1 entities, in source file mux21.bdf
+    Info (12023): Found entity 1: Mux21
+Info (12021): Found 1 design units, including 1 entities, in source file next_state.bdf
+    Info (12023): Found entity 1: Next_State
+Info (12021): Found 1 design units, including 1 entities, in source file register_16bit.bdf
+    Info (12023): Found entity 1: Register_16bit
+Info (12021): Found 1 design units, including 1 entities, in source file shift16_1.bdf
+    Info (12023): Found entity 1: shift16_1
+Info (12021): Found 1 design units, including 1 entities, in source file shift16_2.bdf
+    Info (12023): Found entity 1: shift16_2
+Info (12021): Found 1 design units, including 1 entities, in source file shift16_4.bdf
+    Info (12023): Found entity 1: shift16_4
+Info (12021): Found 1 design units, including 1 entities, in source file shift16_8.bdf
+    Info (12023): Found entity 1: shift16_8
+Info (12021): Found 1 design units, including 1 entities, in source file shifter16.bdf
+    Info (12023): Found entity 1: shifter16
+Info (12021): Found 1 design units, including 1 entities, in source file state_reg.bdf
+    Info (12023): Found entity 1: State_reg
+Info (12021): Found 1 design units, including 1 entities, in source file up_couter.bdf
+    Info (12023): Found entity 1: Up_couter
+Info (12021): Found 1 design units, including 1 entities, in source file up_couter_7.bdf
+    Info (12023): Found entity 1: Up_couter_7
+Info (12021): Found 1 design units, including 1 entities, in source file zero_const.bdf
+    Info (12023): Found entity 1: Zero_const
+Info (12021): Found 1 design units, including 1 entities, in source file datapath_pipeline.bdf
+    Info (12023): Found entity 1: Datapath_pipeline
+Info (12021): Found 1 design units, including 1 entities, in source file datapath_pipeline_1.bdf
+    Info (12023): Found entity 1: Datapath_pipeline_1
+Info (12021): Found 1 design units, including 1 entities, in source file datapath_pipeline_2.bdf
+    Info (12023): Found entity 1: Datapath_pipeline_2
+Info (12021): Found 1 design units, including 1 entities, in source file cordic_pipeline_au_datapath.bdf
+    Info (12023): Found entity 1: CORDIC_pipeline_AU_Datapath
+Info (12021): Found 1 design units, including 1 entities, in source file test_cordic_pipeline_au_datapath.bdf
+    Info (12023): Found entity 1: test_CORDIC_pipeline_AU_Datapath
+Info (12021): Found 3 design units, including 3 entities, in source file de2_display_common.sv
+    Info (12023): Found entity 1: FixedQ213_to_BCD20
+    Info (12023): Found entity 2: Iter4_to_2Digits
+    Info (12023): Found entity 3: Bin4_to_7Seg
+Info (12021): Found 1 design units, including 1 entities, in source file de2_hexdisplay_1stage.sv
+    Info (12023): Found entity 1: DE2_HexDisplay_1Stage
+Info (12021): Found 1 design units, including 1 entities, in source file de2_hexdisplay_2stage.sv
+    Info (12023): Found entity 1: DE2_HexDisplay_2Stage
+Info (12021): Found 1 design units, including 1 entities, in source file de2_cordic_pipeline_au.bdf
+    Info (12023): Found entity 1: DE2_CORDIC_pipeline_AU
+Info (12021): Found 1 design units, including 1 entities, in source file de2_cordic_pipeline_au_datapath.bdf
+    Info (12023): Found entity 1: DE2_CORDIC_pipeline_AU_Datapath
+Info (12127): Elaborating entity "DE2_CORDIC_pipeline_AU_Datapath" for the top level hierarchy
+Info (12128): Elaborating entity "DE2_HexDisplay_2Stage" for hierarchy "DE2_HexDisplay_2Stage:inst_disp"
+Info (12128): Elaborating entity "FixedQ213_to_BCD20" for hierarchy "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd"
+Info (12128): Elaborating entity "Iter4_to_2Digits" for hierarchy "DE2_HexDisplay_2Stage:inst_disp|Iter4_to_2Digits:u_i1"
+Info (12128): Elaborating entity "Bin4_to_7Seg" for hierarchy "DE2_HexDisplay_2Stage:inst_disp|Bin4_to_7Seg:u_s4"
+Info (12128): Elaborating entity "CORDIC_pipeline_AU_Datapath" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core"
+Info (12128): Elaborating entity "Control_pipeline" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18"
+Info (12128): Elaborating entity "OutputLogic" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3"
+Info (12128): Elaborating entity "R1" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R1:R1_inst"
+Info (12128): Elaborating entity "R2" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R2:R2_inst"
+Info (12128): Elaborating entity "R3" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R3:R3_inst"
+Info (12128): Elaborating entity "R4" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R4:R4_inst"
+Info (12128): Elaborating entity "R5" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|R5:R5_inst"
+Info (12128): Elaborating entity "Sel_AU_TriAU" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|Sel_AU_TriAU:Sel_AU_TriAU_inst"
+Info (12128): Elaborating entity "TriRom" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|TriRom:TriRom_inst"
+Info (12128): Elaborating entity "TriShift" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|TriShift:TriShift_inst"
+Info (12128): Elaborating entity "En_Set_RST_Cnt" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|OutputLogic:inst3|En_Set_RST_Cnt:En_Set_RST_Cnt_inst"
+Info (12128): Elaborating entity "State_decode" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|State_decode:inst1"
+Info (12128): Elaborating entity "State_reg" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|State_reg:inst"
+Info (12128): Elaborating entity "Next_State" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Control_pipeline:inst18|Next_State:inst2"
+Info (12128): Elaborating entity "Datapath_pipeline_1" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20"
+Info (12128): Elaborating entity "Register_16bit" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2"
+Info (12128): Elaborating entity "Mux21" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst2|Mux21:inst"
+Info (12128): Elaborating entity "K_const" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|K_const:inst"
+Info (12128): Elaborating entity "shifter16" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16"
+Info (12128): Elaborating entity "shift16_1" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3"
+Info (12128): Elaborating entity "mux2_1" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m0"
+Info (12128): Elaborating entity "shift16_2" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_2:u_s2"
+Info (12128): Elaborating entity "shift16_4" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_4:u_s1"
+Info (12128): Elaborating entity "shift16_8" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|shifter16:inst16|shift16_8:u_s0"
+Info (12128): Elaborating entity "Up_couter" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Up_couter:inst12"
+Info (12128): Elaborating entity "fa1" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Up_couter:inst12|fa1:inst4"
+Info (12128): Elaborating entity "addsub16_pipe2" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15"
+Warning (275008): Primitive "DFFE" of instance "u_qcin" not used
+Info (12128): Elaborating entity "Zero_const" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Zero_const:inst1"
+Info (12128): Elaborating entity "rom16_16_verilog" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|rom16_16_verilog:inst155"
+Info (12128): Elaborating entity "Check6" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Check6:inst2"
+Info (12128): Elaborating entity "Datapath_pipeline_2" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19"
+Info (12128): Elaborating entity "Up_couter_7" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Up_couter_7:inst12"
+Info (12128): Elaborating entity "Check13" for hierarchy "CORDIC_pipeline_AU_Datapath:inst_core|Check13:inst3"
+Warning (13046): Tri-state node(s) do not directly drive top-level pin(s)
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[14]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[13]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[12]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[11]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[10]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[9]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[8]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[7]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[6]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[5]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[4]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[3]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[2]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[1]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus4[0]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[15]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[14]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[13]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[12]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[11]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[10]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[9]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[8]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[7]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[6]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[5]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[4]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[3]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[2]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[1]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Bus5[0]" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst32|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst31|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst30|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst29|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst28|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst27|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst26|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst25|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst24|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst23|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst22|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst21|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst20|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst19|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst18|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst4|Mux21:inst|inst1" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[14]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[13]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[12]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[11]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[10]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[9]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[8]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[7]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[6]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[5]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[4]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[3]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[2]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[1]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus1[0]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[14]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[13]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[12]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[11]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[10]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[9]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[8]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[7]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[6]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[5]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[4]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[3]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[2]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[1]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus4[0]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[15]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[14]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[13]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[12]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[11]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[10]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[9]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[8]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[7]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[6]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[5]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[4]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[3]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[2]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[1]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus2[0]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[15]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[14]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[13]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[12]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[11]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[10]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[9]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[8]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[7]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[6]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[5]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[4]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[3]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[2]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[1]" into a selector
+    Warning (13048): Converted tri-state node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Bus5[0]" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst32|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst31|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst30|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst29|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst28|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst27|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst26|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst25|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst24|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst23|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst22|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst21|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst20|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst19|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst18|inst1" into a selector
+    Warning (13048): Converted tri-state node feeding "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst4|Mux21:inst|inst1" into a selector
+Info (278001): Inferred 1 megafunctions from design logic
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|Mult0"
+Info (12130): Elaborated megafunction instantiation "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0"
+Info (12133): Instantiated megafunction "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0" with the following parameter:
+    Info (12134): Parameter "LPM_WIDTHA" = "16"
+    Info (12134): Parameter "LPM_WIDTHB" = "14"
+    Info (12134): Parameter "LPM_WIDTHP" = "30"
+    Info (12134): Parameter "LPM_WIDTHR" = "30"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "YES"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "6"
+Info (12131): Elaborated megafunction instantiation "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core", which is child of megafunction instantiation "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0"
+Info (12131): Elaborated megafunction instantiation "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder", which is child of megafunction instantiation "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0"
+Info (12131): Elaborated megafunction instantiation "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[1]", which is child of megafunction instantiation "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0"
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_9ch.tdf
+    Info (12023): Found entity 1: add_sub_9ch
+Info (12131): Elaborated megafunction instantiation "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add", which is child of megafunction instantiation "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0"
+Info (12131): Elaborated megafunction instantiation "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add|lpm_add_sub:adder[0]", which is child of megafunction instantiation "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0"
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_4ch.tdf
+    Info (12023): Found entity 1: add_sub_4ch
+Info (12131): Elaborated megafunction instantiation "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0|altshift:external_latency_ffs", which is child of megafunction instantiation "DE2_HexDisplay_2Stage:inst_disp|FixedQ213_to_BCD20:u_bcd|lpm_mult:Mult0"
+Warning (13046): Tri-state node(s) do not directly drive top-level pin(s)
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[15]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[15]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[15]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[15]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[8]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[8]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[8]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[8]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[7]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[7]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[7]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[7]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[6]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[6]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[6]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[6]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[5]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[5]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[5]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[5]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[4]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[4]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[4]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[4]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[3]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[3]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[3]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[3]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[2]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[2]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[2]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[2]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[1]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[1]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[1]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[1]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[0]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[0]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[0]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[0]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[9]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[9]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[9]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[9]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[10]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[10]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[10]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[10]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[11]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[11]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[11]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[11]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[12]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[12]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[12]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[12]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[13]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[13]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[13]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[13]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst17[14]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[14]" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst18[14]" to the node "DE2_HexDisplay_2Stage:inst_disp|selected_val[14]" into an OR gate
+Warning (13046): Tri-state node(s) do not directly drive top-level pin(s)
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[15]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qa7" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst23[15]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qb7" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[8]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qa0" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst10[8]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qb0" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[7]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a7|u5_or2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst10[7]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a7|u5_or2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[6]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a6|u5_or2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst10[6]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a6|u5_or2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[5]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a5|u5_or2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst10[5]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a5|u5_or2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[4]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a4|u5_or2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst10[4]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a4|u5_or2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[3]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a3|u5_or2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst10[3]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a3|u5_or2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[2]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a2|u5_or2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst10[2]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a2|u5_or2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[1]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a1|u5_or2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst10[1]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_x1" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[0]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|fa1:u_a0|u1_xor" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst10[0]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_x0" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[9]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qa1" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst10[9]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qb1" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[10]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qa2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst10[10]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qb2" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[11]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qa3" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst10[11]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qb3" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst23[14]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qb6" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[14]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qa6" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst23[13]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qb5" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[13]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qa5" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst10[12]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qb4" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst7[12]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|addsub16_pipe2:inst15|u_qa4" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|inst7[15]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|addsub16_pipe2:inst15|u_qa7" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|inst19[15]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_2:inst19|Register_16bit:inst2|inst16" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|inst19[15]" to the node "CORDIC_pipeline_AU_Datapath:inst_core|Datapath_pipeline_1:inst20|Register_16bit:inst5|inst16" into an OR gate
+Info (13000): Registers with preset signals will power-up high
+Info (13003): DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
+Warning (13024): Output pins are stuck at VCC or GND
+    Warning (13410): Pin "HEX5[5]" is stuck at VCC
+    Warning (13410): Pin "HEX5[4]" is stuck at VCC
+    Warning (13410): Pin "HEX5[3]" is stuck at VCC
+    Warning (13410): Pin "HEX5[2]" is stuck at VCC
+    Warning (13410): Pin "HEX5[1]" is stuck at VCC
+    Warning (13410): Pin "HEX5[0]" is stuck at VCC
+    Warning (13410): Pin "HEX7[6]" is stuck at VCC
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Info (21057): Implemented 1100 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 19 input pins
+    Info (21059): Implemented 58 output pins
+    Info (21061): Implemented 1023 logic cells
+Info: Quartus II 64-Bit Analysis & Synthesis was successful. 0 errors, 205 warnings
+    Info: Peak virtual memory: 4615 megabytes
+    Info: Processing ended: Mon Dec 14 14:03:04 2026
+    Info: Elapsed time: 00:00:05
+    Info: Total CPU time (on all processors): 00:00:05
+
+
