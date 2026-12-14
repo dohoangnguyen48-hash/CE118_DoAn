@@ -1,80 +1,432 @@
-|test_CORDIC
-Cos[0] <= CORDIC:inst.Cos[0]
-Cos[1] <= CORDIC:inst.Cos[1]
-Cos[2] <= CORDIC:inst.Cos[2]
-Cos[3] <= CORDIC:inst.Cos[3]
-Cos[4] <= CORDIC:inst.Cos[4]
-Cos[5] <= CORDIC:inst.Cos[5]
-Cos[6] <= CORDIC:inst.Cos[6]
-Cos[7] <= CORDIC:inst.Cos[7]
-Cos[8] <= CORDIC:inst.Cos[8]
-Cos[9] <= CORDIC:inst.Cos[9]
-Cos[10] <= CORDIC:inst.Cos[10]
-Cos[11] <= CORDIC:inst.Cos[11]
-Cos[12] <= CORDIC:inst.Cos[12]
-Cos[13] <= CORDIC:inst.Cos[13]
-Cos[14] <= CORDIC:inst.Cos[14]
-Cos[15] <= CORDIC:inst.Cos[15]
-CLK => CORDIC:inst.CLK
-Start => CORDIC:inst.Start
-Z[0] => CORDIC:inst.Z[0]
-Z[1] => CORDIC:inst.Z[1]
-Z[2] => CORDIC:inst.Z[2]
-Z[3] => CORDIC:inst.Z[3]
-Z[4] => CORDIC:inst.Z[4]
-Z[5] => CORDIC:inst.Z[5]
-Z[6] => CORDIC:inst.Z[6]
-Z[7] => CORDIC:inst.Z[7]
-Z[8] => CORDIC:inst.Z[8]
-Z[9] => CORDIC:inst.Z[9]
-Z[10] => CORDIC:inst.Z[10]
-Z[11] => CORDIC:inst.Z[11]
-Z[12] => CORDIC:inst.Z[12]
-Z[13] => CORDIC:inst.Z[13]
-Z[14] => CORDIC:inst.Z[14]
-Z[15] => CORDIC:inst.Z[15]
-i[0] <= CORDIC:inst.i[0]
-i[1] <= CORDIC:inst.i[1]
-i[2] <= CORDIC:inst.i[2]
-i[3] <= CORDIC:inst.i[3]
-Sin[0] <= CORDIC:inst.Sin[0]
-Sin[1] <= CORDIC:inst.Sin[1]
-Sin[2] <= CORDIC:inst.Sin[2]
-Sin[3] <= CORDIC:inst.Sin[3]
-Sin[4] <= CORDIC:inst.Sin[4]
-Sin[5] <= CORDIC:inst.Sin[5]
-Sin[6] <= CORDIC:inst.Sin[6]
-Sin[7] <= CORDIC:inst.Sin[7]
-Sin[8] <= CORDIC:inst.Sin[8]
-Sin[9] <= CORDIC:inst.Sin[9]
-Sin[10] <= CORDIC:inst.Sin[10]
-Sin[11] <= CORDIC:inst.Sin[11]
-Sin[12] <= CORDIC:inst.Sin[12]
-Sin[13] <= CORDIC:inst.Sin[13]
-Sin[14] <= CORDIC:inst.Sin[14]
-Sin[15] <= CORDIC:inst.Sin[15]
+|DE2_CORDIC
+HEX0[0] <= DE2_HexDisplay_1Stage:inst_disp.HEX0[0]
+HEX0[1] <= DE2_HexDisplay_1Stage:inst_disp.HEX0[1]
+HEX0[2] <= DE2_HexDisplay_1Stage:inst_disp.HEX0[2]
+HEX0[3] <= DE2_HexDisplay_1Stage:inst_disp.HEX0[3]
+HEX0[4] <= DE2_HexDisplay_1Stage:inst_disp.HEX0[4]
+HEX0[5] <= DE2_HexDisplay_1Stage:inst_disp.HEX0[5]
+HEX0[6] <= DE2_HexDisplay_1Stage:inst_disp.HEX0[6]
+KEY[3] => inst_key_not.IN0
+SW[0] => CORDIC:inst_core.Z[0]
+SW[1] => CORDIC:inst_core.Z[1]
+SW[2] => CORDIC:inst_core.Z[2]
+SW[3] => CORDIC:inst_core.Z[3]
+SW[4] => CORDIC:inst_core.Z[4]
+SW[5] => CORDIC:inst_core.Z[5]
+SW[6] => CORDIC:inst_core.Z[6]
+SW[7] => CORDIC:inst_core.Z[7]
+SW[8] => CORDIC:inst_core.Z[8]
+SW[9] => CORDIC:inst_core.Z[9]
+SW[10] => CORDIC:inst_core.Z[10]
+SW[11] => CORDIC:inst_core.Z[11]
+SW[12] => CORDIC:inst_core.Z[12]
+SW[13] => CORDIC:inst_core.Z[13]
+SW[14] => CORDIC:inst_core.Z[14]
+SW[15] => CORDIC:inst_core.Z[15]
+SW[16] => CORDIC:inst_core.Start
+SW[17] => DE2_HexDisplay_1Stage:inst_disp.Sel_SinCos
+HEX1[0] <= DE2_HexDisplay_1Stage:inst_disp.HEX1[0]
+HEX1[1] <= DE2_HexDisplay_1Stage:inst_disp.HEX1[1]
+HEX1[2] <= DE2_HexDisplay_1Stage:inst_disp.HEX1[2]
+HEX1[3] <= DE2_HexDisplay_1Stage:inst_disp.HEX1[3]
+HEX1[4] <= DE2_HexDisplay_1Stage:inst_disp.HEX1[4]
+HEX1[5] <= DE2_HexDisplay_1Stage:inst_disp.HEX1[5]
+HEX1[6] <= DE2_HexDisplay_1Stage:inst_disp.HEX1[6]
+HEX2[0] <= DE2_HexDisplay_1Stage:inst_disp.HEX2[0]
+HEX2[1] <= DE2_HexDisplay_1Stage:inst_disp.HEX2[1]
+HEX2[2] <= DE2_HexDisplay_1Stage:inst_disp.HEX2[2]
+HEX2[3] <= DE2_HexDisplay_1Stage:inst_disp.HEX2[3]
+HEX2[4] <= DE2_HexDisplay_1Stage:inst_disp.HEX2[4]
+HEX2[5] <= DE2_HexDisplay_1Stage:inst_disp.HEX2[5]
+HEX2[6] <= DE2_HexDisplay_1Stage:inst_disp.HEX2[6]
+HEX3[0] <= DE2_HexDisplay_1Stage:inst_disp.HEX3[0]
+HEX3[1] <= DE2_HexDisplay_1Stage:inst_disp.HEX3[1]
+HEX3[2] <= DE2_HexDisplay_1Stage:inst_disp.HEX3[2]
+HEX3[3] <= DE2_HexDisplay_1Stage:inst_disp.HEX3[3]
+HEX3[4] <= DE2_HexDisplay_1Stage:inst_disp.HEX3[4]
+HEX3[5] <= DE2_HexDisplay_1Stage:inst_disp.HEX3[5]
+HEX3[6] <= DE2_HexDisplay_1Stage:inst_disp.HEX3[6]
+HEX4[0] <= DE2_HexDisplay_1Stage:inst_disp.HEX4[0]
+HEX4[1] <= DE2_HexDisplay_1Stage:inst_disp.HEX4[1]
+HEX4[2] <= DE2_HexDisplay_1Stage:inst_disp.HEX4[2]
+HEX4[3] <= DE2_HexDisplay_1Stage:inst_disp.HEX4[3]
+HEX4[4] <= DE2_HexDisplay_1Stage:inst_disp.HEX4[4]
+HEX4[5] <= DE2_HexDisplay_1Stage:inst_disp.HEX4[5]
+HEX4[6] <= DE2_HexDisplay_1Stage:inst_disp.HEX4[6]
+HEX5[0] <= DE2_HexDisplay_1Stage:inst_disp.HEX5[0]
+HEX5[1] <= DE2_HexDisplay_1Stage:inst_disp.HEX5[1]
+HEX5[2] <= DE2_HexDisplay_1Stage:inst_disp.HEX5[2]
+HEX5[3] <= DE2_HexDisplay_1Stage:inst_disp.HEX5[3]
+HEX5[4] <= DE2_HexDisplay_1Stage:inst_disp.HEX5[4]
+HEX5[5] <= DE2_HexDisplay_1Stage:inst_disp.HEX5[5]
+HEX5[6] <= DE2_HexDisplay_1Stage:inst_disp.HEX5[6]
+HEX6[0] <= DE2_HexDisplay_1Stage:inst_disp.HEX6[0]
+HEX6[1] <= DE2_HexDisplay_1Stage:inst_disp.HEX6[1]
+HEX6[2] <= DE2_HexDisplay_1Stage:inst_disp.HEX6[2]
+HEX6[3] <= DE2_HexDisplay_1Stage:inst_disp.HEX6[3]
+HEX6[4] <= DE2_HexDisplay_1Stage:inst_disp.HEX6[4]
+HEX6[5] <= DE2_HexDisplay_1Stage:inst_disp.HEX6[5]
+HEX6[6] <= DE2_HexDisplay_1Stage:inst_disp.HEX6[6]
+HEX7[0] <= DE2_HexDisplay_1Stage:inst_disp.HEX7[0]
+HEX7[1] <= DE2_HexDisplay_1Stage:inst_disp.HEX7[1]
+HEX7[2] <= DE2_HexDisplay_1Stage:inst_disp.HEX7[2]
+HEX7[3] <= DE2_HexDisplay_1Stage:inst_disp.HEX7[3]
+HEX7[4] <= DE2_HexDisplay_1Stage:inst_disp.HEX7[4]
+HEX7[5] <= DE2_HexDisplay_1Stage:inst_disp.HEX7[5]
+HEX7[6] <= DE2_HexDisplay_1Stage:inst_disp.HEX7[6]
+LEDG[8] <= DE2_HexDisplay_1Stage:inst_disp.LEDG8
 
 
-|test_CORDIC|CORDIC:inst
-Cos[0] <= Datapath:inst1.Cos[0]
-Cos[1] <= Datapath:inst1.Cos[1]
-Cos[2] <= Datapath:inst1.Cos[2]
-Cos[3] <= Datapath:inst1.Cos[3]
-Cos[4] <= Datapath:inst1.Cos[4]
-Cos[5] <= Datapath:inst1.Cos[5]
-Cos[6] <= Datapath:inst1.Cos[6]
-Cos[7] <= Datapath:inst1.Cos[7]
-Cos[8] <= Datapath:inst1.Cos[8]
-Cos[9] <= Datapath:inst1.Cos[9]
-Cos[10] <= Datapath:inst1.Cos[10]
-Cos[11] <= Datapath:inst1.Cos[11]
-Cos[12] <= Datapath:inst1.Cos[12]
-Cos[13] <= Datapath:inst1.Cos[13]
-Cos[14] <= Datapath:inst1.Cos[14]
-Cos[15] <= Datapath:inst1.Cos[15]
+|DE2_CORDIC|DE2_HexDisplay_1Stage:inst_disp
+Cos[0] => selected_val.DATAA
+Cos[1] => selected_val.DATAA
+Cos[2] => selected_val.DATAA
+Cos[3] => selected_val.DATAA
+Cos[4] => selected_val.DATAA
+Cos[5] => selected_val.DATAA
+Cos[6] => selected_val.DATAA
+Cos[7] => selected_val.DATAA
+Cos[8] => selected_val.DATAA
+Cos[9] => selected_val.DATAA
+Cos[10] => selected_val.DATAA
+Cos[11] => selected_val.DATAA
+Cos[12] => selected_val.DATAA
+Cos[13] => selected_val.DATAA
+Cos[14] => selected_val.DATAA
+Cos[15] => selected_val.DATAA
+Sin[0] => selected_val.DATAB
+Sin[1] => selected_val.DATAB
+Sin[2] => selected_val.DATAB
+Sin[3] => selected_val.DATAB
+Sin[4] => selected_val.DATAB
+Sin[5] => selected_val.DATAB
+Sin[6] => selected_val.DATAB
+Sin[7] => selected_val.DATAB
+Sin[8] => selected_val.DATAB
+Sin[9] => selected_val.DATAB
+Sin[10] => selected_val.DATAB
+Sin[11] => selected_val.DATAB
+Sin[12] => selected_val.DATAB
+Sin[13] => selected_val.DATAB
+Sin[14] => selected_val.DATAB
+Sin[15] => selected_val.DATAB
+i[0] => i[0].IN1
+i[1] => i[1].IN1
+i[2] => i[2].IN1
+i[3] => i[3].IN1
+Done => HEX5.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX4.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX3.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX2.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX1.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => HEX0.OUTPUTSELECT
+Done => LEDG8.DATAIN
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+Sel_SinCos => selected_val.OUTPUTSELECT
+HEX0[0] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[1] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[2] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[3] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[4] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[5] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[6] <= HEX0.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[0] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[1] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[2] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[3] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[4] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[5] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[6] <= HEX1.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[0] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[1] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[2] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[3] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[4] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[5] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[6] <= HEX2.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[0] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[1] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[2] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[3] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[4] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[5] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX3[6] <= HEX3.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[0] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[1] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[2] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[3] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[4] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[5] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[6] <= HEX4.DB_MAX_OUTPUT_PORT_TYPE
+HEX5[0] <= <VCC>
+HEX5[1] <= <VCC>
+HEX5[2] <= <VCC>
+HEX5[3] <= <VCC>
+HEX5[4] <= <VCC>
+HEX5[5] <= <VCC>
+HEX5[6] <= HEX5.DB_MAX_OUTPUT_PORT_TYPE
+HEX6[0] <= Bin4_to_7Seg:u_io.seg
+HEX6[1] <= Bin4_to_7Seg:u_io.seg
+HEX6[2] <= Bin4_to_7Seg:u_io.seg
+HEX6[3] <= Bin4_to_7Seg:u_io.seg
+HEX6[4] <= Bin4_to_7Seg:u_io.seg
+HEX6[5] <= Bin4_to_7Seg:u_io.seg
+HEX6[6] <= Bin4_to_7Seg:u_io.seg
+HEX7[0] <= Bin4_to_7Seg:u_it.seg
+HEX7[1] <= Bin4_to_7Seg:u_it.seg
+HEX7[2] <= Bin4_to_7Seg:u_it.seg
+HEX7[3] <= Bin4_to_7Seg:u_it.seg
+HEX7[4] <= Bin4_to_7Seg:u_it.seg
+HEX7[5] <= Bin4_to_7Seg:u_it.seg
+HEX7[6] <= Bin4_to_7Seg:u_it.seg
+LEDG8 <= Done.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC|DE2_HexDisplay_1Stage:inst_disp|FixedQ213_to_BCD20:u_bcd
+val_in[0] => abs_val[0].DATAA
+val_in[0] => Add0.IN32
+val_in[1] => abs_val[1].DATAA
+val_in[1] => Add0.IN31
+val_in[2] => abs_val[2].DATAA
+val_in[2] => Add0.IN30
+val_in[3] => abs_val[3].DATAA
+val_in[3] => Add0.IN29
+val_in[4] => abs_val[4].DATAA
+val_in[4] => Add0.IN28
+val_in[5] => abs_val[5].DATAA
+val_in[5] => Add0.IN27
+val_in[6] => abs_val[6].DATAA
+val_in[6] => Add0.IN26
+val_in[7] => abs_val[7].DATAA
+val_in[7] => Add0.IN25
+val_in[8] => abs_val[8].DATAA
+val_in[8] => Add0.IN24
+val_in[9] => abs_val[9].DATAA
+val_in[9] => Add0.IN23
+val_in[10] => abs_val[10].DATAA
+val_in[10] => Add0.IN22
+val_in[11] => abs_val[11].DATAA
+val_in[11] => Add0.IN21
+val_in[12] => abs_val[12].DATAA
+val_in[12] => Add0.IN20
+val_in[13] => abs_val[13].DATAA
+val_in[13] => Add0.IN19
+val_in[14] => abs_val[14].DATAA
+val_in[14] => Add0.IN18
+val_in[15] => abs_val[15].OUTPUTSELECT
+val_in[15] => abs_val[14].OUTPUTSELECT
+val_in[15] => abs_val[13].OUTPUTSELECT
+val_in[15] => abs_val[12].OUTPUTSELECT
+val_in[15] => abs_val[11].OUTPUTSELECT
+val_in[15] => abs_val[10].OUTPUTSELECT
+val_in[15] => abs_val[9].OUTPUTSELECT
+val_in[15] => abs_val[8].OUTPUTSELECT
+val_in[15] => abs_val[7].OUTPUTSELECT
+val_in[15] => abs_val[6].OUTPUTSELECT
+val_in[15] => abs_val[5].OUTPUTSELECT
+val_in[15] => abs_val[4].OUTPUTSELECT
+val_in[15] => abs_val[3].OUTPUTSELECT
+val_in[15] => abs_val[2].OUTPUTSELECT
+val_in[15] => abs_val[1].OUTPUTSELECT
+val_in[15] => abs_val[0].OUTPUTSELECT
+val_in[15] => sign_out.DATAIN
+val_in[15] => Add0.IN17
+sign_out <= val_in[15].DB_MAX_OUTPUT_PORT_TYPE
+d4[0] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d4[1] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d4[2] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d4[3] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d3[0] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d3[1] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d3[2] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d3[3] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d2[0] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d2[1] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d2[2] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d2[3] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d1[0] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d1[1] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d1[2] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d1[3] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d0[0] <= Mult0.DB_MAX_OUTPUT_PORT_TYPE
+d0[1] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d0[2] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+d0[3] <= bcd.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC|DE2_HexDisplay_1Stage:inst_disp|Iter4_to_2Digits:u_iter
+iter[0] => LessThan0.IN8
+iter[0] => ones[0].DATAIN
+iter[1] => LessThan0.IN7
+iter[1] => Add0.IN6
+iter[1] => ones.DATAA
+iter[2] => LessThan0.IN6
+iter[2] => Add0.IN5
+iter[2] => ones.DATAA
+iter[3] => LessThan0.IN5
+iter[3] => Add0.IN4
+iter[3] => ones.DATAA
+tens[0] <= LessThan0.DB_MAX_OUTPUT_PORT_TYPE
+tens[1] <= <GND>
+tens[2] <= <GND>
+tens[3] <= <GND>
+ones[0] <= iter[0].DB_MAX_OUTPUT_PORT_TYPE
+ones[1] <= ones.DB_MAX_OUTPUT_PORT_TYPE
+ones[2] <= ones.DB_MAX_OUTPUT_PORT_TYPE
+ones[3] <= ones.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC|DE2_HexDisplay_1Stage:inst_disp|Bin4_to_7Seg:u_s4
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC|DE2_HexDisplay_1Stage:inst_disp|Bin4_to_7Seg:u_s3
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC|DE2_HexDisplay_1Stage:inst_disp|Bin4_to_7Seg:u_s2
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC|DE2_HexDisplay_1Stage:inst_disp|Bin4_to_7Seg:u_s1
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC|DE2_HexDisplay_1Stage:inst_disp|Bin4_to_7Seg:u_s0
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC|DE2_HexDisplay_1Stage:inst_disp|Bin4_to_7Seg:u_it
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC|DE2_HexDisplay_1Stage:inst_disp|Bin4_to_7Seg:u_io
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC|CORDIC:inst_core
+Done <= inst_done.DB_MAX_OUTPUT_PORT_TYPE
+State[0] <= Controller_v1:inst.Q0
+State[1] <= Controller_v1:inst.Q1
+State[2] <= Controller_v1:inst.Q2
+State[3] <= Controller_v1:inst.Q3
+Start => Controller_v1:inst.Start
 CLK => Datapath:inst1.CLK
 CLK => Controller_v1:inst.CLK
-Start => Controller_v1:inst.Start
 Z[0] => Datapath:inst1.Z[0]
 Z[1] => Datapath:inst1.Z[1]
 Z[2] => Datapath:inst1.Z[2]
@@ -91,6 +443,22 @@ Z[12] => Datapath:inst1.Z[12]
 Z[13] => Datapath:inst1.Z[13]
 Z[14] => Datapath:inst1.Z[14]
 Z[15] => Datapath:inst1.Z[15]
+Cos[0] <= Datapath:inst1.Cos[0]
+Cos[1] <= Datapath:inst1.Cos[1]
+Cos[2] <= Datapath:inst1.Cos[2]
+Cos[3] <= Datapath:inst1.Cos[3]
+Cos[4] <= Datapath:inst1.Cos[4]
+Cos[5] <= Datapath:inst1.Cos[5]
+Cos[6] <= Datapath:inst1.Cos[6]
+Cos[7] <= Datapath:inst1.Cos[7]
+Cos[8] <= Datapath:inst1.Cos[8]
+Cos[9] <= Datapath:inst1.Cos[9]
+Cos[10] <= Datapath:inst1.Cos[10]
+Cos[11] <= Datapath:inst1.Cos[11]
+Cos[12] <= Datapath:inst1.Cos[12]
+Cos[13] <= Datapath:inst1.Cos[13]
+Cos[14] <= Datapath:inst1.Cos[14]
+Cos[15] <= Datapath:inst1.Cos[15]
 i[0] <= Datapath:inst1.i[0]
 i[1] <= Datapath:inst1.i[1]
 i[2] <= Datapath:inst1.i[2]
@@ -113,7 +481,283 @@ Sin[14] <= Datapath:inst1.Sin[14]
 Sin[15] <= Datapath:inst1.Sin[15]
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1
+|DE2_CORDIC|CORDIC:inst_core|Controller_v1:inst
+LoadR1 <= OutputLogic:inst3.LoadR1
+Q3 <= State_reg:inst2.Q3
+Start => Next_State:inst1.Start
+z_MSB => Next_State:inst1.z_MSB
+Eq14 => Next_State:inst1.Eq14
+Q2 <= State_reg:inst2.Q2
+Q1 <= State_reg:inst2.Q1
+Q0 <= State_reg:inst2.Q0
+CLK => State_reg:inst2.CLK
+TriR1 <= OutputLogic:inst3.TriR1
+LoadR2 <= OutputLogic:inst3.LoadR2
+TriR2 <= OutputLogic:inst3.TriR2
+LoadR3 <= OutputLogic:inst3.LoadR3
+TriR3 <= OutputLogic:inst3.TriR3
+LoadR4 <= OutputLogic:inst3.LoadR4
+TriR4 <= OutputLogic:inst3.TriR4
+LoadR5 <= OutputLogic:inst3.LoadR5
+TriR5 <= OutputLogic:inst3.TriR5
+Sel_AU <= OutputLogic:inst3.Sel_AU
+TriAU <= OutputLogic:inst3.TriAU
+TriROM <= OutputLogic:inst3.TriROM
+TriShift <= OutputLogic:inst3.TriShift
+En_Cnt <= OutputLogic:inst3.En_Cnt
+Set_Cnt <= OutputLogic:inst3.Set_Cnt
+RST_Cnt <= OutputLogic:inst3.RST_Cnt
+TriR2_Out <= OutputLogic:inst3.TriR2_Out
+TriInZ <= OutputLogic:inst3.TriInZ
+TriZero <= OutputLogic:inst3.TriZero
+TriKconst <= OutputLogic:inst3.TriKconst
+TriX <= OutputLogic:inst3.TriX
+TriY <= OutputLogic:inst3.TriY
+
+
+|DE2_CORDIC|CORDIC:inst_core|Controller_v1:inst|OutputLogic:inst3
+LoadR1 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+S4 => inst.IN0
+S4 => inst1.IN3
+S4 => inst7.IN1
+S4 => inst8.IN2
+S4 => inst9.IN0
+S7 => inst.IN1
+S7 => inst1.IN1
+S7 => inst7.IN0
+S7 => inst9.IN3
+S1 => inst.IN2
+S1 => inst2.IN2
+S1 => inst4.IN2
+S1 => RST_Cnt.DATAIN
+S1 => TriInZ.DATAIN
+S1 => TriZero.DATAIN
+S1 => TriKconst.DATAIN
+TriR1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+S2 => inst1.IN0
+S2 => LoadR4.DATAIN
+S2 => inst11.IN1
+S11 => inst1.IN2
+S11 => TriR2_Out.DATAIN
+S11 => TriX.DATAIN
+S11 => TriY.DATAIN
+LoadR2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+S5 => inst2.IN0
+S5 => inst3.IN0
+S5 => inst6.IN1
+S5 => inst9.IN2
+S8 => inst2.IN1
+S8 => inst3.IN1
+S8 => inst6.IN0
+S8 => inst8.IN1
+S8 => inst9.IN4
+TriR2 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+S3 => inst3.IN2
+S3 => LoadR5.DATAIN
+S3 => inst11.IN0
+LoadR3 <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+S6 => inst4.IN0
+S6 => inst5.IN1
+S6 => inst8.IN0
+S6 => inst9.IN1
+S6 => inst10.IN1
+S9 => inst4.IN1
+S9 => inst5.IN0
+S9 => inst9.IN5
+S9 => inst10.IN0
+TriR3 <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+LoadR4 <= S2.DB_MAX_OUTPUT_PORT_TYPE
+TriR4 <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+LoadR5 <= S3.DB_MAX_OUTPUT_PORT_TYPE
+TriR5 <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+Sel_AU <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+TriAU <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+TriROM <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+TriShift <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+En_Cnt <= S10.DB_MAX_OUTPUT_PORT_TYPE
+S10 => En_Cnt.DATAIN
+Set_Cnt <= <GND>
+RST_Cnt <= S1.DB_MAX_OUTPUT_PORT_TYPE
+TriR2_Out <= S11.DB_MAX_OUTPUT_PORT_TYPE
+TriInZ <= S1.DB_MAX_OUTPUT_PORT_TYPE
+TriZero <= S1.DB_MAX_OUTPUT_PORT_TYPE
+TriKconst <= S1.DB_MAX_OUTPUT_PORT_TYPE
+TriX <= S11.DB_MAX_OUTPUT_PORT_TYPE
+TriY <= S11.DB_MAX_OUTPUT_PORT_TYPE
+S0 => ~NO_FANOUT~
+
+
+|DE2_CORDIC|CORDIC:inst_core|Controller_v1:inst|lpm_decode1:inst
+data[0] => lpm_decode:LPM_DECODE_component.data[0]
+data[1] => lpm_decode:LPM_DECODE_component.data[1]
+data[2] => lpm_decode:LPM_DECODE_component.data[2]
+data[3] => lpm_decode:LPM_DECODE_component.data[3]
+eq0 <= lpm_decode:LPM_DECODE_component.eq[0]
+eq1 <= lpm_decode:LPM_DECODE_component.eq[1]
+eq10 <= lpm_decode:LPM_DECODE_component.eq[10]
+eq11 <= lpm_decode:LPM_DECODE_component.eq[11]
+eq2 <= lpm_decode:LPM_DECODE_component.eq[2]
+eq3 <= lpm_decode:LPM_DECODE_component.eq[3]
+eq4 <= lpm_decode:LPM_DECODE_component.eq[4]
+eq5 <= lpm_decode:LPM_DECODE_component.eq[5]
+eq6 <= lpm_decode:LPM_DECODE_component.eq[6]
+eq7 <= lpm_decode:LPM_DECODE_component.eq[7]
+eq8 <= lpm_decode:LPM_DECODE_component.eq[8]
+eq9 <= lpm_decode:LPM_DECODE_component.eq[9]
+
+
+|DE2_CORDIC|CORDIC:inst_core|Controller_v1:inst|lpm_decode1:inst|lpm_decode:LPM_DECODE_component
+data[0] => decode_c8f:auto_generated.data[0]
+data[1] => decode_c8f:auto_generated.data[1]
+data[2] => decode_c8f:auto_generated.data[2]
+data[3] => decode_c8f:auto_generated.data[3]
+enable => ~NO_FANOUT~
+clock => ~NO_FANOUT~
+aclr => ~NO_FANOUT~
+clken => ~NO_FANOUT~
+eq[0] <= decode_c8f:auto_generated.eq[0]
+eq[1] <= decode_c8f:auto_generated.eq[1]
+eq[2] <= decode_c8f:auto_generated.eq[2]
+eq[3] <= decode_c8f:auto_generated.eq[3]
+eq[4] <= decode_c8f:auto_generated.eq[4]
+eq[5] <= decode_c8f:auto_generated.eq[5]
+eq[6] <= decode_c8f:auto_generated.eq[6]
+eq[7] <= decode_c8f:auto_generated.eq[7]
+eq[8] <= decode_c8f:auto_generated.eq[8]
+eq[9] <= decode_c8f:auto_generated.eq[9]
+eq[10] <= decode_c8f:auto_generated.eq[10]
+eq[11] <= decode_c8f:auto_generated.eq[11]
+eq[12] <= decode_c8f:auto_generated.eq[12]
+eq[13] <= decode_c8f:auto_generated.eq[13]
+eq[14] <= decode_c8f:auto_generated.eq[14]
+eq[15] <= decode_c8f:auto_generated.eq[15]
+
+
+|DE2_CORDIC|CORDIC:inst_core|Controller_v1:inst|lpm_decode1:inst|lpm_decode:LPM_DECODE_component|decode_c8f:auto_generated
+data[0] => w_anode102w[1].IN1
+data[0] => w_anode112w[1].IN0
+data[0] => w_anode122w[1].IN1
+data[0] => w_anode132w[1].IN0
+data[0] => w_anode142w[1].IN1
+data[0] => w_anode152w[1].IN0
+data[0] => w_anode162w[1].IN1
+data[0] => w_anode21w[1].IN1
+data[0] => w_anode31w[1].IN0
+data[0] => w_anode41w[1].IN1
+data[0] => w_anode4w[1].IN0
+data[0] => w_anode51w[1].IN0
+data[0] => w_anode61w[1].IN1
+data[0] => w_anode71w[1].IN0
+data[0] => w_anode81w[1].IN1
+data[0] => w_anode91w[1].IN0
+data[1] => w_anode102w[2].IN0
+data[1] => w_anode112w[2].IN1
+data[1] => w_anode122w[2].IN1
+data[1] => w_anode132w[2].IN0
+data[1] => w_anode142w[2].IN0
+data[1] => w_anode152w[2].IN1
+data[1] => w_anode162w[2].IN1
+data[1] => w_anode21w[2].IN0
+data[1] => w_anode31w[2].IN1
+data[1] => w_anode41w[2].IN1
+data[1] => w_anode4w[2].IN0
+data[1] => w_anode51w[2].IN0
+data[1] => w_anode61w[2].IN0
+data[1] => w_anode71w[2].IN1
+data[1] => w_anode81w[2].IN1
+data[1] => w_anode91w[2].IN0
+data[2] => w_anode102w[3].IN0
+data[2] => w_anode112w[3].IN0
+data[2] => w_anode122w[3].IN0
+data[2] => w_anode132w[3].IN1
+data[2] => w_anode142w[3].IN1
+data[2] => w_anode152w[3].IN1
+data[2] => w_anode162w[3].IN1
+data[2] => w_anode21w[3].IN0
+data[2] => w_anode31w[3].IN0
+data[2] => w_anode41w[3].IN0
+data[2] => w_anode4w[3].IN0
+data[2] => w_anode51w[3].IN1
+data[2] => w_anode61w[3].IN1
+data[2] => w_anode71w[3].IN1
+data[2] => w_anode81w[3].IN1
+data[2] => w_anode91w[3].IN0
+data[3] => enable_wire1.IN0
+data[3] => w_anode102w[1].IN0
+data[3] => w_anode112w[1].IN0
+data[3] => w_anode122w[1].IN0
+data[3] => w_anode132w[1].IN0
+data[3] => w_anode142w[1].IN0
+data[3] => w_anode152w[1].IN0
+data[3] => w_anode162w[1].IN0
+data[3] => w_anode91w[1].IN0
+eq[0] <= w_anode4w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[1] <= w_anode21w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[2] <= w_anode31w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[3] <= w_anode41w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[4] <= w_anode51w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[5] <= w_anode61w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[6] <= w_anode71w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[7] <= w_anode81w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[8] <= w_anode91w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[9] <= w_anode102w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[10] <= w_anode112w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[11] <= w_anode122w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[12] <= w_anode132w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[13] <= w_anode142w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[14] <= w_anode152w[3].DB_MAX_OUTPUT_PORT_TYPE
+eq[15] <= w_anode162w[3].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DE2_CORDIC|CORDIC:inst_core|Controller_v1:inst|State_reg:inst2
+Q3 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst.CLK
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+D3 => inst.DATAIN
+Q2 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+D2 => inst1.DATAIN
+Q1 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+D1 => inst2.DATAIN
+Q0 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+D0 => inst3.DATAIN
+
+
+|DE2_CORDIC|CORDIC:inst_core|Controller_v1:inst|Next_State:inst1
+Q3next <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+Q3 => inst.IN0
+Q3 => inst13.IN0
+Q3 => inst15.IN0
+Q3 => inst14.IN0
+Q2 => inst12.IN1
+Q2 => inst1.IN0
+Q2 => inst11.IN1
+Q2 => inst9.IN1
+Q2 => inst10.IN1
+Q1 => inst12.IN2
+Q1 => inst2.IN0
+Q1 => inst11.IN2
+Q1 => inst15.IN2
+Q1 => inst8.IN2
+Q1 => inst7.IN2
+Q0 => inst3.IN0
+Q0 => inst11.IN3
+Q0 => inst14.IN3
+Q0 => inst10.IN3
+Q0 => inst8.IN3
+Q0 => inst6.IN3
+Eq14 => inst17.IN0
+Eq14 => inst26.IN1
+Q2next <= inst18.DB_MAX_OUTPUT_PORT_TYPE
+Q1next <= inst21.DB_MAX_OUTPUT_PORT_TYPE
+z_MSB => inst22.IN1
+z_MSB => inst25.IN1
+Q0next <= inst23.DB_MAX_OUTPUT_PORT_TYPE
+Start => inst24.IN1
+
+
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1
 Cos[0] <= inst17[0].DB_MAX_OUTPUT_PORT_TYPE
 Cos[1] <= inst17[1].DB_MAX_OUTPUT_PORT_TYPE
 Cos[2] <= inst17[2].DB_MAX_OUTPUT_PORT_TYPE
@@ -456,7 +1100,7 @@ Z_Val[14] <= ZVal[14].DB_MAX_OUTPUT_PORT_TYPE
 Z_Val[15] <= ZVal[15].DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2
 Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
@@ -523,7 +1167,7 @@ D[14] => Mux21:inst31.I1
 D[15] => Mux21:inst32.I1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -531,7 +1175,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst18
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst18
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -539,7 +1183,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst19
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst19
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -547,7 +1191,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst20
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst20
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -555,7 +1199,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst21
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst21
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -563,7 +1207,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst22
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst22
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -571,7 +1215,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst23
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst23
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -579,7 +1223,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst24
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst24
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -587,7 +1231,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst25
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst25
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -595,7 +1239,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst26
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst26
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -603,7 +1247,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst27
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst27
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -611,7 +1255,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst28
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst28
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -619,7 +1263,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst29
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst29
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -627,7 +1271,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst30
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst30
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -635,7 +1279,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst31
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst31
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -643,7 +1287,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst2|Mux21:inst32
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst2|Mux21:inst32
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -651,7 +1295,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16
 Q[0] <= shift16_1:u_s3.Q[0]
 Q[1] <= shift16_1:u_s3.Q[1]
 Q[2] <= shift16_1:u_s3.Q[2]
@@ -690,7 +1334,7 @@ D[14] => shift16_8:u_s0.D[14]
 D[15] => shift16_8:u_s0.D[15]
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3
 Q[0] <= MUX2_1:u_m0.Y
 Q[1] <= MUX2_1:u_m1.Y
 Q[2] <= MUX2_1:u_m2.Y
@@ -757,7 +1401,7 @@ EN => MUX2_1:u_m14.Sel
 EN => MUX2_1:u_m15.Sel
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m0
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m0
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -765,7 +1409,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m1
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m1
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -773,7 +1417,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m2
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m2
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -781,7 +1425,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m3
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m3
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -789,7 +1433,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m4
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m4
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -797,7 +1441,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m5
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m5
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -805,7 +1449,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m6
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m6
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -813,7 +1457,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m7
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m7
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -821,7 +1465,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m8
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m8
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -829,7 +1473,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m9
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m9
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -837,7 +1481,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m10
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m10
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -845,7 +1489,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m11
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m11
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -853,7 +1497,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m12
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m12
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -861,7 +1505,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m13
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m13
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -869,7 +1513,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m14
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m14
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -877,7 +1521,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m15
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_1:u_s3|mux2_1:u_m15
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -885,7 +1529,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2
 Q[0] <= MUX2_1:u_m0.Y
 Q[1] <= MUX2_1:u_m1.Y
 Q[2] <= MUX2_1:u_m2.Y
@@ -952,7 +1596,7 @@ EN => MUX2_1:u_m14.Sel
 EN => MUX2_1:u_m15.Sel
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m0
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m0
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -960,7 +1604,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m1
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m1
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -968,7 +1612,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m2
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m2
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -976,7 +1620,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m3
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m3
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -984,7 +1628,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m4
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m4
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -992,7 +1636,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m5
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m5
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1000,7 +1644,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m6
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m6
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1008,7 +1652,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m7
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m7
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1016,7 +1660,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m8
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m8
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1024,7 +1668,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m9
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m9
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1032,7 +1676,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m10
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m10
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1040,7 +1684,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m11
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m11
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1048,7 +1692,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m12
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m12
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1056,7 +1700,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m13
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m13
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1064,7 +1708,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m14
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m14
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1072,7 +1716,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m15
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_2:u_s2|mux2_1:u_m15
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1080,7 +1724,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1
 Q[0] <= MUX2_1:u_m0.Y
 Q[1] <= MUX2_1:u_m1.Y
 Q[2] <= MUX2_1:u_m2.Y
@@ -1147,7 +1791,7 @@ EN => MUX2_1:u_m14.Sel
 EN => MUX2_1:u_m15.Sel
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m0
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m0
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1155,7 +1799,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m1
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m1
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1163,7 +1807,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m2
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m2
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1171,7 +1815,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m3
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m3
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1179,7 +1823,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m4
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m4
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1187,7 +1831,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m5
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m5
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1195,7 +1839,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m6
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m6
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1203,7 +1847,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m7
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m7
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1211,7 +1855,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m8
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m8
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1219,7 +1863,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m9
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m9
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1227,7 +1871,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m10
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m10
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1235,7 +1879,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m11
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m11
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1243,7 +1887,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m12
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m12
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1251,7 +1895,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m13
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m13
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1259,7 +1903,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m14
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m14
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1267,7 +1911,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m15
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_4:u_s1|mux2_1:u_m15
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1275,7 +1919,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0
 Q[0] <= MUX2_1:u_m0.Y
 Q[1] <= MUX2_1:u_m1.Y
 Q[2] <= MUX2_1:u_m2.Y
@@ -1342,7 +1986,7 @@ EN => MUX2_1:u_m14.Sel
 EN => MUX2_1:u_m15.Sel
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m0
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m0
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1350,7 +1994,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m1
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m1
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1358,7 +2002,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m2
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m2
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1366,7 +2010,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m3
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m3
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1374,7 +2018,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m4
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m4
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1382,7 +2026,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m5
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m5
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1390,7 +2034,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m6
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m6
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1398,7 +2042,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m7
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m7
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1406,7 +2050,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m8
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m8
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1414,7 +2058,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m9
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m9
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1422,7 +2066,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m10
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m10
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1430,7 +2074,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m11
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m11
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1438,7 +2082,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m12
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m12
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1446,7 +2090,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m13
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m13
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1454,7 +2098,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m14
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m14
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1462,7 +2106,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m15
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|shifter16:inst16|shift16_8:u_s0|mux2_1:u_m15
 Y <= u4_or2.DB_MAX_OUTPUT_PORT_TYPE
 D0 => u2_and2.IN0
 Sel => u1_not.IN0
@@ -1470,7 +2114,7 @@ Sel => u3_and2.IN1
 D1 => u3_and2.IN0
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Up_couter:inst12
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Up_couter:inst12
 CarryOut <= inst11.DB_MAX_OUTPUT_PORT_TYPE
 Set => inst11.IN0
 Set => inst9.IN0
@@ -1486,7 +2130,7 @@ CLK => inst7.CLK
 CLK => inst8.CLK
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Up_couter:inst12|fa1:inst4
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Up_couter:inst12|fa1:inst4
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1497,7 +2141,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Up_couter:inst12|fa1:inst3
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Up_couter:inst12|fa1:inst3
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1508,7 +2152,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Up_couter:inst12|fa1:inst2
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Up_couter:inst12|fa1:inst2
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1519,7 +2163,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Up_couter:inst12|fa1:inst
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Up_couter:inst12|fa1:inst
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1530,7 +2174,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14
 Cout <= FA1:u_fa15.Cout
 A[0] => FA1:u_fa0.A
 A[1] => FA1:u_fa1.A
@@ -1599,7 +2243,7 @@ Y[14] <= FA1:u_fa14.S
 Y[15] <= FA1:u_fa15.S
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa15
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa15
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1610,7 +2254,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa14
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa14
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1621,7 +2265,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa13
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa13
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1632,7 +2276,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa12
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa12
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1643,7 +2287,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa11
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa11
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1654,7 +2298,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa10
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa10
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1665,7 +2309,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa9
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa9
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1676,7 +2320,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa8
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa8
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1687,7 +2331,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa7
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa7
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1698,7 +2342,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa6
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa6
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1709,7 +2353,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa5
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa5
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1720,7 +2364,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa4
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa4
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1731,7 +2375,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa3
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa3
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1742,7 +2386,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa2
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa2
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1753,7 +2397,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa1
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa1
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1764,7 +2408,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|addsub16:inst14|fa1:u_fa0
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|addsub16:inst14|fa1:u_fa0
 S <= u2_xor.DB_MAX_OUTPUT_PORT_TYPE
 A => u1_xor.IN0
 A => u3_and2.IN0
@@ -1775,7 +2419,7 @@ Cin => u4_and2.IN1
 Cout <= u5_or2.DB_MAX_OUTPUT_PORT_TYPE
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5
 Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
@@ -1842,7 +2486,7 @@ D[14] => Mux21:inst31.I1
 D[15] => Mux21:inst32.I1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1850,7 +2494,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst18
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst18
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1858,7 +2502,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst19
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst19
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1866,7 +2510,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst20
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst20
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1874,7 +2518,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst21
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst21
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1882,7 +2526,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst22
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst22
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1890,7 +2534,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst23
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst23
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1898,7 +2542,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst24
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst24
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1906,7 +2550,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst25
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst25
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1914,7 +2558,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst26
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst26
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1922,7 +2566,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst27
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst27
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1930,7 +2574,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst28
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst28
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1938,7 +2582,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst29
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst29
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1946,7 +2590,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst30
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst30
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1954,7 +2598,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst31
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst31
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1962,7 +2606,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst5|Mux21:inst32
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst5|Mux21:inst32
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -1970,7 +2614,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3
 Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
@@ -2037,7 +2681,7 @@ D[14] => Mux21:inst31.I1
 D[15] => Mux21:inst32.I1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2045,7 +2689,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst18
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst18
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2053,7 +2697,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst19
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst19
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2061,7 +2705,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst20
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst20
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2069,7 +2713,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst21
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst21
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2077,7 +2721,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst22
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst22
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2085,7 +2729,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst23
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst23
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2093,7 +2737,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst24
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst24
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2101,7 +2745,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst25
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst25
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2109,7 +2753,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst26
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst26
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2117,7 +2761,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst27
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst27
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2125,7 +2769,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst28
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst28
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2133,7 +2777,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst29
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst29
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2141,7 +2785,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst30
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst30
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2149,7 +2793,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst31
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst31
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2157,7 +2801,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst3|Mux21:inst32
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst3|Mux21:inst32
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2165,7 +2809,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Zero_const:inst1
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Zero_const:inst1
 Y[0] <= <GND>
 Y[1] <= <GND>
 Y[2] <= <GND>
@@ -2184,7 +2828,7 @@ Y[14] <= <GND>
 Y[15] <= <GND>
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|rom16_16_verilog:inst155
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|rom16_16_verilog:inst155
 addr[0] => Decoder0.IN3
 addr[1] => Decoder0.IN2
 addr[1] => Decoder1.IN2
@@ -2195,14 +2839,14 @@ addr[3] => Decoder1.IN0
 data[0] <= WideOr8.DB_MAX_OUTPUT_PORT_TYPE
 data[1] <= WideOr7.DB_MAX_OUTPUT_PORT_TYPE
 data[2] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
-data[3] <= data~1.DB_MAX_OUTPUT_PORT_TYPE
+data[3] <= data.DB_MAX_OUTPUT_PORT_TYPE
 data[4] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
 data[5] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
 data[6] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
 data[7] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
 data[8] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
 data[9] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
-data[10] <= data~0.DB_MAX_OUTPUT_PORT_TYPE
+data[10] <= data.DB_MAX_OUTPUT_PORT_TYPE
 data[11] <= Decoder1.DB_MAX_OUTPUT_PORT_TYPE
 data[12] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
 data[13] <= <GND>
@@ -2210,7 +2854,7 @@ data[14] <= <GND>
 data[15] <= <GND>
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6
 Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
@@ -2277,7 +2921,7 @@ D[14] => Mux21:inst31.I1
 D[15] => Mux21:inst32.I1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2285,7 +2929,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst18
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst18
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2293,7 +2937,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst19
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst19
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2301,7 +2945,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst20
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst20
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2309,7 +2953,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst21
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst21
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2317,7 +2961,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst22
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst22
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2325,7 +2969,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst23
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst23
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2333,7 +2977,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst24
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst24
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2341,7 +2985,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst25
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst25
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2349,7 +2993,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst26
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst26
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2357,7 +3001,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst27
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst27
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2365,7 +3009,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst28
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst28
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2373,7 +3017,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst29
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst29
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2381,7 +3025,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst30
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst30
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2389,7 +3033,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst31
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst31
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2397,7 +3041,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst6|Mux21:inst32
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst6|Mux21:inst32
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2405,7 +3049,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|K_const:inst
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|K_const:inst
 Y[0] <= <VCC>
 Y[1] <= <VCC>
 Y[2] <= <VCC>
@@ -2424,7 +3068,7 @@ Y[14] <= <GND>
 Y[15] <= <GND>
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4
 Q[0] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
 Q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Q[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
@@ -2491,7 +3135,7 @@ D[14] => Mux21:inst31.I1
 D[15] => Mux21:inst32.I1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2499,7 +3143,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst18
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst18
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2507,7 +3151,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst19
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst19
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2515,7 +3159,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst20
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst20
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2523,7 +3167,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst21
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst21
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2531,7 +3175,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst22
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst22
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2539,7 +3183,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst23
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst23
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2547,7 +3191,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst24
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst24
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2555,7 +3199,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst25
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst25
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2563,7 +3207,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst26
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst26
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2571,7 +3215,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst27
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst27
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2579,7 +3223,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst28
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst28
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2587,7 +3231,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst29
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst29
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2595,7 +3239,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst30
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst30
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2603,7 +3247,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst31
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst31
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2611,7 +3255,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Datapath:inst1|Register_16bit:inst4|Mux21:inst32
+|DE2_CORDIC|CORDIC:inst_core|Datapath:inst1|Register_16bit:inst4|Mux21:inst32
 Out <= inst2.DB_MAX_OUTPUT_PORT_TYPE
 Sel => inst1.IN0
 Sel => inst3.IN0
@@ -2619,283 +3263,7 @@ I1 => inst1.IN1
 I0 => inst.IN1
 
 
-|test_CORDIC|CORDIC:inst|Controller_v1:inst
-LoadR1 <= OutputLogic:inst3.LoadR1
-Q3 <= State_reg:inst2.Q3
-Start => Next_State:inst1.Start
-z_MSB => Next_State:inst1.z_MSB
-Eq14 => Next_State:inst1.Eq14
-Q2 <= State_reg:inst2.Q2
-Q1 <= State_reg:inst2.Q1
-Q0 <= State_reg:inst2.Q0
-CLK => State_reg:inst2.CLK
-TriR1 <= OutputLogic:inst3.TriR1
-LoadR2 <= OutputLogic:inst3.LoadR2
-TriR2 <= OutputLogic:inst3.TriR2
-LoadR3 <= OutputLogic:inst3.LoadR3
-TriR3 <= OutputLogic:inst3.TriR3
-LoadR4 <= OutputLogic:inst3.LoadR4
-TriR4 <= OutputLogic:inst3.TriR4
-LoadR5 <= OutputLogic:inst3.LoadR5
-TriR5 <= OutputLogic:inst3.TriR5
-Sel_AU <= OutputLogic:inst3.Sel_AU
-TriAU <= OutputLogic:inst3.TriAU
-TriROM <= OutputLogic:inst3.TriROM
-TriShift <= OutputLogic:inst3.TriShift
-En_Cnt <= OutputLogic:inst3.En_Cnt
-Set_Cnt <= OutputLogic:inst3.Set_Cnt
-RST_Cnt <= OutputLogic:inst3.RST_Cnt
-TriR2_Out <= OutputLogic:inst3.TriR2_Out
-TriInZ <= OutputLogic:inst3.TriInZ
-TriZero <= OutputLogic:inst3.TriZero
-TriKconst <= OutputLogic:inst3.TriKconst
-TriX <= OutputLogic:inst3.TriX
-TriY <= OutputLogic:inst3.TriY
-
-
-|test_CORDIC|CORDIC:inst|Controller_v1:inst|OutputLogic:inst3
-LoadR1 <= inst.DB_MAX_OUTPUT_PORT_TYPE
-S4 => inst.IN0
-S4 => inst1.IN3
-S4 => inst7.IN1
-S4 => inst8.IN2
-S4 => inst9.IN0
-S7 => inst.IN1
-S7 => inst1.IN1
-S7 => inst7.IN0
-S7 => inst9.IN3
-S1 => inst.IN2
-S1 => inst2.IN2
-S1 => inst4.IN2
-S1 => RST_Cnt.DATAIN
-S1 => TriInZ.DATAIN
-S1 => TriZero.DATAIN
-S1 => TriKconst.DATAIN
-TriR1 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
-S2 => inst1.IN0
-S2 => LoadR4.DATAIN
-S2 => inst11.IN1
-S11 => inst1.IN2
-S11 => TriR2_Out.DATAIN
-S11 => TriX.DATAIN
-S11 => TriY.DATAIN
-LoadR2 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
-S5 => inst2.IN0
-S5 => inst3.IN0
-S5 => inst6.IN1
-S5 => inst9.IN2
-S8 => inst2.IN1
-S8 => inst3.IN1
-S8 => inst6.IN0
-S8 => inst8.IN1
-S8 => inst9.IN4
-TriR2 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
-S3 => inst3.IN2
-S3 => LoadR5.DATAIN
-S3 => inst11.IN0
-LoadR3 <= inst4.DB_MAX_OUTPUT_PORT_TYPE
-S6 => inst4.IN0
-S6 => inst5.IN1
-S6 => inst8.IN0
-S6 => inst9.IN1
-S6 => inst10.IN1
-S9 => inst4.IN1
-S9 => inst5.IN0
-S9 => inst9.IN5
-S9 => inst10.IN0
-TriR3 <= inst5.DB_MAX_OUTPUT_PORT_TYPE
-LoadR4 <= S2.DB_MAX_OUTPUT_PORT_TYPE
-TriR4 <= inst6.DB_MAX_OUTPUT_PORT_TYPE
-LoadR5 <= S3.DB_MAX_OUTPUT_PORT_TYPE
-TriR5 <= inst7.DB_MAX_OUTPUT_PORT_TYPE
-Sel_AU <= inst8.DB_MAX_OUTPUT_PORT_TYPE
-TriAU <= inst9.DB_MAX_OUTPUT_PORT_TYPE
-TriROM <= inst10.DB_MAX_OUTPUT_PORT_TYPE
-TriShift <= inst11.DB_MAX_OUTPUT_PORT_TYPE
-En_Cnt <= S10.DB_MAX_OUTPUT_PORT_TYPE
-S10 => En_Cnt.DATAIN
-Set_Cnt <= <GND>
-RST_Cnt <= S1.DB_MAX_OUTPUT_PORT_TYPE
-TriR2_Out <= S11.DB_MAX_OUTPUT_PORT_TYPE
-TriInZ <= S1.DB_MAX_OUTPUT_PORT_TYPE
-TriZero <= S1.DB_MAX_OUTPUT_PORT_TYPE
-TriKconst <= S1.DB_MAX_OUTPUT_PORT_TYPE
-TriX <= S11.DB_MAX_OUTPUT_PORT_TYPE
-TriY <= S11.DB_MAX_OUTPUT_PORT_TYPE
-S0 => ~NO_FANOUT~
-
-
-|test_CORDIC|CORDIC:inst|Controller_v1:inst|lpm_decode1:inst
-data[0] => lpm_decode:LPM_DECODE_component.data[0]
-data[1] => lpm_decode:LPM_DECODE_component.data[1]
-data[2] => lpm_decode:LPM_DECODE_component.data[2]
-data[3] => lpm_decode:LPM_DECODE_component.data[3]
-eq0 <= lpm_decode:LPM_DECODE_component.eq[0]
-eq1 <= lpm_decode:LPM_DECODE_component.eq[1]
-eq10 <= lpm_decode:LPM_DECODE_component.eq[10]
-eq11 <= lpm_decode:LPM_DECODE_component.eq[11]
-eq2 <= lpm_decode:LPM_DECODE_component.eq[2]
-eq3 <= lpm_decode:LPM_DECODE_component.eq[3]
-eq4 <= lpm_decode:LPM_DECODE_component.eq[4]
-eq5 <= lpm_decode:LPM_DECODE_component.eq[5]
-eq6 <= lpm_decode:LPM_DECODE_component.eq[6]
-eq7 <= lpm_decode:LPM_DECODE_component.eq[7]
-eq8 <= lpm_decode:LPM_DECODE_component.eq[8]
-eq9 <= lpm_decode:LPM_DECODE_component.eq[9]
-
-
-|test_CORDIC|CORDIC:inst|Controller_v1:inst|lpm_decode1:inst|lpm_decode:LPM_DECODE_component
-data[0] => decode_c8f:auto_generated.data[0]
-data[1] => decode_c8f:auto_generated.data[1]
-data[2] => decode_c8f:auto_generated.data[2]
-data[3] => decode_c8f:auto_generated.data[3]
-enable => ~NO_FANOUT~
-clock => ~NO_FANOUT~
-aclr => ~NO_FANOUT~
-clken => ~NO_FANOUT~
-eq[0] <= decode_c8f:auto_generated.eq[0]
-eq[1] <= decode_c8f:auto_generated.eq[1]
-eq[2] <= decode_c8f:auto_generated.eq[2]
-eq[3] <= decode_c8f:auto_generated.eq[3]
-eq[4] <= decode_c8f:auto_generated.eq[4]
-eq[5] <= decode_c8f:auto_generated.eq[5]
-eq[6] <= decode_c8f:auto_generated.eq[6]
-eq[7] <= decode_c8f:auto_generated.eq[7]
-eq[8] <= decode_c8f:auto_generated.eq[8]
-eq[9] <= decode_c8f:auto_generated.eq[9]
-eq[10] <= decode_c8f:auto_generated.eq[10]
-eq[11] <= decode_c8f:auto_generated.eq[11]
-eq[12] <= decode_c8f:auto_generated.eq[12]
-eq[13] <= decode_c8f:auto_generated.eq[13]
-eq[14] <= decode_c8f:auto_generated.eq[14]
-eq[15] <= decode_c8f:auto_generated.eq[15]
-
-
-|test_CORDIC|CORDIC:inst|Controller_v1:inst|lpm_decode1:inst|lpm_decode:LPM_DECODE_component|decode_c8f:auto_generated
-data[0] => w_anode102w[1].IN1
-data[0] => w_anode112w[1]~1.IN0
-data[0] => w_anode122w[1].IN1
-data[0] => w_anode132w[1]~1.IN0
-data[0] => w_anode142w[1].IN1
-data[0] => w_anode152w[1]~0.IN0
-data[0] => w_anode162w[1].IN1
-data[0] => w_anode21w[1].IN1
-data[0] => w_anode31w[1]~1.IN0
-data[0] => w_anode41w[1].IN1
-data[0] => w_anode4w[1]~2.IN0
-data[0] => w_anode51w[1]~1.IN0
-data[0] => w_anode61w[1].IN1
-data[0] => w_anode71w[1]~0.IN0
-data[0] => w_anode81w[1].IN1
-data[0] => w_anode91w[1]~2.IN0
-data[1] => w_anode102w[2]~1.IN0
-data[1] => w_anode112w[2].IN1
-data[1] => w_anode122w[2].IN1
-data[1] => w_anode132w[2]~0.IN0
-data[1] => w_anode142w[2]~0.IN0
-data[1] => w_anode152w[2].IN1
-data[1] => w_anode162w[2].IN1
-data[1] => w_anode21w[2]~1.IN0
-data[1] => w_anode31w[2].IN1
-data[1] => w_anode41w[2].IN1
-data[1] => w_anode4w[2]~1.IN0
-data[1] => w_anode51w[2]~0.IN0
-data[1] => w_anode61w[2]~0.IN0
-data[1] => w_anode71w[2].IN1
-data[1] => w_anode81w[2].IN1
-data[1] => w_anode91w[2]~1.IN0
-data[2] => w_anode102w[3]~0.IN0
-data[2] => w_anode112w[3]~0.IN0
-data[2] => w_anode122w[3]~0.IN0
-data[2] => w_anode132w[3].IN1
-data[2] => w_anode142w[3].IN1
-data[2] => w_anode152w[3].IN1
-data[2] => w_anode162w[3].IN1
-data[2] => w_anode21w[3]~0.IN0
-data[2] => w_anode31w[3]~0.IN0
-data[2] => w_anode41w[3]~0.IN0
-data[2] => w_anode4w[3]~0.IN0
-data[2] => w_anode51w[3].IN1
-data[2] => w_anode61w[3].IN1
-data[2] => w_anode71w[3].IN1
-data[2] => w_anode81w[3].IN1
-data[2] => w_anode91w[3]~0.IN0
-data[3] => enable_wire1.IN0
-data[3] => w_anode102w[1].IN0
-data[3] => w_anode112w[1].IN0
-data[3] => w_anode122w[1].IN0
-data[3] => w_anode132w[1].IN0
-data[3] => w_anode142w[1].IN0
-data[3] => w_anode152w[1].IN0
-data[3] => w_anode162w[1].IN0
-data[3] => w_anode91w[1].IN0
-eq[0] <= w_anode4w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[1] <= w_anode21w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[2] <= w_anode31w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[3] <= w_anode41w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[4] <= w_anode51w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[5] <= w_anode61w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[6] <= w_anode71w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[7] <= w_anode81w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[8] <= w_anode91w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[9] <= w_anode102w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[10] <= w_anode112w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[11] <= w_anode122w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[12] <= w_anode132w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[13] <= w_anode142w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[14] <= w_anode152w[3].DB_MAX_OUTPUT_PORT_TYPE
-eq[15] <= w_anode162w[3].DB_MAX_OUTPUT_PORT_TYPE
-
-
-|test_CORDIC|CORDIC:inst|Controller_v1:inst|State_reg:inst2
-Q3 <= inst.DB_MAX_OUTPUT_PORT_TYPE
-CLK => inst.CLK
-CLK => inst1.CLK
-CLK => inst2.CLK
-CLK => inst3.CLK
-D3 => inst.DATAIN
-Q2 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
-D2 => inst1.DATAIN
-Q1 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
-D1 => inst2.DATAIN
-Q0 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
-D0 => inst3.DATAIN
-
-
-|test_CORDIC|CORDIC:inst|Controller_v1:inst|Next_State:inst1
-Q3next <= inst16.DB_MAX_OUTPUT_PORT_TYPE
-Q3 => inst.IN0
-Q3 => inst13.IN0
-Q3 => inst15.IN0
-Q3 => inst14.IN0
-Q2 => inst12.IN1
-Q2 => inst1.IN0
-Q2 => inst11.IN1
-Q2 => inst9.IN1
-Q2 => inst10.IN1
-Q1 => inst12.IN2
-Q1 => inst2.IN0
-Q1 => inst11.IN2
-Q1 => inst15.IN2
-Q1 => inst8.IN2
-Q1 => inst7.IN2
-Q0 => inst3.IN0
-Q0 => inst11.IN3
-Q0 => inst14.IN3
-Q0 => inst10.IN3
-Q0 => inst8.IN3
-Q0 => inst6.IN3
-Eq14 => inst17.IN0
-Eq14 => inst26.IN1
-Q2next <= inst18.DB_MAX_OUTPUT_PORT_TYPE
-Q1next <= inst21.DB_MAX_OUTPUT_PORT_TYPE
-z_MSB => inst22.IN1
-z_MSB => inst25.IN1
-Q0next <= inst23.DB_MAX_OUTPUT_PORT_TYPE
-Start => inst24.IN1
-
-
-|test_CORDIC|CORDIC:inst|Check13:inst2
+|DE2_CORDIC|CORDIC:inst_core|Check13:inst2
 is13 <= inst.DB_MAX_OUTPUT_PORT_TYPE
 Data[0] => inst.IN3
 Data[1] => inst2.IN0

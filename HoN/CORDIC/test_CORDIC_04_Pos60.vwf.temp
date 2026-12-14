@@ -182,6 +182,51 @@ SIGNAL("Z[0]")
     DIRECTION = INPUT;
     PARENT = "Z";
 }
+SIGNAL("State")
+{
+    VALUE_TYPE = NINE_LEVEL_BIT;
+    SIGNAL_TYPE = BUS;
+    WIDTH = 4;
+    LSB_INDEX = 0;
+    DIRECTION = OUTPUT;
+    PARENT = "";
+}
+SIGNAL("State[3]")
+{
+    VALUE_TYPE = NINE_LEVEL_BIT;
+    SIGNAL_TYPE = SINGLE_BIT;
+    WIDTH = 1;
+    LSB_INDEX = -1;
+    DIRECTION = OUTPUT;
+    PARENT = "State";
+}
+SIGNAL("State[2]")
+{
+    VALUE_TYPE = NINE_LEVEL_BIT;
+    SIGNAL_TYPE = SINGLE_BIT;
+    WIDTH = 1;
+    LSB_INDEX = -1;
+    DIRECTION = OUTPUT;
+    PARENT = "State";
+}
+SIGNAL("State[1]")
+{
+    VALUE_TYPE = NINE_LEVEL_BIT;
+    SIGNAL_TYPE = SINGLE_BIT;
+    WIDTH = 1;
+    LSB_INDEX = -1;
+    DIRECTION = OUTPUT;
+    PARENT = "State";
+}
+SIGNAL("State[0]")
+{
+    VALUE_TYPE = NINE_LEVEL_BIT;
+    SIGNAL_TYPE = SINGLE_BIT;
+    WIDTH = 1;
+    LSB_INDEX = -1;
+    DIRECTION = OUTPUT;
+    PARENT = "State";
+}
 SIGNAL("i")
 {
     VALUE_TYPE = NINE_LEVEL_BIT;
@@ -680,6 +725,38 @@ REPEAT = 1;
 LEVEL 1 FOR 90000.0;
 }
 }
+TRANSITION_LIST("State[3]")
+{
+NODE
+{
+REPEAT = 1;
+LEVEL X FOR 90000.0;
+}
+}
+TRANSITION_LIST("State[2]")
+{
+NODE
+{
+REPEAT = 1;
+LEVEL X FOR 90000.0;
+}
+}
+TRANSITION_LIST("State[1]")
+{
+NODE
+{
+REPEAT = 1;
+LEVEL X FOR 90000.0;
+}
+}
+TRANSITION_LIST("State[0]")
+{
+NODE
+{
+REPEAT = 1;
+LEVEL X FOR 90000.0;
+}
+}
 TRANSITION_LIST("i[3]")
 {
 NODE
@@ -1141,7 +1218,7 @@ DISPLAY_LINE
 }
 DISPLAY_LINE
 {
-    CHANNEL = "i";
+    CHANNEL = "State";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Hexadecimal;
     TREE_INDEX = 19;
@@ -1150,7 +1227,7 @@ DISPLAY_LINE
 }
 DISPLAY_LINE
 {
-    CHANNEL = "i[3]";
+    CHANNEL = "State[3]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
     TREE_INDEX = 20;
@@ -1159,7 +1236,7 @@ DISPLAY_LINE
 }
 DISPLAY_LINE
 {
-    CHANNEL = "i[2]";
+    CHANNEL = "State[2]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
     TREE_INDEX = 21;
@@ -1168,7 +1245,7 @@ DISPLAY_LINE
 }
 DISPLAY_LINE
 {
-    CHANNEL = "i[1]";
+    CHANNEL = "State[1]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
     TREE_INDEX = 22;
@@ -1177,7 +1254,7 @@ DISPLAY_LINE
 }
 DISPLAY_LINE
 {
-    CHANNEL = "i[0]";
+    CHANNEL = "State[0]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
     TREE_INDEX = 23;
@@ -1186,16 +1263,16 @@ DISPLAY_LINE
 }
 DISPLAY_LINE
 {
-    CHANNEL = "Cos";
+    CHANNEL = "i";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Hexadecimal;
     TREE_INDEX = 24;
     TREE_LEVEL = 0;
-    CHILDREN = 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40;
+    CHILDREN = 25, 26, 27, 28;
 }
 DISPLAY_LINE
 {
-    CHANNEL = "Cos[15]";
+    CHANNEL = "i[3]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
     TREE_INDEX = 25;
@@ -1204,7 +1281,7 @@ DISPLAY_LINE
 }
 DISPLAY_LINE
 {
-    CHANNEL = "Cos[14]";
+    CHANNEL = "i[2]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
     TREE_INDEX = 26;
@@ -1213,7 +1290,7 @@ DISPLAY_LINE
 }
 DISPLAY_LINE
 {
-    CHANNEL = "Cos[13]";
+    CHANNEL = "i[1]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
     TREE_INDEX = 27;
@@ -1222,7 +1299,7 @@ DISPLAY_LINE
 }
 DISPLAY_LINE
 {
-    CHANNEL = "Cos[12]";
+    CHANNEL = "i[0]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
     TREE_INDEX = 28;
@@ -1231,264 +1308,309 @@ DISPLAY_LINE
 }
 DISPLAY_LINE
 {
+    CHANNEL = "Cos";
+    EXPAND_STATUS = COLLAPSED;
+    RADIX = Hexadecimal;
+    TREE_INDEX = 29;
+    TREE_LEVEL = 0;
+    CHILDREN = 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45;
+}
+DISPLAY_LINE
+{
+    CHANNEL = "Cos[15]";
+    EXPAND_STATUS = COLLAPSED;
+    RADIX = Binary;
+    TREE_INDEX = 30;
+    TREE_LEVEL = 1;
+    PARENT = 29;
+}
+DISPLAY_LINE
+{
+    CHANNEL = "Cos[14]";
+    EXPAND_STATUS = COLLAPSED;
+    RADIX = Binary;
+    TREE_INDEX = 31;
+    TREE_LEVEL = 1;
+    PARENT = 29;
+}
+DISPLAY_LINE
+{
+    CHANNEL = "Cos[13]";
+    EXPAND_STATUS = COLLAPSED;
+    RADIX = Binary;
+    TREE_INDEX = 32;
+    TREE_LEVEL = 1;
+    PARENT = 29;
+}
+DISPLAY_LINE
+{
+    CHANNEL = "Cos[12]";
+    EXPAND_STATUS = COLLAPSED;
+    RADIX = Binary;
+    TREE_INDEX = 33;
+    TREE_LEVEL = 1;
+    PARENT = 29;
+}
+DISPLAY_LINE
+{
     CHANNEL = "Cos[11]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 29;
+    TREE_INDEX = 34;
     TREE_LEVEL = 1;
-    PARENT = 24;
+    PARENT = 29;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Cos[10]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 30;
+    TREE_INDEX = 35;
     TREE_LEVEL = 1;
-    PARENT = 24;
+    PARENT = 29;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Cos[9]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 31;
+    TREE_INDEX = 36;
     TREE_LEVEL = 1;
-    PARENT = 24;
+    PARENT = 29;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Cos[8]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 32;
+    TREE_INDEX = 37;
     TREE_LEVEL = 1;
-    PARENT = 24;
+    PARENT = 29;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Cos[7]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 33;
+    TREE_INDEX = 38;
     TREE_LEVEL = 1;
-    PARENT = 24;
+    PARENT = 29;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Cos[6]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 34;
+    TREE_INDEX = 39;
     TREE_LEVEL = 1;
-    PARENT = 24;
+    PARENT = 29;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Cos[5]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 35;
+    TREE_INDEX = 40;
     TREE_LEVEL = 1;
-    PARENT = 24;
+    PARENT = 29;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Cos[4]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 36;
+    TREE_INDEX = 41;
     TREE_LEVEL = 1;
-    PARENT = 24;
+    PARENT = 29;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Cos[3]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 37;
+    TREE_INDEX = 42;
     TREE_LEVEL = 1;
-    PARENT = 24;
+    PARENT = 29;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Cos[2]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 38;
+    TREE_INDEX = 43;
     TREE_LEVEL = 1;
-    PARENT = 24;
+    PARENT = 29;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Cos[1]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 39;
+    TREE_INDEX = 44;
     TREE_LEVEL = 1;
-    PARENT = 24;
+    PARENT = 29;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Cos[0]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 40;
+    TREE_INDEX = 45;
     TREE_LEVEL = 1;
-    PARENT = 24;
+    PARENT = 29;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Hexadecimal;
-    TREE_INDEX = 41;
+    TREE_INDEX = 46;
     TREE_LEVEL = 0;
-    CHILDREN = 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57;
+    CHILDREN = 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[15]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 42;
+    TREE_INDEX = 47;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[14]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 43;
+    TREE_INDEX = 48;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[13]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 44;
+    TREE_INDEX = 49;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[12]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 45;
+    TREE_INDEX = 50;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[11]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 46;
+    TREE_INDEX = 51;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[10]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 47;
+    TREE_INDEX = 52;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[9]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 48;
+    TREE_INDEX = 53;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[8]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 49;
+    TREE_INDEX = 54;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[7]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 50;
+    TREE_INDEX = 55;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[6]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 51;
+    TREE_INDEX = 56;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[5]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 52;
+    TREE_INDEX = 57;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[4]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 53;
+    TREE_INDEX = 58;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[3]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 54;
+    TREE_INDEX = 59;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[2]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 55;
+    TREE_INDEX = 60;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[1]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 56;
+    TREE_INDEX = 61;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 DISPLAY_LINE
 {
     CHANNEL = "Sin[0]";
     EXPAND_STATUS = COLLAPSED;
     RADIX = Binary;
-    TREE_INDEX = 57;
+    TREE_INDEX = 62;
     TREE_LEVEL = 1;
-    PARENT = 41;
+    PARENT = 46;
 }
 TIME_BAR
 {
